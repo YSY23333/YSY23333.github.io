@@ -13,7 +13,7 @@ redirect_from:
 <canvas class="hero__canvas" aria-hidden="true"></canvas>
 <p class="hero__eyebrow"><span class="status-dot" aria-hidden="true"></span> About me</p>
 <h1 class="hero__title">Hello, I'm <span>Siyu.</span></h1>
-<p class="hero__intro">Signal processing and machine learning researcher based in Shenzhen.</p>
+<p class="hero__intro">Signal processing and machine learning researcher based in Chengdu.</p>
 
 I completed dual bachelor's degrees in Electronic Information Engineering at UESTC and Electronics and Electrical Engineering at the University of Glasgow. My research experience spans nondestructive testing, physiological signal analysis, and representation learning.
 
