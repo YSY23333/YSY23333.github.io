@@ -1,0 +1,45 @@
+---
+layout: default
+author_profile: true
+---
+
+<article class="blog-article">
+  <header class="post-header">
+    <a class="post-back" href="{{ '/blog/' | relative_url }}" target="_self"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to all notes</a>
+    <p class="life-hero__eyebrow">{{ page.categories | join: ' · ' }}</p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-dek">{{ page.excerpt | strip_html }}</p>
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
+      {% assign words = content | number_of_words %}
+      {% assign reading_time = words | divided_by: 180 | plus: 1 %}
+      <span>{{ reading_time }} min read</span>
+    </div>
+  </header>
+
+  {% if page.sample %}
+    <aside class="sample-notice sample-notice--post">
+      <span>Sample post</span>
+      This article demonstrates the writing template. Replace the Markdown file in <code>_posts/</code> with your own story.
+    </aside>
+  {% endif %}
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  {% if page.tags.size > 0 %}
+    <div class="post-tags" aria-label="Tags">
+      {% for tag in page.tags %}<span>#{{ tag }}</span>{% endfor %}
+    </div>
+  {% endif %}
+
+  <nav class="post-navigation" aria-label="More notes">
+    {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}" target="_self"><small>Previous note</small><span>{{ page.previous.title }}</span></a>
+    {% else %}<span></span>{% endif %}
+    {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}" target="_self"><small>Next note</small><span>{{ page.next.title }}</span></a>
+    {% endif %}
+  </nav>
+</article>

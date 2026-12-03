@@ -1,0 +1,54 @@
+---
+permalink: /blog/
+title: Blog
+excerpt: Notes on everyday life, photography, music, and the things worth remembering.
+author_profile: true
+---
+
+<section class="life-hero life-hero--blog">
+  <p class="life-hero__eyebrow">Notes beyond research</p>
+  <h1 class="life-hero__title">Life, in <em>fragments.</em></h1>
+  <p class="life-hero__lead">A quieter corner for everyday observations, photography, music, and the thoughts that do not belong in a CV.</p>
+  <span class="life-hero__index">JOURNAL · VOL. 01</span>
+</section>
+
+<aside class="sample-notice">
+  <span>Template preview</span>
+  The posts below are clearly marked samples. Replace them with your own stories in <code>_posts/</code>.
+</aside>
+
+<div class="blog-toolbar" aria-label="Filter blog posts">
+  <div class="blog-filters">
+    <button class="life-filter is-active" type="button" data-blog-filter="all" aria-pressed="true">All notes</button>
+    {% for category_pair in site.categories %}
+      {% assign category = category_pair | first %}
+      <button class="life-filter" type="button" data-blog-filter="{{ category | slugify }}" aria-pressed="false">{{ category }}</button>
+    {% endfor %}
+  </div>
+  <span class="blog-count">{{ site.posts.size }} notes and counting</span>
+</div>
+
+<div class="blog-grid">
+  {% for post in site.posts %}
+    {% assign primary_category = post.categories | first %}
+    {% assign words = post.content | number_of_words %}
+    {% assign reading_time = words | divided_by: 180 | plus: 1 %}
+    <article class="blog-card{% if forloop.first %} blog-card--featured{% endif %}" data-blog-card data-category="{{ primary_category | slugify }}">
+      <a class="blog-card__link" href="{{ post.url | relative_url }}" target="_self" aria-label="Read {{ post.title | escape }}">
+        <div class="blog-card__topline">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+          <span>{{ primary_category }}</span>
+        </div>
+        <h2>{{ post.title }}</h2>
+        <p>{{ post.excerpt | strip_html | truncate: 190 }}</p>
+        <div class="blog-card__footer">
+          <span>{{ reading_time }} min read</span>
+          {% if post.sample %}<span class="sample-chip">Sample</span>{% endif %}
+          <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </div>
+      </a>
+    </article>
+  {% endfor %}
+</div>
+
+<p class="filter-empty" data-blog-empty hidden>No notes in this category yet.</p>

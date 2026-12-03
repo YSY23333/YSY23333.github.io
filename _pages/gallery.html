@@ -1,0 +1,92 @@
+---
+permalink: /gallery/
+title: Gallery
+excerpt: A map of places and a growing collection of everyday photographs.
+author_profile: true
+---
+
+<section class="life-hero life-hero--gallery">
+  <p class="life-hero__eyebrow">A visual field notebook</p>
+  <h1 class="life-hero__title">Places, through <em>my eyes.</em></h1>
+  <p class="life-hero__lead">Photographs of ordinary moments and the places attached to them. Select a point on the map, then open a frame to step into the memory.</p>
+  <span class="life-hero__index">PHOTO LOG · 2026 →</span>
+</section>
+
+<aside class="sample-notice">
+  <span>Template preview</span>
+  All photographs are sample illustrations. Replace the files in <code>images/gallery/</code> and edit <code>_data/gallery.yml</code>.
+</aside>
+
+<section class="travel-map" id="travel-map" aria-labelledby="travel-map-title">
+  <div class="travel-map__header">
+    <div>
+      <p class="section-kicker">Chapter 01 · Coordinates</p>
+      <h2 id="travel-map-title">A world of small moments</h2>
+    </div>
+    <p><span class="map-live-dot" aria-hidden="true"></span> Select a marker to filter the photo log</p>
+  </div>
+  <div class="world-map__stage">
+    {% include world-map.html %}
+    {% for location in site.data.gallery %}
+      <button class="map-marker" type="button" style="--marker-x: {{ location.x }}%; --marker-y: {{ location.y }}%;" data-gallery-filter="{{ location.id }}" data-name="{{ location.name }}" data-note="{{ location.note | escape }}" aria-label="Show photographs from {{ location.name }}" aria-pressed="false">
+        <span class="map-marker__ripple" aria-hidden="true"></span>
+        <span class="map-marker__dot" aria-hidden="true"></span>
+        <span class="map-marker__label">{{ location.name }}<small>{{ location.country }}</small></span>
+      </button>
+    {% endfor %}
+  </div>
+  <div class="travel-map__footer">
+    <span>{{ site.data.gallery.size }} locations</span>
+    <span>More pins will appear as the collection grows</span>
+  </div>
+</section>
+
+<section class="photo-log" id="photo-log" aria-labelledby="photo-log-title">
+  <div class="photo-log__header">
+    <div>
+      <p class="section-kicker">Chapter 02 · Photo log</p>
+      <h2 id="photo-log-title"><span data-gallery-current>All moments</span></h2>
+      <p data-gallery-note>Every place has a different rhythm. Open any frame for a closer look.</p>
+    </div>
+    <div class="photo-log__count"><strong data-gallery-count>06</strong><span>frames</span></div>
+  </div>
+
+  <div class="gallery-filters" aria-label="Filter photographs by location">
+    <button class="life-filter is-active" type="button" data-gallery-filter="all" aria-pressed="true">All places</button>
+    {% for location in site.data.gallery %}
+      <button class="life-filter" type="button" data-gallery-filter="{{ location.id }}" aria-pressed="false">{{ location.name }}</button>
+    {% endfor %}
+  </div>
+
+  <div class="gallery-wall">
+    {% for location in site.data.gallery %}
+      {% for photo in location.photos %}
+        <button class="gallery-card gallery-card--{{ photo.orientation }}" type="button" data-gallery-card data-location="{{ location.id }}" data-full="{{ photo.image | relative_url }}" data-title="{{ photo.title | escape }}" data-place="{{ location.name }}, {{ location.country }}" data-caption="{{ photo.caption | escape }}">
+          <span class="gallery-card__image">
+            <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy">
+            <span class="gallery-card__sample">Sample</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span><strong>{{ photo.title }}</strong><small>{{ location.name }} · {{ photo.date }}</small></span>
+            <i class="fas fa-expand" aria-hidden="true"></i>
+          </span>
+        </button>
+      {% endfor %}
+    {% endfor %}
+  </div>
+</section>
+
+<dialog class="lightbox" aria-label="Photograph viewer">
+  <button class="lightbox__close" type="button" aria-label="Close photograph"><i class="fas fa-times" aria-hidden="true"></i></button>
+  <button class="lightbox__nav lightbox__nav--previous" type="button" aria-label="Previous photograph"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+  <figure>
+    <div class="lightbox__image-wrap"><img alt=""></div>
+    <figcaption>
+      <p class="lightbox__place"></p>
+      <h3></h3>
+      <p class="lightbox__caption"></p>
+      <span class="lightbox__position"></span>
+    </figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next photograph"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+</dialog>

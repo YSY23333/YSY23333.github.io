@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs><linearGradient id="rain" x2="0" y2="1"><stop stop-color="#20374d"/><stop offset=".65" stop-color="#57798a"/><stop offset="1" stop-color="#152d3b"/></linearGradient><linearGradient id="street" x2="0" y2="1"><stop stop-color="#416576"/><stop offset="1" stop-color="#0b202f"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#rain)"/>
+  <circle cx="830" cy="180" r="105" fill="#d9e1d8" opacity=".25"/>
+  <g fill="#142b3b"><path d="M0 440h160v300H0zM175 350h210v390H175zM405 475h150v265H405zM575 300h220v440H575zM815 410h170v330H815zM1000 330h200v410h-200z"/><path d="M650 300l35-130 35 130zM245 350l55-115 55 115z"/></g>
+  <g fill="#e4bd70" opacity=".78"><path d="M215 410h25v35h-25zM275 410h25v35h-25zM215 480h25v35h-25zM625 380h28v40h-28zM685 380h28v40h-28zM625 460h28v40h-28zM1060 410h30v38h-30zM1120 410h30v38h-30z"/></g>
+  <path d="M0 710h1200v190H0z" fill="url(#street)"/>
+  <path d="M240 715L130 900h210l-55-185zM655 715l-85 185h230l-95-185z" fill="#c5a56a" opacity=".14"/>
+  <g stroke="#c9dce5" stroke-width="3" opacity=".23"><path d="M100 90l-45 180M250 30l-55 220M420 110l-50 200M585 20l-55 220M760 90l-50 200M945 25l-55 220M1110 100l-50 200"/></g>
+  <g font-family="Arial,sans-serif"><text x="60" y="72" font-size="19" letter-spacing="6" fill="#d4e2e8">SAMPLE IMAGE · GLASGOW</text><text x="60" y="825" font-family="Georgia,serif" font-size="48" fill="#eef4f6">A city after rain</text></g>
+</svg>

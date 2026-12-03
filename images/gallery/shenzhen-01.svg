@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#071b32"/><stop offset=".62" stop-color="#16435c"/><stop offset="1" stop-color="#091d2b"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#173f52"/><stop offset="1" stop-color="#061724"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#night)"/>
+  <g fill="#d9e9ef" opacity=".65"><circle cx="120" cy="135" r="2"/><circle cx="280" cy="80" r="2"/><circle cx="460" cy="160" r="2"/><circle cx="700" cy="90" r="2"/><circle cx="940" cy="150" r="2"/><circle cx="1090" cy="70" r="2"/></g>
+  <g fill="#0b2435"><path d="M30 420h150v300H30zM195 300h190v420H195zM405 390h130v330H405zM555 210h200v510H555zM780 355h155v365H780zM955 270h210v450H955z"/><path d="M630 210l25-120 25 120zM1040 270l30-105 30 105z"/></g>
+  <g fill="#e4bc70"><path d="M235 360h20v30h-20zM285 360h20v30h-20zM335 360h20v30h-20zM235 430h20v30h-20zM335 430h20v30h-20zM595 290h22v32h-22zM650 290h22v32h-22zM705 290h22v32h-22zM595 370h22v32h-22zM705 370h22v32h-22zM995 340h24v34h-24zM1060 340h24v34h-24zM1120 340h24v34h-24z"/></g>
+  <g fill="#75c4df" opacity=".8"><path d="M70 480h20v28H70zM120 480h20v28h-20zM445 450h18v28h-18zM820 420h20v30h-20zM875 420h20v30h-20z"/></g>
+  <path d="M0 710h1200v190H0z" fill="url(#water)"/>
+  <g opacity=".3"><path d="M215 720l-55 180h160l-65-180zM585 720l-80 180h210l-65-180zM980 720l-55 180h175l-70-180z" fill="#d6ad62"/><path d="M790 720l-35 180h105l-40-180z" fill="#76c5df"/></g>
+  <g font-family="Arial,sans-serif"><text x="58" y="70" font-size="19" letter-spacing="6" fill="#c7dce7">SAMPLE IMAGE · SHENZHEN</text><text x="58" y="825" font-family="Georgia,serif" font-size="48" fill="#eef5f7">Lights after work</text></g>
+</svg>

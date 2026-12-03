@@ -1,0 +1,25 @@
+# Main navigation
+main:
+  - title: "About"
+    url: "/#about-me"
+
+  - title: "Research"
+    url: "/research/"
+
+  - title: "News"
+    url: "/#news"
+
+  - title: "Projects"
+    url: "/projects/"
+
+  - title: "Experience"
+    url: "/experience/"
+
+  - title: "CV"
+    url: "/files/cv.pdf"
+
+  - title: "Blog"
+    url: "/blog/"
+
+  - title: "Gallery"
+    url: "/gallery/"

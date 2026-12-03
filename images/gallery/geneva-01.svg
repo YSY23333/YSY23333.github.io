@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9d5e3"/><stop offset="1" stop-color="#f3e6ca"/></linearGradient><linearGradient id="lake" x2="0" y2="1"><stop stop-color="#7ca9b7"/><stop offset="1" stop-color="#173e58"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="250" cy="185" r="92" fill="#fae2a7" opacity=".85"/>
+  <path d="M0 500L175 315l125 105 185-225 160 195 140-130 185 180 130-95 100 115v165H0Z" fill="#698897"/>
+  <path d="M350 305l135-110 55 67-55-20zM700 350l85-90 65 63-55-20z" fill="#e6edef" opacity=".85"/>
+  <path d="M0 490l210-120 145 85 190-90 180 100 190-80 285 105v160H0Z" fill="#3e6576" opacity=".8"/>
+  <path d="M0 555h1200v345H0z" fill="url(#lake)"/>
+  <g stroke="#d9e8e8" stroke-width="4" opacity=".28"><path d="M80 640h300M525 610h420M230 720h550M820 780h280M30 835h360"/></g>
+  <path d="M160 560l95 260H70z" fill="#f7dfa2" opacity=".17"/>
+  <path d="M860 600h145l-22 18H875zM935 600v-115l70 115z" fill="#15384c"/><path d="M935 485v115h-65z" fill="#e8e1cc"/>
+  <g font-family="Arial,sans-serif"><text x="60" y="72" font-size="19" letter-spacing="6" fill="#173a4d">SAMPLE IMAGE · GENEVA</text><text x="60" y="825" font-family="Georgia,serif" font-size="48" fill="#eef5f6">Stillness by the lake</text></g>
+</svg>

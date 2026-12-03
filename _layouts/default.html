@@ -1,0 +1,46 @@
+---
+layout: compress
+---
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+
+  <body>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    {% include browser-upgrade.html %}
+    {% include masthead.html %}
+
+    <div id="main" role="main">
+      {% include sidebar.html %}
+    
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+        <div class="page__inner-wrap">
+          <section class="page__content" itemprop="text">
+            {{ content }}
+          </section>
+        </div>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>© {{ site.time | date: "%Y" }} {{ site.author.name }}. All rights reserved.</div>
+        <span>Signals, stories, and small moments</span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    {% include scripts.html %}
+
+  </body>
+</html>

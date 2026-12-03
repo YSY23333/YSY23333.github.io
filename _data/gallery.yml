@@ -1,0 +1,68 @@
+# Gallery content. Replace the sample SVG files and captions with your own memories.
+- id: chengdu
+  name: Chengdu
+  country: China
+  x: 76.118
+  y: 32.104
+  note: Campus paths, slow afternoons, and the texture of ordinary days.
+  photos:
+    - image: /images/gallery/chengdu-01.svg
+      title: An unhurried afternoon
+      date: Sample memory 01
+      orientation: landscape
+      alt: Sample landscape illustration for Chengdu
+      caption: A sample frame for a quiet afternoon. Replace it with your own Chengdu photograph and story.
+    - image: /images/gallery/chengdu-02.svg
+      title: Along the tree-lined path
+      date: Sample memory 02
+      orientation: portrait
+      alt: Sample campus path illustration for Chengdu
+      caption: A sample portrait frame for campus walks and everyday observations.
+
+- id: glasgow
+  name: Glasgow
+  country: United Kingdom
+  x: 49.058
+  y: 17.570
+  note: Rainy streets, old stone, and light that changes by the minute.
+  photos:
+    - image: /images/gallery/glasgow-01.svg
+      title: A city after rain
+      date: Sample memory 03
+      orientation: landscape
+      alt: Sample rainy skyline illustration for Glasgow
+      caption: A sample cityscape for your Glasgow memories, from rainy streets to unexpected clear skies.
+    - image: /images/gallery/glasgow-02.svg
+      title: Arches and quiet corridors
+      date: Sample memory 04
+      orientation: portrait
+      alt: Sample architecture illustration for Glasgow
+      caption: A sample architectural frame for university corridors, details, and study-day fragments.
+
+- id: shenzhen
+  name: Shenzhen
+  country: China
+  x: 79.242
+  y: 36.821
+  note: Evening walks and a city that always seems to be moving.
+  photos:
+    - image: /images/gallery/shenzhen-01.svg
+      title: Lights after work
+      date: Sample memory 05
+      orientation: landscape
+      alt: Sample night skyline illustration for Shenzhen
+      caption: A sample night frame for city lights, evening walks, and life beyond the desk.
+
+- id: geneva
+  name: Geneva
+  country: Switzerland
+  x: 51.444
+  y: 22.992
+  note: Still water, distant mountains, and moments worth keeping.
+  photos:
+    - image: /images/gallery/geneva-01.svg
+      title: Stillness by the lake
+      date: Sample memory 06
+      orientation: landscape
+      alt: Sample lake illustration for Geneva
+      caption: A sample landscape for travel photographs and the stories that belong to them.
