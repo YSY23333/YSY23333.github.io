@@ -25,7 +25,6 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Siyu You"
   avatar           : "images/profile-square-v2.jpg"
-  bio              : "Researcher, photographer, and piano lover."
   location         : "Shenzhen, China"
   employer         :
   pubmed           : 
