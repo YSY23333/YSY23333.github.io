@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "A personal page for research, photography, music, and everyday notes."
+excerpt: "Siyu You's personal page — signal processing, sensing systems, projects, and everyday notes."
 author_profile: true
 redirect_from: 
   - /about/
@@ -13,11 +13,23 @@ redirect_from:
 <canvas class="hero__canvas" aria-hidden="true"></canvas>
 <p class="hero__eyebrow"><span class="status-dot" aria-hidden="true"></span> About me</p>
 <h1 class="hero__title">Hello, I'm <span>Siyu.</span></h1>
-<p class="hero__intro">Signal processing and machine learning researcher based in Chengdu.</p>
+<p class="hero__intro">Welcome to my corner of the web—a place for the work I care about, things I'm building, and notes along the way.</p>
 
-I completed dual bachelor's degrees in Electronic Information Engineering at UESTC and Electronics and Electrical Engineering at the University of Glasgow. My research experience spans nondestructive testing, physiological signal analysis, and representation learning.
+I graduated with dual engineering degrees from the University of Electronic Science and Technology of China (UESTC) and the University of Glasgow. Most of my work explores how physical signals and machine learning come together in sensing systems, from physiological monitoring and wireless perception to industrial inspection.
 
-My current interests include signal processing, time-series analysis, machine learning, and intelligent inspection, with a focus on methods that turn complex measurements into reliable and interpretable systems.
+Away from screens and sensors, I spend time at the piano, take photos on the road, and jot down moments worth keeping.
+
+<div class="research-tags" aria-label="Interests">
+  <span>Biosignals &amp; Wearables</span>
+  <span>RF &amp; Wireless Sensing</span>
+  <span>Nondestructive Testing</span>
+  <span>Representation Learning</span>
+</div>
+
+<div class="hero__actions">
+  <a class="button button--primary" href="{{ '/research/' | relative_url }}" target="_self">Research &amp; Publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  <a class="button button--secondary" href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV <i class="fas fa-file-pdf" aria-hidden="true"></i></a>
+</div>
 </section>
 
 <section class="content-section" markdown="1">
@@ -35,19 +47,19 @@ My current interests include signal processing, time-series analysis, machine le
 <section class="content-section content-section--last" markdown="1">
 # Explore {#explore}
 
-<p>A personal record of what I do, what I notice, and what I want to remember.</p>
+<p>A few corners of this site — papers, open-source projects, background, notes, and photographs.</p>
 
 <div class="explore-grid">
   <a class="explore-card" href="{{ '/research/' | relative_url }}" target="_self">
     <span class="explore-card__index">01</span>
     <strong>Research &amp; Publications</strong>
-    <p>Research directions, journal articles, conference papers, and manuscripts.</p>
+    <p>Topics I've worked on, along with published papers and drafts.</p>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
   <a class="explore-card" href="{{ '/projects/' | relative_url }}" target="_self">
     <span class="explore-card__index">02</span>
     <strong>Projects</strong>
-    <p>Open-source tools and research infrastructure.</p>
+    <p>Open-source tools and research implementations.</p>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
   <a class="explore-card" href="{{ '/experience/' | relative_url }}" target="_self">
@@ -59,13 +71,19 @@ My current interests include signal processing, time-series analysis, machine le
   <a class="explore-card" href="{{ '/blog/' | relative_url }}" target="_self">
     <span class="explore-card__index">04</span>
     <strong>Blog</strong>
-    <p>Notes on everyday life, photography, music, and ideas.</p>
+    <p>Everyday notes on music, photography, and things worth remembering.</p>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
   <a class="explore-card" href="{{ '/gallery/' | relative_url }}" target="_self">
     <span class="explore-card__index">05</span>
     <strong>Gallery</strong>
-    <p>A visual field notebook of places and small moments.</p>
+    <p>A visual notebook of places and ordinary moments.</p>
+    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+  </a>
+  <a class="explore-card" href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">
+    <span class="explore-card__index">06</span>
+    <strong>CV</strong>
+    <p>A concise summary of my background in PDF.</p>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
 </div>

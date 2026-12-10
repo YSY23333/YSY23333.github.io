@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f6f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="10" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="319" height="199" rx="10" fill="none" stroke="#d8e1e7"/>
+  <rect x="14" y="12" width="118" height="18" rx="9" fill="#e8f0f5"/>
+  <text x="23" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#205f80">EMNLP 2026 Findings</text>
+  <text x="14" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#10293d">PhysDox · Protocol Auditing</text>
+  
+      <rect x="22" y="46" width="76" height="52" rx="8" fill="#ffffff" stroke="#c8d5dd"/>
+      <text x="60" y="69" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" fill="#10293d">Sensing</text>
+      <text x="60" y="82" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#607583">Protocol</text>
+      <path d="M102 72 L120 72" stroke="#205f80" stroke-width="2" stroke-linecap="round"/>
+      <rect x="124" y="46" width="72" height="52" rx="8" fill="#205f80"/>
+      <text x="160" y="69" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">LLM</text>
+      <text x="160" y="83" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#d8e1e7">Audit</text>
+      <path d="M200 72 L218 72" stroke="#c5a56a" stroke-width="2" stroke-linecap="round"/>
+      <rect x="222" y="46" width="76" height="52" rx="8" fill="#ffffff" stroke="#c5a56a" stroke-width="1.5"/>
+      <circle cx="260" cy="67" r="10" fill="#e8f0f5"/>
+      <path d="M255 67 L259 71 L266 63" fill="none" stroke="#205f80" stroke-width="2" stroke-linecap="round"/>
+      <text x="260" y="89" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="600" fill="#10293d">Feasibility</text>
+      <path d="M24 128 Q60 112 96 128 T168 128 T240 128 T296 128" fill="none" stroke="#205f80" stroke-width="1.8" opacity="0.55"/>
+    
+</svg>

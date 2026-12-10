@@ -12,31 +12,141 @@ redirect_from:
 <section class="content-section" markdown="1">
 # Education {#education}
 
-- *2022.09 – 2026.06*  
-  **B.Eng. in Electronic Information Engineering**  
-  University of Electronic Science and Technology of China (UESTC) <img class="affiliation-logo affiliation-logo--crest uestc-crest" src="/images/logos/uestc-emblem.png" alt="UESTC emblem">, Chengdu, China.  
-  GPA: 3.91/4.00 (89.12/100), rank: 17/246 (Top 6.9%). Dual-degree programme jointly offered by UESTC and the University of Glasgow.
-- *2022.09 – 2026.06*  
-  **B.Eng. (Hons) in Electronics and Electrical Engineering**  
-  University of Glasgow <img class="affiliation-logo affiliation-logo--crest" src="/images/logos/uog-crest.svg" alt="University of Glasgow crest">, Glasgow, United Kingdom.  
-  Degree classification: First Class Honours.
-{: .timeline-list}
+<div class="edu-grid">
+  <article class="edu-card">
+    <div class="edu-card__header">
+      <div class="edu-card__school">
+        <img class="edu-card__logo" src="{{ '/images/logos/uestc-emblem.png' | relative_url }}" alt="UESTC emblem">
+        <div>
+          <p class="edu-card__name">University of Electronic Science and Technology of China (UESTC)</p>
+          <p class="edu-card__place">Chengdu, China</p>
+        </div>
+      </div>
+      <span class="edu-card__period">2022.09 – 2026.06</span>
+    </div>
+    <p class="edu-card__degree">B.Eng. in Electronic Information Engineering</p>
+    <div class="edu-card__meta">
+      <span class="edu-card__pill"><strong>GPA</strong> 3.91 / 4.00</span>
+      <span class="edu-card__pill"><strong>Average</strong> 89.12 / 100</span>
+      <span class="edu-card__pill"><strong>Rank</strong> 17 / 246 (Top 6.9%)</span>
+      <span class="edu-card__pill">Joint Dual-Degree Programme with University of Glasgow</span>
+    </div>
+  </article>
+
+  <article class="edu-card">
+    <div class="edu-card__header">
+      <div class="edu-card__school">
+        <img class="edu-card__logo" src="{{ '/images/logos/uog-crest.svg' | relative_url }}" alt="University of Glasgow crest">
+        <div>
+          <p class="edu-card__name">University of Glasgow</p>
+          <p class="edu-card__place">Glasgow, United Kingdom</p>
+        </div>
+      </div>
+      <span class="edu-card__period">2022.09 – 2026.06</span>
+    </div>
+    <p class="edu-card__degree">B.Eng. (Hons) in Electronics and Electrical Engineering</p>
+    <div class="edu-card__meta">
+      <span class="edu-card__pill"><strong>Honours</strong> First Class Honours</span>
+      <span class="edu-card__pill">Joint Dual-Degree Programme with UESTC</span>
+    </div>
+  </article>
+</div>
 </section>
 
 <section class="content-section" markdown="1">
 # Honors and Awards {#honors}
 
-- *2026* Outstanding Academic and Innovation Individual, UESTC (30 awardees out of approximately 5,000 students).
-- *2026* Honors Research Certificate, UESTC (approximately 100 recipients university-wide per cohort).
-- *2026* Top Ten Scientific Innovation Team of the Year, Team Leader, Glasgow College, UESTC.
-- *2025* Best Paper Award, IEEE Prognostics and Health Management Conference, Xi'an.
-- *2025* Gold Medal, International Exhibition of Inventions Geneva.
-- *2025* James Watt Innovation Scholarship (5 awardees out of 540 students), Glasgow College, UESTC.
-- *2025* Yanbao Scholarship (Top 5% in cohort), UESTC.
-- *2023–2025* First-Class Scholarship (Top 10%, three consecutive years), UESTC.
-- *2024* Top 10 Influential Figures in Student Organizations, UESTC.
-- *2024* Top 100 Student Club Presidents in Chengdu City.
-{: .awards-list}
+<div class="award-grid">
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2026</span>
+      <span class="award-card__badge">30 / ~5,000 students</span>
+    </div>
+    <p class="award-card__title">Outstanding Academic and Innovation Individual</p>
+    <p class="award-card__org">University of Electronic Science and Technology of China (UESTC)</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2026</span>
+      <span class="award-card__badge">~100 per cohort</span>
+    </div>
+    <p class="award-card__title">Honors Research Certificate</p>
+    <p class="award-card__org">University of Electronic Science and Technology of China (UESTC)</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2026</span>
+      <span class="award-card__badge">Team Leader</span>
+    </div>
+    <p class="award-card__title">Top Ten Scientific Innovation Team of the Year</p>
+    <p class="award-card__org">Glasgow College, UESTC</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2025</span>
+      <span class="award-card__badge">Best Paper</span>
+    </div>
+    <p class="award-card__title">Best Paper Award</p>
+    <p class="award-card__org">IEEE Prognostics and Health Management Conference, Xi'an</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2025</span>
+      <span class="award-card__badge">Gold Medal</span>
+    </div>
+    <p class="award-card__title">Gold Medal</p>
+    <p class="award-card__org">International Exhibition of Inventions Geneva</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2025</span>
+      <span class="award-card__badge">5 / 540 students</span>
+    </div>
+    <p class="award-card__title">James Watt Innovation Scholarship</p>
+    <p class="award-card__org">Glasgow College, UESTC</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2025</span>
+      <span class="award-card__badge">Top 5%</span>
+    </div>
+    <p class="award-card__title">Yanbao Scholarship</p>
+    <p class="award-card__org">University of Electronic Science and Technology of China (UESTC)</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2023–2025</span>
+      <span class="award-card__badge">Top 10% · 3 Years</span>
+    </div>
+    <p class="award-card__title">First-Class Scholarship</p>
+    <p class="award-card__org">University of Electronic Science and Technology of China (UESTC)</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2024</span>
+      <span class="award-card__badge">Top 10</span>
+    </div>
+    <p class="award-card__title">Top 10 Influential Figures in Student Organizations</p>
+    <p class="award-card__org">University of Electronic Science and Technology of China (UESTC)</p>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__top">
+      <span class="award-card__year">2024</span>
+      <span class="award-card__badge">City-wide Top 100</span>
+    </div>
+    <p class="award-card__title">Top 100 Student Club Presidents in Chengdu</p>
+    <p class="award-card__org">Chengdu Municipal Student Federation</p>
+  </article>
+</div>
 </section>
 
 <section class="content-section" markdown="1">
@@ -44,16 +154,65 @@ redirect_from:
 
 ## Academic Service and Teaching
 
-- **Journal Reviewer** IEEE Sensors Journal; Results in Physics.
-- **Conference Reviewer** IEEE ICASSP; IJCNN; IEEE SMC; ACL Rolling Review (ARR).
-- **Teaching Assistant** Engineering and Law, Glasgow College, UESTC (Semester 1, 2025–2026).
-{: .compact-list}
+<div class="service-grid">
+  <article class="service-card">
+    <p class="service-card__role">Journal Reviewer</p>
+    <div class="service-card__items">
+      <span>IEEE Sensors Journal</span>
+      <span>Results in Physics</span>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <p class="service-card__role">Conference Reviewer</p>
+    <div class="service-card__items">
+      <span>IEEE ICASSP</span>
+      <span>IJCNN</span>
+      <span>IEEE SMC</span>
+      <span>ACL Rolling Review (ARR)</span>
+    </div>
+  </article>
+
+  <article class="service-card">
+    <p class="service-card__role">Teaching Assistant</p>
+    <p class="service-card__detail"><strong>Engineering and Law</strong> · Glasgow College, UESTC</p>
+    <div class="service-card__items">
+      <span>Semester 1, 2025–2026</span>
+    </div>
+  </article>
+</div>
 
 ## Leadership Activities
 
-- *2024.08 – 2025.06* Peer Mentor, Class of 2024 Freshmen, UESTC. Guided incoming students, organized orientation activities, and liaised with faculty.
-- *2023.09 – 2024.08* President, Piano Association, UESTC. Led a 10-member team and organized events for more than 1,000 participants annually.
-{: .compact-list}
+<div class="lead-grid">
+  <article class="lead-card">
+    <div class="lead-card__header">
+      <div>
+        <p class="lead-card__title">Peer Mentor</p>
+        <p class="lead-card__org">Class of 2024 Freshmen, UESTC</p>
+      </div>
+      <span class="edu-card__period">2024.08 – 2025.06</span>
+    </div>
+    <ul class="lead-card__points">
+      <li>Guided incoming freshmen on academic transition and campus life</li>
+      <li>Organized orientation activities and liaised with faculty</li>
+    </ul>
+  </article>
+
+  <article class="lead-card">
+    <div class="lead-card__header">
+      <div>
+        <p class="lead-card__title">President</p>
+        <p class="lead-card__org">Piano Association, UESTC</p>
+      </div>
+      <span class="edu-card__period">2023.09 – 2024.08</span>
+    </div>
+    <ul class="lead-card__points">
+      <li>Led a 10-member executive team across club operations</li>
+      <li>Organized concerts and campus events for 1,000+ participants annually</li>
+    </ul>
+  </article>
+</div>
 </section>
 
 <section class="content-section content-section--last" markdown="1">

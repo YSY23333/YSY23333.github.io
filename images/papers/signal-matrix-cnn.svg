@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f6f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="10" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="319" height="199" rx="10" fill="none" stroke="#d8e1e7"/>
+  <rect x="14" y="12" width="118" height="18" rx="9" fill="#e8f0f5"/>
+  <text x="23" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#205f80">IEEE ICMA 2025 · Oral</text>
+  <text x="14" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#10293d">Signal Matrix · CNN Detection</text>
+  
+      <g fill="#205f80">
+        <rect x="24" y="50" width="16" height="16" rx="2" opacity="0.3"/>
+        <rect x="44" y="50" width="16" height="16" rx="2" opacity="0.7"/>
+        <rect x="64" y="50" width="16" height="16" rx="2" opacity="0.9"/>
+        <rect x="24" y="70" width="16" height="16" rx="2" opacity="0.6"/>
+        <rect x="44" y="70" width="16" height="16" rx="2" opacity="1.0"/>
+        <rect x="64" y="70" width="16" height="16" rx="2" opacity="0.5"/>
+        <rect x="24" y="90" width="16" height="16" rx="2" opacity="0.2"/>
+        <rect x="44" y="90" width="16" height="16" rx="2" opacity="0.8"/>
+        <rect x="64" y="90" width="16" height="16" rx="2" opacity="0.4"/>
+      </g>
+      <path d="M92 78 L116 78" stroke="#c5a56a" stroke-width="2" stroke-linecap="round"/>
+      <rect x="124" y="52" width="52" height="52" rx="8" fill="#205f80"/>
+      <text x="150" y="82" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">CNN</text>
+      <path d="M184 78 L208 78" stroke="#c5a56a" stroke-width="2" stroke-linecap="round"/>
+      <rect x="216" y="56" width="80" height="44" rx="8" fill="#ffffff" stroke="#c5a56a" stroke-width="1.5"/>
+      <text x="256" y="82" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#10293d">Local Flaw</text>
+    
+</svg>

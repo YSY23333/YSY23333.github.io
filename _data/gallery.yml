@@ -4,6 +4,8 @@
   country: China
   x: 76.118
   y: 32.104
+  china_x: 49.730
+  china_y: 63.620
   note: Campus paths, slow afternoons, and the texture of ordinary days.
   photos:
     - image: /images/gallery/chengdu-01.svg
@@ -44,6 +46,8 @@
   country: China
   x: 79.242
   y: 36.821
+  china_x: 64.446
+  china_y: 83.772
   note: Evening walks and a city that always seems to be moving.
   photos:
     - image: /images/gallery/shenzhen-01.svg

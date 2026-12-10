@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f6f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="10" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="319" height="199" rx="10" fill="none" stroke="#d8e1e7"/>
+  <rect x="14" y="12" width="118" height="18" rx="9" fill="#e8f0f5"/>
+  <text x="23" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#205f80">ICASSP 2027 Sub.</text>
+  <text x="14" y="184" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#10293d">CFO-MFL · Tri-Axis Channels</text>
+  
+      <path d="M24 62 Q70 42 116 62 T208 62" fill="none" stroke="#205f80" stroke-width="2"/>
+      <path d="M24 88 Q70 68 116 88 T208 88" fill="none" stroke="#3b7f9e" stroke-width="2"/>
+      <path d="M24 114 Q70 94 116 114 T208 114" fill="none" stroke="#c5a56a" stroke-width="2"/>
+      <rect x="222" y="52" width="76" height="72" rx="8" fill="#ffffff" stroke="#205f80" stroke-width="1.5"/>
+      <text x="260" y="84" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#10293d">Bx · By · Bz</text>
+      <text x="260" y="99" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#607583">Channel-First</text>
+    
+</svg>

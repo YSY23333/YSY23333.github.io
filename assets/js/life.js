@@ -44,6 +44,7 @@
   function applyGalleryFilter(location, updateHash) {
     var marker = document.querySelector('.map-marker[data-gallery-filter="' + location + '"]');
     if (location !== "all" && !marker) location = "all";
+    var locationButton = document.querySelector('.gallery-filters [data-gallery-filter="' + location + '"]');
     var visible = 0;
     galleryCards.forEach(function (card) {
       var show = location === "all" || card.dataset.location === location;
@@ -55,9 +56,17 @@
       button.classList.toggle("is-active", active);
       button.setAttribute("aria-pressed", String(active));
     });
-    if (currentLocation) currentLocation.textContent = location === "all" ? "All moments" : marker.dataset.name;
-    if (galleryNote) galleryNote.textContent = location === "all" ? defaultNote : marker.dataset.note;
+    var locationName = "All moments";
+    var locationNote = defaultNote;
+    if (location !== "all") {
+      if (locationButton && locationButton.dataset.galleryName) locationName = locationButton.dataset.galleryName;
+      else if (marker) locationName = marker.dataset.name;
+      if (locationButton && locationButton.dataset.galleryNote) locationNote = locationButton.dataset.galleryNote;
+    }
+    if (currentLocation) currentLocation.textContent = locationName;
+    if (galleryNote) galleryNote.textContent = locationNote;
     if (galleryCount) galleryCount.textContent = String(visible).padStart(2, "0");
+    if (location === "all") { setMapTransform(1, 0, 0); } else { focusMapOnMarker(marker); }
     if (updateHash && window.history && window.history.replaceState) {
       window.history.replaceState(null, "", location === "all" ? window.location.pathname : "#" + location);
     }
@@ -67,8 +76,182 @@
     button.addEventListener("click", function () {
       var location = button.dataset.galleryFilter;
       applyGalleryFilter(location, true);
-      if (button.classList.contains("map-marker") && photoLog) {
-        photoLog.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" });
+
+    });
+  });
+
+
+  /* Interactive map zoom, drag-to-pan, China provincial map switch, and animated focus. */
+  var mapViewport = document.querySelector("[data-map-viewport]");
+  var worldCanvas = document.querySelector('[data-map-canvas="world"]');
+  var chinaCanvas = document.querySelector('[data-map-canvas="china"]');
+  var provinceBadge = document.querySelector("[data-province-badge]");
+  var activeMode = "world";
+  var mapState = { scale: 1, x: 0, y: 0, minScale: 1, maxScale: 6 };
+
+  function getActiveCanvas() {
+    return activeMode === "china" && chinaCanvas ? chinaCanvas : worldCanvas;
+  }
+
+  function clampMapTransform(scale, x, y) {
+    if (!mapViewport) return { scale: 1, x: 0, y: 0 };
+    var w = mapViewport.clientWidth;
+    var h = mapViewport.clientHeight;
+    scale = Math.max(mapState.minScale, Math.min(mapState.maxScale, scale));
+    x = Math.min(0, Math.max(w * (1 - scale), x));
+    y = Math.min(0, Math.max(h * (1 - scale), y));
+    return { scale: scale, x: x, y: y };
+  }
+
+  function setMapTransform(scale, x, y) {
+    var canvas = getActiveCanvas();
+    if (!canvas) return;
+    var next = clampMapTransform(scale, x, y);
+    mapState.scale = next.scale;
+    mapState.x = next.x;
+    mapState.y = next.y;
+    canvas.style.transform = "translate3d(" + next.x.toFixed(2) + "px, " + next.y.toFixed(2) + "px, 0) scale(" + next.scale.toFixed(3) + ")";
+    canvas.style.setProperty("--map-scale", String(next.scale.toFixed(3)));
+  }
+
+  function switchMapMode(mode) {
+    activeMode = mode === "china" && chinaCanvas ? "china" : "world";
+    if (worldCanvas) worldCanvas.hidden = activeMode !== "world";
+    if (chinaCanvas) chinaCanvas.hidden = activeMode !== "china";
+    if (provinceBadge) provinceBadge.hidden = true;
+    setMapTransform(1, 0, 0);
+  }
+
+  function focusMapOnMarker(marker) {
+    if (!mapViewport || !marker) {
+      setMapTransform(1, 0, 0);
+      return;
+    }
+    var canvas = getActiveCanvas();
+    var target = canvas ? canvas.querySelector('.map-marker[data-map-pin="' + (marker.dataset.mapPin || marker.dataset.galleryFilter) + '"]') : marker;
+    if (!target) {
+      setMapTransform(1, 0, 0);
+      return;
+    }
+    var w = mapViewport.clientWidth;
+    var h = mapViewport.clientHeight;
+    var px = (parseFloat(target.dataset.x) / 100) * w;
+    var py = (parseFloat(target.dataset.y) / 100) * h;
+    var targetScale = activeMode === "china" ? 2.1 : 3.6;
+    setMapTransform(targetScale, w * 0.5 - px * targetScale, h * 0.5 - py * targetScale);
+  }
+
+  var regionButtons = Array.prototype.slice.call(document.querySelectorAll("[data-map-region]"));
+  function setRegionActive(region) {
+    regionButtons.forEach(function (b) {
+      b.classList.toggle("is-active", b.dataset.mapRegion === region);
+    });
+  }
+
+  function focusRegion(region) {
+    setRegionActive(region);
+    if (region === "china") {
+      switchMapMode("china");
+      return;
+    }
+    switchMapMode("world");
+    if (region === "europe" && mapViewport) {
+      var w = mapViewport.clientWidth;
+      var h = mapViewport.clientHeight;
+      var px = 0.502 * w;
+      var py = 0.205 * h;
+      setMapTransform(3.8, w * 0.5 - px * 3.8, h * 0.5 - py * 3.8);
+    }
+  }
+
+  regionButtons.forEach(function (btn) {
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      focusRegion(btn.dataset.mapRegion);
+    });
+  });
+
+  if (chinaCanvas && provinceBadge) {
+    chinaCanvas.addEventListener("mouseover", function (e) {
+      var prov = e.target.closest(".china-map__province");
+      if (prov) {
+        provinceBadge.textContent = prov.dataset.province;
+        provinceBadge.hidden = false;
+      }
+    });
+    chinaCanvas.addEventListener("mouseleave", function () {
+      provinceBadge.hidden = true;
+    });
+  }
+
+  if (mapViewport && worldCanvas) {
+    document.querySelectorAll("[data-map-zoom]").forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var action = btn.dataset.mapZoom;
+        if (action === "reset") {
+          setMapTransform(1, 0, 0);
+          return;
+        }
+        var w = mapViewport.clientWidth;
+        var h = mapViewport.clientHeight;
+        var factor = action === "in" ? 1.4 : 1 / 1.4;
+        var newScale = Math.max(mapState.minScale, Math.min(mapState.maxScale, mapState.scale * factor));
+        var ratio = newScale / mapState.scale;
+        setMapTransform(newScale, w * 0.5 - (w * 0.5 - mapState.x) * ratio, h * 0.5 - (h * 0.5 - mapState.y) * ratio);
+      });
+    });
+
+    mapViewport.addEventListener("wheel", function (e) {
+      e.preventDefault();
+      var rect = mapViewport.getBoundingClientRect();
+      var cx = e.clientX - rect.left;
+      var cy = e.clientY - rect.top;
+      var factor = e.deltaY < 0 ? 1.18 : 1 / 1.18;
+      var newScale = Math.max(mapState.minScale, Math.min(mapState.maxScale, mapState.scale * factor));
+      var ratio = newScale / mapState.scale;
+      setMapTransform(newScale, cx - (cx - mapState.x) * ratio, cy - (cy - mapState.y) * ratio);
+    }, { passive: false });
+
+    var dragging = false;
+    var startX = 0, startY = 0, origX = 0, origY = 0;
+    mapViewport.addEventListener("pointerdown", function (e) {
+      if (e.target.closest(".map-controls") || e.target.closest(".map-region-tabs") || e.target.closest(".map-marker")) return;
+      dragging = true;
+      startX = e.clientX;
+      startY = e.clientY;
+      origX = mapState.x;
+      origY = mapState.y;
+      mapViewport.classList.add("is-dragging");
+      mapViewport.setPointerCapture(e.pointerId);
+    });
+    mapViewport.addEventListener("pointermove", function (e) {
+      if (!dragging) return;
+      setMapTransform(mapState.scale, origX + (e.clientX - startX), origY + (e.clientY - startY));
+    });
+    function endDrag(e) {
+      if (!dragging) return;
+      dragging = false;
+      mapViewport.classList.remove("is-dragging");
+      if (e && e.pointerId !== undefined) {
+        try { mapViewport.releasePointerCapture(e.pointerId); } catch (err) {}
+      }
+    }
+    mapViewport.addEventListener("pointerup", endDrag);
+    mapViewport.addEventListener("pointercancel", endDrag);
+    window.addEventListener("resize", function () {
+      setMapTransform(mapState.scale, mapState.x, mapState.y);
+    });
+  }
+
+  
+  document.querySelectorAll("[data-map-pin]").forEach(function (pin) {
+    pin.addEventListener("click", function () {
+      document.querySelectorAll("[data-map-pin]").forEach(function (p) {
+        p.classList.toggle("is-active", p.dataset.mapPin === pin.dataset.mapPin);
+      });
+      if (!pin.dataset.galleryFilter) {
+        focusMapOnMarker(pin);
       }
     });
   });

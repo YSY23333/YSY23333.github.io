@@ -7,8 +7,8 @@
 
 # Site Settings
 title                    : "Siyu You"
-description              : "Siyu You's personal page — research, photography, piano, and everyday notes."
-url                      : "https://ysy23333.github.io"
+description              : "Siyu You's personal page — signal processing, sensing systems, projects, and everyday notes."
+url                      : "https://siyuyou.cv"
 baseurl                  : ""
 repository               : "YSY23333/YSY23333.github.io"
 google_scholar_stats_use_cdn : true
@@ -24,6 +24,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Siyu You"
+  bio              : "UESTC & University of Glasgow"
   avatar           : "images/profile-square-v2.jpg"
   location         : "Chengdu, China"
   employer         :
@@ -57,7 +58,7 @@ author:
   weibo            :
   xing             :
   youtube          :
-  wikipedia        :
+  wikipedia        : 
 
 
 # Reading Files

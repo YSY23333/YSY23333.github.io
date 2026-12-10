@@ -2,7 +2,7 @@
 permalink: /gallery/
 title: Gallery
 excerpt: A map of places and a growing collection of everyday photographs.
-author_profile: true
+author_profile: false
 ---
 
 <section class="life-hero life-hero--gallery">
@@ -25,19 +25,46 @@ author_profile: true
     </div>
     <p><span class="map-live-dot" aria-hidden="true"></span> Select a marker to filter the photo log</p>
   </div>
-  <div class="world-map__stage">
-    {% include world-map.html %}
-    {% for location in site.data.gallery %}
-      <button class="map-marker" type="button" style="--marker-x: {{ location.x }}%; --marker-y: {{ location.y }}%;" data-gallery-filter="{{ location.id }}" data-name="{{ location.name }}" data-note="{{ location.note | escape }}" aria-label="Show photographs from {{ location.name }}" aria-pressed="false">
-        <span class="map-marker__ripple" aria-hidden="true"></span>
-        <span class="map-marker__dot" aria-hidden="true"></span>
-        <span class="map-marker__label">{{ location.name }}<small>{{ location.country }}</small></span>
-      </button>
-    {% endfor %}
+  <div class="world-map__stage" data-map-viewport>
+    <div class="map-region-tabs" role="group" aria-label="Map region presets">
+      <button class="map-region-btn is-active" type="button" data-map-region="world">World</button>
+      <button class="map-region-btn" type="button" data-map-region="china">China</button>
+      <button class="map-region-btn" type="button" data-map-region="europe">Europe</button>
+    </div>
+    <div class="map-controls" aria-label="Map zoom controls">
+      <button class="map-control-btn" type="button" data-map-zoom="in" aria-label="Zoom in"><i class="fas fa-plus" aria-hidden="true"></i></button>
+      <button class="map-control-btn" type="button" data-map-zoom="out" aria-label="Zoom out"><i class="fas fa-minus" aria-hidden="true"></i></button>
+      <button class="map-control-btn map-control-btn--reset" type="button" data-map-zoom="reset" aria-label="Reset map view">1×</button>
+    </div>
+    <div class="china-province-badge" data-province-badge hidden></div>
+    <div class="world-map__canvas" data-map-canvas="world">
+      {% include world-map.html %}
+      {% for pin in site.data.map_pins %}
+        {% if pin.x %}
+          <button class="map-marker{% if pin.gallery_id %} map-marker--has-story{% endif %}" type="button" style="--marker-x: {{ pin.x }}%; --marker-y: {{ pin.y }}%;" data-map-pin="{{ pin.id }}" {% if pin.gallery_id %}data-gallery-filter="{{ pin.gallery_id }}"{% endif %} data-x="{{ pin.x }}" data-y="{{ pin.y }}" data-name="{{ pin.name }}" aria-label="{{ pin.name }}" aria-pressed="false">
+            <span class="map-marker__ripple" aria-hidden="true"></span>
+            <span class="map-marker__dot" aria-hidden="true"></span>
+            <span class="map-marker__label">{{ pin.name }}<small>{{ pin.country | default: pin.subtitle }}</small></span>
+          </button>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="world-map__canvas china-map__canvas" data-map-canvas="china" hidden>
+      {% include china-map.html %}
+      {% for pin in site.data.map_pins %}
+        {% if pin.china_x %}
+          <button class="map-marker map-marker--china{% if pin.gallery_id %} map-marker--has-story{% endif %}" type="button" style="--marker-x: {{ pin.china_x }}%; --marker-y: {{ pin.china_y }}%;" data-map-pin="{{ pin.id }}" data-label-pos="{{ pin.label_pos | default: 'right' }}" {% if pin.gallery_id %}data-gallery-filter="{{ pin.gallery_id }}"{% endif %} data-x="{{ pin.china_x }}" data-y="{{ pin.china_y }}" data-name="{{ pin.name }}" aria-label="{{ pin.name }}" aria-pressed="false">
+            <span class="map-marker__ripple" aria-hidden="true"></span>
+            <span class="map-marker__dot" aria-hidden="true"></span>
+            <span class="map-marker__label">{{ pin.name }}</span>
+          </button>
+        {% endif %}
+      {% endfor %}
+    </div>
   </div>
   <div class="travel-map__footer">
-    <span>{{ site.data.gallery.size }} locations</span>
-    <span>More pins will appear as the collection grows</span>
+    <span>{{ site.data.map_pins.size }} destinations · 2 loop routes</span>
+    <span class="map-legend"><i class="map-legend__dot map-legend__dot--story" aria-hidden="true"></i> With stories &nbsp;·&nbsp; <i class="map-legend__dot" aria-hidden="true"></i> Visited</span>
   </div>
 </section>
 
@@ -54,7 +81,7 @@ author_profile: true
   <div class="gallery-filters" aria-label="Filter photographs by location">
     <button class="life-filter is-active" type="button" data-gallery-filter="all" aria-pressed="true">All places</button>
     {% for location in site.data.gallery %}
-      <button class="life-filter" type="button" data-gallery-filter="{{ location.id }}" aria-pressed="false">{{ location.name }}</button>
+      <button class="life-filter" type="button" data-gallery-filter="{{ location.id }}" data-gallery-name="{{ location.name }}" data-gallery-note="{{ location.note | escape }}" aria-pressed="false">{{ location.name }}</button>
     {% endfor %}
   </div>
 
