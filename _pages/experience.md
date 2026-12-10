@@ -255,12 +255,33 @@ redirect_from:
     <span class="skill-logo-chip"><img src="{{ '/images/logos/scikitlearn.svg' | relative_url }}" alt="Scikit-learn logo"> Scikit-learn</span>
     <span class="skill-logo-chip"><img src="{{ '/images/logos/latex.svg' | relative_url }}" alt="LaTeX logo"> LaTeX</span>
   </div>
-- **Languages and Test Scores**
-  Mandarin Chinese (Native), English (IELTS 7.5), GRE 324 (Q168, V156).
-{: .skills-grid}
+{: .skills-grid .skills-grid--two}
 
-<div class="interest-list">
-  <span><i class="fas fa-fw fa-music" aria-hidden="true"></i> Piano</span>
-  <span><i class="fas fa-fw fa-camera" aria-hidden="true"></i> Photography</span>
+<div class="profile-meta-grid">
+  <div class="profile-meta-block">
+    <p class="profile-meta-block__title">Languages &amp; Test Scores</p>
+    <dl class="profile-meta-list">
+      <div><dt>Mandarin Chinese</dt><dd>Native</dd></div>
+      <div><dt>English</dt><dd>IELTS 7.5</dd></div>
+      <div><dt>GRE</dt><dd>324 (Q168, V156)</dd></div>
+    </dl>
+  </div>
+  <div class="profile-meta-block">
+    <p class="profile-meta-block__title">Interests</p>
+    <ul class="profile-interest-list">
+      <li>
+        <a href="{{ '/gallery/#repertoire' | relative_url }}">
+          <span><i class="fas fa-fw fa-music" aria-hidden="true"></i> Piano</span>
+          <small>Repertoire log →</small>
+        </a>
+      </li>
+      <li>
+        <a href="{{ '/gallery/' | relative_url }}">
+          <span><i class="fas fa-fw fa-camera" aria-hidden="true"></i> Photography</span>
+          <small>Travel &amp; photo log →</small>
+        </a>
+      </li>
+    </ul>
+  </div>
 </div>
 </section>
