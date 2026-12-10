@@ -28,7 +28,6 @@ redirect_from:
     <div class="edu-card__meta">
       <span class="edu-card__pill"><strong>GPA:</strong> 3.91 / 4.00</span>
       <span class="edu-card__pill"><strong>Average Score:</strong> 89.12 / 100</span>
-      <span class="edu-card__pill"><strong>Rank:</strong> 17 / 246 (Top 6.9%)</span>
       <span class="edu-card__pill">Joint Dual-Degree Programme with University of Glasgow</span>
     </div>
   </article>
@@ -63,7 +62,7 @@ redirect_from:
         <img class="edu-card__logo edu-card__logo--wide" src="{{ '/images/logos/shokz-logo.png' | relative_url }}" alt="Shokz Technology logo">
         <div>
           <p class="edu-card__name">Shokz Technology</p>
-          <p class="edu-card__place">Digital Health Research Team</p>
+          <p class="edu-card__place">Digital Health Research Team · Shenzhen, China</p>
         </div>
       </div>
       <span class="edu-card__period">2026.08 – 2026.10</span>

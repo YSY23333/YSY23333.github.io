@@ -30,12 +30,6 @@
       orientation: portrait
       alt: Golden afternoon sunlight on a willow tree standing in Erhai Lake
       caption: Warm late-afternoon sun catching the leaves and ripples along the lakeshore.
-    - image: /images/gallery/dali-erhai-day.jpg
-      title: Afternoon above the bay
-      date: "2025.11"
-      orientation: landscape
-      alt: Clear afternoon panorama overlooking Dali and Erhai Lake
-      caption: Looking down toward the bay in crisp November sunlight.
     - image: /images/gallery/dali-shoreline-reeds.jpg
       title: Reeds by the water
       date: "2025.11"
@@ -56,3 +50,49 @@
       orientation: landscape
       alt: Snow-covered peak of Jade Dragon Snow Mountain under a deep blue sky
       caption: Above the wooden boardwalks at 4,500 meters, with snowfields under a clear November sky.
+
+- id: shenzhen
+  name: Shenzhen
+  country: China
+  x: 79.242
+  y: 36.821
+  china_x: 64.446
+  china_y: 83.772
+  note: Sea cliffs, coastal trails, and bright Pacific light on the eastern peninsula.
+  photos:
+    - image: /images/gallery/shenzhen-coast-01.jpg
+      title: Rocks and sea mist
+      date: Shenzhen
+      orientation: landscape
+      alt: Coastal rocks and silhouette against distant headland in Shenzhen
+      caption: Afternoon tide washing over dark coastal rocks along the eastern peninsula.
+    - image: /images/gallery/shenzhen-cliff-02.jpg
+      title: Sea cliff and pavilion
+      date: Shenzhen
+      orientation: portrait
+      alt: Steep rocky sea cliff dropping into clear blue water in Shenzhen
+      caption: Sheer coastal rock rising above deep blue water along the cliffside trail.
+    - image: /images/gallery/shenzhen-boardwalk-03.jpg
+      title: Along the cliff boardwalk
+      date: Shenzhen
+      orientation: portrait
+      alt: Wooden coastal boardwalk overlooking blue sea and a boat wake in Shenzhen
+      caption: A boat cutting a white wake across the bay below the coastal boardwalk.
+    - image: /images/gallery/shenzhen-flag-04.jpg
+      title: Red flag on the point
+      date: Shenzhen
+      orientation: landscape
+      alt: Backlit sea waves with a red flag on the rocky headland in Shenzhen
+      caption: Backlit waves sparkling around the rocky point.
+    - image: /images/gallery/shenzhen-ridge-05.jpg
+      title: Down the green ridge
+      date: Shenzhen
+      orientation: landscape
+      alt: Panoramic view down a green coastal ridge trail toward the sea in Shenzhen
+      caption: Looking down the ridge trail toward the cove and open sea.
+    - image: /images/gallery/shenzhen-sea-06.jpg
+      title: Open water beyond the leaves
+      date: Shenzhen
+      orientation: portrait
+      alt: Deep blue sea and single boat wake framed by coastal foliage in Shenzhen
+      caption: A lone boat crossing the deep blue water framed by hillside greenery.

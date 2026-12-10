@@ -8,35 +8,59 @@ excerpt: Open-source tools and research infrastructure for sensing systems.
 # Projects {#projects}
 
 <div class="project-card">
-  <p class="project-card__eyebrow">WiFi sensing · Research infrastructure</p>
+  <p class="project-card__eyebrow">WiFi Sensing · Open-Source Infrastructure</p>
   <h2>WiSenseHub</h2>
   <p class="project-card__subtitle">A unified data hub for WiFi sensing</p>
-  <p>An open-source collaboration with Prof. Hanqing Guo at Indiana University Bloomington, covering 25 public WiFi sensing datasets. The project provides dataset-specific adapters, unified CSI representations, standardized preprocessing pipelines, cross-domain evaluation protocols, automated data conversion, quality assessment, and interactive visualization.</p>
+  <p>An open-source collaboration with Prof. Hanqing Guo at Indiana University Bloomington, unifying 25 public WiFi sensing datasets under standardized CSI representations, dataset-specific adapters, preprocessing pipelines, cross-domain evaluation protocols, automated conversion, quality checks, and interactive visualization.</p>
+  <div class="project-card__meta">
+    <span><strong>Coverage:</strong> 25 public datasets</span>
+    <span><strong>Stack:</strong> Python, PyTorch</span>
+    <span><strong>Collaboration:</strong> Indiana University Bloomington</span>
+  </div>
   <div class="project-card__links">
     <a href="https://github.com/YSY23333/WiSenseHub" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
     <a href="https://ysy23333.github.io/WiSenseHub/" target="_blank" rel="noopener">Project website <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
   </div>
 </div>
 
-<div class="project-card">
-  <p class="project-card__eyebrow">Nondestructive testing · IEEE ICASSP 2027</p>
-  <h2>CFO-MFL-Demo</h2>
-  <p class="project-card__subtitle">Minimal tri-axis MFL demo for steel wire rope inspection</p>
-  <p>A lightweight Python demonstration accompanying our paper on channel-first temporal-offset modeling for tri-axis magnetic flux leakage (MFL) signals, featuring a real tri-axis MFL inspection example for robust and efficient local flaw detection.</p>
-  <div class="project-card__links">
-    <a href="https://github.com/YSY23333/CFO-MFL-Demo" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-    <a href="https://arxiv.org/abs/2609.15440" target="_blank" rel="noopener">arXiv <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+<div class="projects-grid">
+  <div class="project-card">
+    <p class="project-card__eyebrow">Nondestructive Testing · IEEE ICASSP 2027</p>
+    <h2>CFO-MFL-Demo</h2>
+    <p class="project-card__subtitle">Minimal tri-axis MFL demo for steel wire rope inspection</p>
+    <div class="project-card__thumb">
+      <img src="{{ '/images/papers/cfo-mfl.png' | relative_url }}" alt="CFO-MFL tri-axis signals illustration" loading="lazy">
+    </div>
+    <p>Lightweight Python demonstration accompanying our paper on channel-first temporal-offset modeling for tri-axis magnetic flux leakage (MFL) signals, featuring a real inspection example for robust local flaw detection.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/YSY23333/CFO-MFL-Demo" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+      <a href="https://arxiv.org/abs/2609.15440" target="_blank" rel="noopener">arXiv <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+    </div>
   </div>
-</div>
 
-<div class="project-card">
-  <p class="project-card__eyebrow">Nondestructive testing · IEEE Sensors Journal 2025</p>
-  <h2>AS-TFO</h2>
-  <p class="project-card__subtitle">Adaptive pyramid image fusion across spatial sampling resolution</p>
-  <p>Official MATLAB implementation for local flaw detection in steel wire ropes using adaptive pyramid image fusion across spatial sampling resolutions, addressing multi-resolution inspection consistency.</p>
-  <div class="project-card__links">
-    <a href="https://github.com/YSY23333/AS-TFO" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-    <a href="https://doi.org/10.1109/JSEN.2025.3564297" target="_blank" rel="noopener">Paper <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+  <div class="project-card">
+    <p class="project-card__eyebrow">Nondestructive Testing · IEEE Sensors Journal 2025</p>
+    <h2>AS-TFO</h2>
+    <p class="project-card__subtitle">Adaptive pyramid image fusion across spatial resolution</p>
+    <div class="project-card__thumb">
+      <img src="{{ '/images/papers/as-tfo.png' | relative_url }}" alt="AS-TFO pyramid image fusion illustration" loading="lazy">
+    </div>
+    <p>Official MATLAB implementation for steel wire rope local flaw detection using adaptive pyramid image fusion across spatial sampling resolutions, addressing multi-resolution inspection consistency.</p>
+    <div class="project-card__links">
+      <a href="https://github.com/YSY23333/AS-TFO" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+      <a href="https://doi.org/10.1109/JSEN.2025.3564297" target="_blank" rel="noopener">Paper <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <p class="project-card__eyebrow">Undergraduate Thesis · Outstanding Thesis (Top 10%)</p>
+    <h2>WiFi-LLM</h2>
+    <p class="project-card__subtitle">Bridging WiFi CSI and large language models</p>
+    <p>Senior undergraduate thesis project exploring how large language models can align with and reason over WiFi Channel State Information (CSI) for contactless human sensing and activity understanding.</p>
+    <div class="project-card__meta">
+      <span><strong>Award:</strong> Outstanding Thesis (Top 10%)</span>
+      <span><strong>Domain:</strong> WiFi CSI, Multimodal LLM</span>
+    </div>
   </div>
 </div>
 </section>
