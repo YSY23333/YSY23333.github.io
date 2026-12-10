@@ -119,7 +119,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
 
   <article class="paper-card">
     <div class="paper-card__thumb">
-      <img src="{{ '/images/papers/signal-matrix-cnn.svg' | relative_url }}" alt="Signal matrix CNN illustration" loading="lazy">
+      <img src="{{ '/images/papers/signal-matrix-padding.svg' | relative_url }}" alt="Signal matrix with padding rows and boundary arrows" loading="lazy">
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://ieeexplore.ieee.org/document/11120707/" target="_blank" rel="noopener">A Signal Matrix-Based Local Flaw Detection Framework for Steel Wire Ropes Using Convolutional Neural Networks</a></p>

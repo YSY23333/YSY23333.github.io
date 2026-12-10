@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1123 506" width="1123" height="506" role="img" aria-labelledby="title desc">
+  <title id="title">Signal matrix padding</title>
+  <desc id="desc">A signal matrix with two padded rows at the top and bottom, surrounded by a dashed boundary and red padding arrows.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e83a2e"/>
+    </marker>
+  </defs>
+
+  <rect width="1123" height="506" fill="#ffffff"/>
+  <rect x="280" y="7" width="589" height="491" fill="none" stroke="#202020" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+  <g fill="#c9deea">
+    <rect x="298" y="24" width="581" height="48"/>
+    <rect x="298" y="388" width="581" height="48"/>
+  </g>
+  <g fill="#e5c4bf">
+    <rect x="298" y="76" width="581" height="48"/>
+    <rect x="298" y="440" width="581" height="48"/>
+  </g>
+
+  <g stroke="#171717" stroke-width="2.6" fill="none">
+    <rect x="296" y="22" width="585" height="468" stroke-width="3.4"/>
+    <path d="M296 74 H881 M296 126 H881 M296 178 H881 M296 334 H881 M296 386 H881 M296 438 H881"/>
+    <path d="M361 22 V178 M426 22 V178 M491 22 V178 M556 22 V178 M621 22 V178 M686 22 V178 M751 22 V178 M816 22 V178"/>
+    <path d="M361 334 V438 M426 334 V438 M491 334 V438 M556 334 V438 M621 334 V438 M686 334 V438 M751 334 V438 M816 334 V438"/>
+  </g>
+
+  <g fill="#171717">
+    <circle cx="386" cy="212" r="4.5"/>
+    <circle cx="386" cy="256" r="4.5"/>
+    <circle cx="386" cy="300" r="4.5"/>
+    <circle cx="790" cy="212" r="4.5"/>
+    <circle cx="790" cy="256" r="4.5"/>
+    <circle cx="790" cy="300" r="4.5"/>
+  </g>
+
+  <text x="588" y="270" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="44" font-weight="700" fill="#111111">Signal Matrix</text>
+
+  <g fill="none" stroke="#e83a2e" stroke-width="4.5" stroke-dasharray="8 8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M292 150 H218 V470 H289" marker-end="url(#arrow)"/>
+    <path d="M885 100 H942 V470 H890" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="72" y="256" font-family="'Times New Roman', Georgia, serif" font-size="44" font-weight="700" fill="#111111">Padding</text>
+  <text x="949" y="256" font-family="'Times New Roman', Georgia, serif" font-size="44" font-weight="700" fill="#111111">Padding</text>
+</svg>
