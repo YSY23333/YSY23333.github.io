@@ -12,11 +12,6 @@ author_profile: false
   <span class="life-hero__index">PHOTO LOG · 2026 →</span>
 </section>
 
-<aside class="sample-notice">
-  <span>Template preview</span>
-  All photographs are sample illustrations. Replace the files in <code>images/gallery/</code> and edit <code>_data/gallery.yml</code>.
-</aside>
-
 <section class="travel-map" id="travel-map" aria-labelledby="travel-map-title">
   <div class="travel-map__header">
     <div>
@@ -71,14 +66,14 @@ author_profile: false
 <section class="photo-log" id="photo-log" aria-labelledby="photo-log-title">
   <div class="photo-log__header">
     <div>
-      <p class="section-kicker">Chapter 02 · Photo log</p>
-      <h2 id="photo-log-title"><span data-gallery-current>All moments</span></h2>
-      <p data-gallery-note>Every place has a different rhythm. Open any frame for a closer look.</p>
+      <p class="section-kicker">Chapter 02 · Albums</p>
+      <h2 id="photo-log-title"><span data-gallery-current>All places</span></h2>
+      <p data-gallery-note>Select an album to browse the full set of photographs without leaving the map.</p>
     </div>
-    <div class="photo-log__count"><strong data-gallery-count>06</strong><span>frames</span></div>
+    <div class="photo-log__count"><strong data-gallery-count>{% if site.data.gallery.size < 10 %}0{% endif %}{{ site.data.gallery.size }}</strong><span>albums</span></div>
   </div>
 
-  <div class="gallery-filters" aria-label="Filter photographs by location">
+  <div class="gallery-filters" aria-label="Filter albums by location">
     <button class="life-filter is-active" type="button" data-gallery-filter="all" aria-pressed="true">All places</button>
     {% for location in site.data.gallery %}
       <button class="life-filter" type="button" data-gallery-filter="{{ location.id }}" data-gallery-name="{{ location.name }}" data-gallery-note="{{ location.note | escape }}" aria-pressed="false">{{ location.name }}</button>
@@ -87,27 +82,97 @@ author_profile: false
 
   <div class="gallery-wall">
     {% for location in site.data.gallery %}
-      {% for photo in location.photos %}
-        <button class="gallery-card gallery-card--{{ photo.orientation }}" type="button" data-gallery-card data-location="{{ location.id }}" data-full="{{ photo.image | relative_url }}" data-title="{{ photo.title | escape }}" data-place="{{ location.name }}, {{ location.country }}" data-caption="{{ photo.caption | escape }}">
-          <span class="gallery-card__image">
-            <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy">
-            <span class="gallery-card__sample">Sample</span>
-          </span>
-          <span class="gallery-card__meta">
-            <span><strong>{{ photo.title }}</strong><small>{{ location.name }} · {{ photo.date }}</small></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
-      {% endfor %}
+      {% assign cover = location.photos.first %}
+      <button class="gallery-card gallery-card--landscape" type="button" data-gallery-card data-location="{{ location.id }}" data-place="{{ location.name }}, {{ location.country }}">
+        <span class="gallery-card__image">
+          <img src="{{ cover.image | relative_url }}" alt="{{ cover.alt | escape }}" loading="lazy">
+          {% if cover.image contains ".svg" %}<span class="gallery-card__sample">Sample</span>{% endif %}
+          <span class="gallery-card__count">{{ location.photos.size }} {% if location.photos.size == 1 %}frame{% else %}frames{% endif %}</span>
+        </span>
+        <span class="gallery-card__meta">
+          <span><strong>{{ location.name }}</strong><small>{{ location.country }} · {{ cover.date }}</small></span>
+          <i class="fas fa-images" aria-hidden="true"></i>
+        </span>
+        <script type="application/json" class="album-photos-json">[
+          {% for photo in location.photos %}
+            {
+              "image": {{ photo.image | relative_url | jsonify }},
+              "title": {{ photo.title | jsonify }},
+              "date": {{ photo.date | jsonify }},
+              "caption": {{ photo.caption | jsonify }}
+            }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]</script>
+      </button>
     {% endfor %}
   </div>
 </section>
 
-<dialog class="lightbox" aria-label="Photograph viewer">
-  <button class="lightbox__close" type="button" aria-label="Close photograph"><i class="fas fa-times" aria-hidden="true"></i></button>
+
+<section class="repertoire-section" id="repertoire" aria-labelledby="repertoire-title">
+  <div class="photo-log__header">
+    <div>
+      <p class="section-kicker">Chapter 03 · Repertoire</p>
+      <h2 id="repertoire-title">Pieces at the piano</h2>
+      <p>A personal log of pieces I've practiced along the way—click any composer to expand.</p>
+    </div>
+    {% assign total_pieces = 0 %}
+    {% for group in site.data.repertoire %}
+      {% for comp in group.composers %}
+        {% for sub in comp.groups %}
+          {% assign total_pieces = total_pieces | plus: sub.pieces.size %}
+        {% endfor %}
+      {% endfor %}
+    {% endfor %}
+    <div class="photo-log__count"><strong>{{ total_pieces }}</strong><span>works</span></div>
+  </div>
+
+  <div class="repertoire-groups">
+    {% for group in site.data.repertoire %}
+      <div class="repertoire-group">
+        <h3 class="repertoire-group__title">{{ group.style }}</h3>
+        <div class="repertoire-list">
+          {% for comp in group.composers %}
+            {% assign comp_total = 0 %}
+            {% for sub in comp.groups %}
+              {% assign comp_total = comp_total | plus: sub.pieces.size %}
+            {% endfor %}
+            <details class="repertoire-accordion">
+              <summary class="repertoire-accordion__summary">
+                <span class="repertoire-accordion__composer">{{ comp.name }}</span>
+                <span class="repertoire-accordion__right">
+                  <span class="repertoire-accordion__count">{{ comp_total }} {% if comp_total == 1 %}work{% else %}works{% endif %}</span>
+                  <i class="fas fa-chevron-right repertoire-accordion__chevron" aria-hidden="true"></i>
+                </span>
+              </summary>
+              <div class="repertoire-accordion__body">
+                {% for sub in comp.groups %}
+                  <div class="repertoire-subgroup">
+                    <span class="repertoire-subgroup__label">{{ sub.category }}</span>
+                    <ul class="repertoire-subgroup__list">
+                      {% for piece in sub.pieces %}
+                        <li>{{ piece }}</li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                {% endfor %}
+              </div>
+            </details>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<dialog class="lightbox" aria-label="Album photograph viewer">
+  <button class="lightbox__close" type="button" aria-label="Close album"><i class="fas fa-times" aria-hidden="true"></i></button>
   <button class="lightbox__nav lightbox__nav--previous" type="button" aria-label="Previous photograph"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
   <figure>
-    <div class="lightbox__image-wrap"><img alt=""></div>
+    <div class="lightbox__stage">
+      <div class="lightbox__image-wrap"><img alt=""></div>
+      <div class="lightbox__thumbs" data-lightbox-thumbs aria-label="Album thumbnails"></div>
+    </div>
     <figcaption>
       <p class="lightbox__place"></p>
       <h3></h3>

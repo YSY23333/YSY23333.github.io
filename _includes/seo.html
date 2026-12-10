@@ -34,25 +34,46 @@
   {% assign seo_author_twitter = seo_author_twitter | replace: "@", "" %}
 {% endif %}
 
+{% assign seo_title = page.title %}
+{% if seo_title and seo_title != '' %}
+  {% capture full_seo_title %}{{ seo_title | escape }} | {{ site.title }}{% endcapture %}
+{% else %}
+  {% capture full_seo_title %}{{ site.title }} | Personal Page{% endcapture %}
+{% endif %}
+{% assign og_image_path = page.og_image | default: site.og_image | default: '/images/og-card.png' %}
+{% if seo_url %}
+  {% assign og_image_url = og_image_path | prepend: seo_url %}
+{% else %}
+  {% assign og_image_url = og_image_path | absolute_url %}
+{% endif %}
+
+<meta property="og:type" content="website">
 <meta property="og:locale" content="en">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{% if page.title and page.title != '' %}{{ page.title | escape }} | {{ site.title }}{% else %}{{ site.title }} | Personal Page{% endif %}">
+<meta property="og:title" content="{{ full_seo_title | strip }}">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
+{% if seo_description %}
   <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
+<meta property="og:image" content="{{ og_image_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ full_seo_title | strip }}">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ full_seo_title | strip }}">
+{% if seo_description %}
+  <meta name="twitter:description" content="{{ seo_description }}">
+{% endif %}
+<meta name="twitter:image" content="{{ og_image_url }}">
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">
-  <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
-  <meta name="twitter:description" content="{{ seo_description }}">
-  <meta name="twitter:url" content="{{ canonical_url }}">
-
   {% if seo_author_twitter %}
     <meta name="twitter:creator" content="@{{ seo_author_twitter }}">
   {% endif %}

@@ -7,8 +7,9 @@
 
 # Site Settings
 title                    : "Siyu You"
-description              : "Siyu You's personal page — signal processing, sensing systems, projects, and everyday notes."
+description              : "Siyu You — UESTC & University of Glasgow. Engineering, open-source tools, travelogues, and everyday notes."
 url                      : "https://siyuyou.cv"
+og_image                 : "/images/og-card.png"
 baseurl                  : ""
 repository               : "YSY23333/YSY23333.github.io"
 google_scholar_stats_use_cdn : true

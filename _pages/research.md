@@ -13,7 +13,7 @@ Here are the main topics I've worked on over the past few years, along with the 
 <section class="content-section" markdown="1">
 ## 01 · Wearable and Physiological Sensing {#physiological-sensing}
 
-Using ECG, radar, and wearable sensors for physiological monitoring, user attribution, and activity recognition—trying to make measurements hold up across different people and noisy real-world conditions.
+Using ECG and wearable sensors for physiological monitoring, user attribution, and activity recognition—trying to make measurements hold up across different people and noisy real-world conditions.
 
 <div class="paper-list">
   <article class="paper-card">
@@ -32,7 +32,7 @@ Using ECG, radar, and wearable sensors for physiological monitoring, user attrib
 
   <article class="paper-card">
     <div class="paper-card__thumb">
-      <img src="{{ '/images/papers/dt4ecg.png' | relative_url }}" alt="DT4ECG illustration" loading="lazy">
+      <img src="{{ '/images/papers/dt4ecg.jpg' | relative_url }}" alt="DT4ECG illustration" loading="lazy">
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://doi.org/10.1088/2057-1976/aebbc3" target="_blank" rel="noopener">DT4ECG: A Subject-Aware ECG Monitoring Framework for Joint User Attribution and Human Activity Recognition</a></p>
@@ -40,20 +40,6 @@ Using ECG, radar, and wearable sensors for physiological monitoring, user attrib
       <p class="paper-card__venue"><em>Biomedical Physics &amp; Engineering Express</em>, vol. 12, no. 6, Art. no. 065017, 2026 · † Equal contribution</p>
       <div class="paper-card__links">
         <a href="https://doi.org/10.1088/2057-1976/aebbc3" target="_blank" rel="noopener">Paper</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="paper-card">
-    <div class="paper-card__thumb">
-      <img src="{{ '/images/papers/mmwave-vmd.svg' | relative_url }}" alt="mmWave VMD heartbeat estimation illustration" loading="lazy">
-    </div>
-    <div class="paper-card__body">
-      <p class="paper-card__title"><a href="https://doi.org/10.1109/SMC58881.2025.11342664" target="_blank" rel="noopener">Improved VMD Based Remote Heartbeat Estimation Utilizing 60GHz mmWave Radar</a></p>
-      <p class="paper-card__authors">Boyuan Gu, Yanhui Yang, <strong>Siyu You</strong>, Haiyang Sun, Shisheng Guo</p>
-      <p class="paper-card__venue"><em>IEEE International Conference on Systems, Man, and Cybernetics (SMC)</em>, 2025</p>
-      <div class="paper-card__links">
-        <a href="https://doi.org/10.1109/SMC58881.2025.11342664" target="_blank" rel="noopener">Paper</a>
       </div>
     </div>
   </article>
@@ -66,6 +52,20 @@ Using ECG, radar, and wearable sensors for physiological monitoring, user attrib
 Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside multimodal representation learning. My undergraduate thesis (**WiFi-LLM**) received **Outstanding Thesis (Top 10%)**, and **WiSenseHub** pulls together 25 public WiFi sensing datasets in one place.
 
 <div class="paper-list">
+
+  <article class="paper-card">
+    <div class="paper-card__thumb">
+      <img src="{{ '/images/papers/mmwave-vmd.jpg' | relative_url }}" alt="mmWave VMD heartbeat estimation illustration" loading="lazy">
+    </div>
+    <div class="paper-card__body">
+      <p class="paper-card__title"><a href="https://doi.org/10.1109/SMC58881.2025.11342664" target="_blank" rel="noopener">Improved VMD Based Remote Heartbeat Estimation Utilizing 60GHz mmWave Radar</a></p>
+      <p class="paper-card__authors">Boyuan Gu, Yanhui Yang, <strong>Siyu You</strong>, Haiyang Sun, Shisheng Guo</p>
+      <p class="paper-card__venue"><em>IEEE International Conference on Systems, Man, and Cybernetics (SMC)</em>, 2025</p>
+      <div class="paper-card__links">
+        <a href="https://doi.org/10.1109/SMC58881.2025.11342664" target="_blank" rel="noopener">Paper</a>
+      </div>
+    </div>
+  </article>
   <article class="paper-card">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/prvr-grounding.png' | relative_url }}" alt="Evidence grounding illustration" loading="lazy">
@@ -105,7 +105,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
 
   <article class="paper-card">
     <div class="paper-card__thumb">
-      <img src="{{ '/images/papers/uca-ilf.svg' | relative_url }}" alt="Uniform circular array ILF illustration" loading="lazy">
+      <img src="{{ '/images/papers/uca-ilf.jpg' | relative_url }}" alt="Uniform circular array ILF illustration" loading="lazy">
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://doi.org/10.1016/j.ndteint.2025.103403" target="_blank" rel="noopener">ILF Diagnosis for Steel Wire Ropes Based on Physical Information under Uniform Circular Array</a></p>
@@ -133,7 +133,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
 
   <article class="paper-card">
     <div class="paper-card__thumb">
-      <img src="{{ '/images/papers/phase-spectrum.svg' | relative_url }}" alt="Multiscale phase spectrum reconstruction illustration" loading="lazy">
+      <img src="{{ '/images/papers/phase-spectrum.jpg' | relative_url }}" alt="Multiscale phase spectrum reconstruction illustration" loading="lazy">
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://doi.org/10.1109/PHM-Xian66756.2025.11427823" target="_blank" rel="noopener">Weak Local Flaw Signal Detection Based on Multiscale Phase Spectrum Reconstruction for Steel Wire Ropes</a></p>

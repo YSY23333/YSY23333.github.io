@@ -26,9 +26,9 @@ redirect_from:
     </div>
     <p class="edu-card__degree">B.Eng. in Electronic Information Engineering</p>
     <div class="edu-card__meta">
-      <span class="edu-card__pill"><strong>GPA</strong> 3.91 / 4.00</span>
-      <span class="edu-card__pill"><strong>Average</strong> 89.12 / 100</span>
-      <span class="edu-card__pill"><strong>Rank</strong> 17 / 246 (Top 6.9%)</span>
+      <span class="edu-card__pill"><strong>GPA:</strong> 3.91 / 4.00</span>
+      <span class="edu-card__pill"><strong>Average Score:</strong> 89.12 / 100</span>
+      <span class="edu-card__pill"><strong>Rank:</strong> 17 / 246 (Top 6.9%)</span>
       <span class="edu-card__pill">Joint Dual-Degree Programme with University of Glasgow</span>
     </div>
   </article>
@@ -46,8 +46,31 @@ redirect_from:
     </div>
     <p class="edu-card__degree">B.Eng. (Hons) in Electronics and Electrical Engineering</p>
     <div class="edu-card__meta">
-      <span class="edu-card__pill"><strong>Honours</strong> First Class Honours</span>
+      <span class="edu-card__pill"><strong>Honours:</strong> First Class Honours</span>
       <span class="edu-card__pill">Joint Dual-Degree Programme with UESTC</span>
+    </div>
+  </article>
+</div>
+</section>
+
+<section class="content-section" markdown="1">
+# Industry Internship {#internship}
+
+<div class="edu-grid">
+  <article class="edu-card">
+    <div class="edu-card__header">
+      <div class="edu-card__school">
+        <img class="edu-card__logo edu-card__logo--wide" src="{{ '/images/logos/shokz-logo.png' | relative_url }}" alt="Shokz Technology logo">
+        <div>
+          <p class="edu-card__name">Shokz Technology</p>
+          <p class="edu-card__place">Digital Health Research Team</p>
+        </div>
+      </div>
+      <span class="edu-card__period">2026.08 – 2026.10</span>
+    </div>
+    <p class="edu-card__degree">Research Intern</p>
+    <div class="edu-card__meta">
+      <span class="edu-card__pill"><strong>Research Topic:</strong> Multimodal sleep apnea event detection &amp; personalized sleep agent</span>
     </div>
   </article>
 </div>
@@ -225,7 +248,14 @@ redirect_from:
 - **Machine Learning**
   Deep learning, self-supervised and representation learning, multi-task learning, few-shot learning, and domain generalization.
 - **Programming and Frameworks**
-  Python, MATLAB, C, PyTorch, Scikit-learn, and LaTeX.
+  <div class="skill-logos">
+    <span class="skill-logo-chip"><img src="{{ '/images/logos/python.svg' | relative_url }}" alt="Python logo"> Python</span>
+    <span class="skill-logo-chip"><img src="{{ '/images/logos/matlab.svg' | relative_url }}" alt="MATLAB logo"> MATLAB</span>
+    <span class="skill-logo-chip"><img src="{{ '/images/logos/c.svg' | relative_url }}" alt="C logo"> C</span>
+    <span class="skill-logo-chip"><img src="{{ '/images/logos/pytorch.svg' | relative_url }}" alt="PyTorch logo"> PyTorch</span>
+    <span class="skill-logo-chip"><img src="{{ '/images/logos/scikitlearn.svg' | relative_url }}" alt="Scikit-learn logo"> Scikit-learn</span>
+    <span class="skill-logo-chip"><img src="{{ '/images/logos/latex.svg' | relative_url }}" alt="LaTeX logo"> LaTeX</span>
+  </div>
 - **Languages and Test Scores**
   Mandarin Chinese (Native), English (IELTS 7.5), GRE 324 (Q168, V156).
 {: .skills-grid}

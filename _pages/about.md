@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Siyu You's personal page — signal processing, sensing systems, projects, and everyday notes."
+excerpt: "Siyu You's personal page — engineering, open-source tools, and notes from along the way."
 author_profile: true
 redirect_from: 
   - /about/
@@ -11,20 +11,11 @@ redirect_from:
 
 <section class="hero" id="about-me" markdown="1">
 <canvas class="hero__canvas" aria-hidden="true"></canvas>
-<p class="hero__eyebrow"><span class="status-dot" aria-hidden="true"></span> About me</p>
+<p class="hero__eyebrow"><span class="status-dot" aria-hidden="true"></span> Chengdu, China</p>
 <h1 class="hero__title">Hello, I'm <span>Siyu.</span></h1>
-<p class="hero__intro">Welcome to my corner of the web—a place for the work I care about, things I'm building, and notes along the way.</p>
+<p class="hero__intro">I'm from Chengdu, China, and I graduated with dual bachelor's degrees in Electronic Information Engineering from UESTC and Electronics and Electrical Engineering from the University of Glasgow.</p>
 
-I graduated with dual engineering degrees from the University of Electronic Science and Technology of China (UESTC) and the University of Glasgow. Most of my work explores how physical signals and machine learning come together in sensing systems, from physiological monitoring and wireless perception to industrial inspection.
-
-Away from screens and sensors, I spend time at the piano, take photos on the road, and jot down moments worth keeping.
-
-<div class="research-tags" aria-label="Interests">
-  <span>Biosignals &amp; Wearables</span>
-  <span>RF &amp; Wireless Sensing</span>
-  <span>Nondestructive Testing</span>
-  <span>Representation Learning</span>
-</div>
+This site is where I keep my work, open-source projects, and background, alongside moments from everyday life and hobbies.
 
 <div class="hero__actions">
   <a class="button button--primary" href="{{ '/research/' | relative_url }}" target="_self">Research &amp; Publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
@@ -45,45 +36,32 @@ Away from screens and sensors, I spend time at the piano, take photos on the roa
 </section>
 
 <section class="content-section content-section--last" markdown="1">
-# Explore {#explore}
+# Index {#index}
 
-<p>A few corners of this site — papers, open-source projects, background, notes, and photographs.</p>
-
-<div class="explore-grid">
-  <a class="explore-card" href="{{ '/research/' | relative_url }}" target="_self">
-    <span class="explore-card__index">01</span>
-    <strong>Research &amp; Publications</strong>
-    <p>Topics I've worked on, along with published papers and drafts.</p>
+<div class="editorial-index">
+  <a class="editorial-index__row" href="{{ '/research/' | relative_url }}" target="_self">
+    <span class="editorial-index__label">Research</span>
+    <span class="editorial-index__desc">11 papers across physiological sensing, wireless perception, and NDT.</span>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
-  <a class="explore-card" href="{{ '/projects/' | relative_url }}" target="_self">
-    <span class="explore-card__index">02</span>
-    <strong>Projects</strong>
-    <p>Open-source tools and research implementations.</p>
+  <a class="editorial-index__row" href="{{ '/projects/' | relative_url }}" target="_self">
+    <span class="editorial-index__label">Projects</span>
+    <span class="editorial-index__desc">WiSenseHub and open-source engineering tools.</span>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
-  <a class="explore-card" href="{{ '/experience/' | relative_url }}" target="_self">
-    <span class="explore-card__index">03</span>
-    <strong>Experience</strong>
-    <p>Education, honors, academic service, and technical skills.</p>
+  <a class="editorial-index__row" href="{{ '/experience/' | relative_url }}" target="_self">
+    <span class="editorial-index__label">Experience</span>
+    <span class="editorial-index__desc">UESTC &amp; Glasgow education, honors, and academic service.</span>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
-  <a class="explore-card" href="{{ '/blog/' | relative_url }}" target="_self">
-    <span class="explore-card__index">04</span>
-    <strong>Blog</strong>
-    <p>Everyday notes on music, photography, and things worth remembering.</p>
+  <a class="editorial-index__row editorial-index__row--warm" href="{{ '/blog/' | relative_url }}" target="_self">
+    <span class="editorial-index__label">Blog</span>
+    <span class="editorial-index__desc">Short notes and essays outside engineering.</span>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
-  <a class="explore-card" href="{{ '/gallery/' | relative_url }}" target="_self">
-    <span class="explore-card__index">05</span>
-    <strong>Gallery</strong>
-    <p>A visual notebook of places and ordinary moments.</p>
-    <i class="fas fa-arrow-right" aria-hidden="true"></i>
-  </a>
-  <a class="explore-card" href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">
-    <span class="explore-card__index">06</span>
-    <strong>CV</strong>
-    <p>A concise summary of my background in PDF.</p>
+  <a class="editorial-index__row editorial-index__row--warm" href="{{ '/gallery/' | relative_url }}" target="_self">
+    <span class="editorial-index__label">Gallery</span>
+    <span class="editorial-index__desc">Interactive footprint map across 25 cities and photo log.</span>
     <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
 </div>

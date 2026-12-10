@@ -12,11 +12,6 @@ author_profile: false
   <span class="life-hero__index">JOURNAL · VOL. 01</span>
 </section>
 
-<aside class="sample-notice">
-  <span>Template preview</span>
-  The posts below are clearly marked samples. Replace them with your own stories in <code>_posts/</code>.
-</aside>
-
 <div class="blog-toolbar" aria-label="Filter blog posts">
   <div class="blog-filters">
     <button class="life-filter is-active" type="button" data-blog-filter="all" aria-pressed="true">All notes</button>
@@ -28,6 +23,7 @@ author_profile: false
   <span class="blog-count">{{ site.posts.size }} notes and counting</span>
 </div>
 
+{% if site.posts.size > 0 %}
 <div class="blog-grid">
   {% for post in site.posts %}
     {% assign primary_category = post.categories | first %}
@@ -43,12 +39,16 @@ author_profile: false
         <p>{{ post.excerpt | strip_html | truncate: 190 }}</p>
         <div class="blog-card__footer">
           <span>{{ reading_time }} min read</span>
-          {% if post.sample %}<span class="sample-chip">Sample</span>{% endif %}
           <i class="fas fa-arrow-right" aria-hidden="true"></i>
         </div>
       </a>
     </article>
   {% endfor %}
 </div>
+
+</div>
+{% else %}
+<p class="filter-empty">Notes and travelogues coming soon.</p>
+{% endif %}
 
 <p class="filter-empty" data-blog-empty hidden>No notes in this category yet.</p>

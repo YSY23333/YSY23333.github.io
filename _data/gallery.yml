@@ -1,72 +1,58 @@
 # Gallery content. Replace the sample SVG files and captions with your own memories.
-- id: chengdu
-  name: Chengdu
+- id: dali
+  name: Dali
   country: China
-  x: 76.118
-  y: 32.104
-  china_x: 49.730
-  china_y: 63.620
-  note: Campus paths, slow afternoons, and the texture of ordinary days.
+  china_x: 44.073
+  china_y: 76.127
+  note: Clouds along Cangshan, blue hour over Erhai, and unhurried light by the water.
   photos:
-    - image: /images/gallery/chengdu-01.svg
-      title: An unhurried afternoon
-      date: Sample memory 01
+    - image: /images/gallery/dali-dusk.jpg
+      title: Blue hour over Erhai
+      date: "2025.11"
       orientation: landscape
-      alt: Sample landscape illustration for Chengdu
-      caption: A sample frame for a quiet afternoon. Replace it with your own Chengdu photograph and story.
-    - image: /images/gallery/chengdu-02.svg
-      title: Along the tree-lined path
-      date: Sample memory 02
+      alt: Dusk view over Erhai Lake and Dali city lights
+      caption: Twilight settling over Erhai Lake as the city lights came on along the shore.
+    - image: /images/gallery/dali-boathouse.jpg
+      title: Gulls on the boathouse roof
+      date: "2025.11"
       orientation: portrait
-      alt: Sample campus path illustration for Chengdu
-      caption: A sample portrait frame for campus walks and everyday observations.
-
-- id: glasgow
-  name: Glasgow
-  country: United Kingdom
-  x: 49.058
-  y: 17.570
-  note: Rainy streets, old stone, and light that changes by the minute.
-  photos:
-    - image: /images/gallery/glasgow-01.svg
-      title: A city after rain
-      date: Sample memory 03
+      alt: Wooden boathouse on Erhai Lake with seagulls on the roof and Cangshan behind
+      caption: A quiet wooden pavilion on the water, with gulls resting under the morning mist of Cangshan.
+    - image: /images/gallery/dali-cangshan-clouds.jpg
+      title: Clouds hugging Cangshan
+      date: "2025.11"
       orientation: landscape
-      alt: Sample rainy skyline illustration for Glasgow
-      caption: A sample cityscape for your Glasgow memories, from rainy streets to unexpected clear skies.
-    - image: /images/gallery/glasgow-02.svg
-      title: Arches and quiet corridors
-      date: Sample memory 04
+      alt: Low white clouds along Cangshan Mountain reflected in Erhai Lake
+      caption: A band of low clouds drifting across the ridge while the lake stayed glass-calm.
+    - image: /images/gallery/dali-golden-willow.jpg
+      title: Late light through the willows
+      date: "2025.11"
       orientation: portrait
-      alt: Sample architecture illustration for Glasgow
-      caption: A sample architectural frame for university corridors, details, and study-day fragments.
+      alt: Golden afternoon sunlight on a willow tree standing in Erhai Lake
+      caption: Warm late-afternoon sun catching the leaves and ripples along the lakeshore.
+    - image: /images/gallery/dali-erhai-day.jpg
+      title: Afternoon above the bay
+      date: "2025.11"
+      orientation: landscape
+      alt: Clear afternoon panorama overlooking Dali and Erhai Lake
+      caption: Looking down toward the bay in crisp November sunlight.
+    - image: /images/gallery/dali-shoreline-reeds.jpg
+      title: Reeds by the water
+      date: "2025.11"
+      orientation: landscape
+      alt: Golden reeds and lakeside trees in Dali with mountains in the distance
+      caption: Soft evening light across the reeds on the edge of the lake.
 
-- id: shenzhen
-  name: Shenzhen
+- id: lijiang
+  name: Lijiang
   country: China
-  x: 79.242
-  y: 36.821
-  china_x: 64.446
-  china_y: 83.772
-  note: Evening walks and a city that always seems to be moving.
+  china_x: 44.083
+  china_y: 72.908
+  note: High-altitude snow, clear sky, and cold mountain air.
   photos:
-    - image: /images/gallery/shenzhen-01.svg
-      title: Lights after work
-      date: Sample memory 05
+    - image: /images/gallery/lijiang-snow-mountain.jpg
+      title: Jade Dragon Snow Mountain
+      date: "2025.11"
       orientation: landscape
-      alt: Sample night skyline illustration for Shenzhen
-      caption: A sample night frame for city lights, evening walks, and life beyond the desk.
-
-- id: geneva
-  name: Geneva
-  country: Switzerland
-  x: 51.444
-  y: 22.992
-  note: Still water, distant mountains, and moments worth keeping.
-  photos:
-    - image: /images/gallery/geneva-01.svg
-      title: Stillness by the lake
-      date: Sample memory 06
-      orientation: landscape
-      alt: Sample lake illustration for Geneva
-      caption: A sample landscape for travel photographs and the stories that belong to them.
+      alt: Snow-covered peak of Jade Dragon Snow Mountain under a deep blue sky
+      caption: Above the wooden boardwalks at 4,500 meters, with snowfields under a clear November sky.

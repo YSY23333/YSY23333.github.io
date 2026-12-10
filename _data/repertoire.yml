@@ -1,0 +1,98 @@
+- style: Romantic
+  composers:
+    - name: Frédéric Chopin
+      count: 23
+      groups:
+        - category: Nocturnes
+          pieces:
+            - Nocturne in E-flat Major, Op. 9 No. 2
+            - Nocturne in D-flat Major, Op. 27 No. 2
+            - Nocturne in B Major, Op. 32 No. 1
+            - Nocturne in E-flat Major, Op. 55 No. 2
+            - Nocturne in B Major, Op. 62 No. 1
+        - category: Études
+          pieces:
+            - Étude in C-sharp Minor, Op. 10 No. 4
+            - Étude in G-flat Major, Op. 10 No. 5
+            - Étude in F Major, Op. 10 No. 8
+            - Étude in C Minor, Op. 10 No. 12
+            - Étude in A-flat Major, Op. 25 No. 1
+            - Étude in G-sharp Minor, Op. 25 No. 6
+            - Étude in B Minor, Op. 25 No. 10
+        - category: Waltzes
+          pieces:
+            - Grande Valse Brillante in E-flat Major, Op. 18
+            - Valse Brillante in A-flat Major, Op. 34 No. 1
+            - Valse Brillante in A Minor, Op. 34 No. 2
+            - Valse Brillante in F Major, Op. 34 No. 3
+            - Waltz in A-flat Major, Op. 42
+            - Waltz in D-flat Major, Op. 64 No. 1
+            - Waltz in C-sharp Minor, Op. 64 No. 2
+            - Waltz in A-flat Major, Op. 64 No. 3
+        - category: Ballades
+          pieces:
+            - Ballade No. 1 in G Minor, Op. 23
+            - Ballade No. 3 in A-flat Major, Op. 47
+        - category: Standalone Works & Mazurkas
+          pieces:
+            - Barcarolle in F-sharp Major, Op. 60
+            - Polonaise-Fantaisie in A-flat Major, Op. 61
+            - Berceuse in D-flat Major, Op. 57
+            - Mazurka in B Minor, Op. 33 No. 4
+
+    - name: Franz Liszt
+      count: 7
+      groups:
+        - category: Selected Works
+          pieces:
+            - Liebestraum No. 3 in A-flat Major, S. 541
+            - Un sospiro (Trois Études de Concert, S. 144 No. 3)
+            - Bénédiction de Dieu dans la solitude (Harmonies poétiques et religieuses, S. 173 No. 3)
+            - Les jeux d'eaux à la Villa d'Este (Années de pèlerinage III, S. 163 No. 4)
+            - Tre Sonetti del Petrarca, Nos. 47, 104 & 123 (Années de pèlerinage II, S. 161)
+            - Les cloches de Genève (Années de pèlerinage I, S. 160 No. 9)
+            - Valse de l'opéra Faust, S. 407
+
+    - name: Robert Schumann
+      count: 3
+      groups:
+        - category: Selected Works
+          pieces:
+            - Carnaval, Op. 9
+            - Widmung, Op. 25 No. 1 (arr. Liszt, S. 566)
+            - Fantasie in C Major, Op. 17 — II. Mäßig. Durchaus energisch
+
+    - name: Pyotr Ilyich Tchaikovsky
+      count: 5
+      groups:
+        - category: The Seasons, Op. 37a
+          pieces:
+            - April · Snowdrop
+            - May · Starlit Nights
+            - June · Barcarolle
+            - October · Autumn Song
+            - December · Christmas
+
+    - name: Sergei Rachmaninoff
+      count: 2
+      groups:
+        - category: Selected Works
+          pieces:
+            - Lilacs, Op. 21 No. 5
+            - Piano Concerto No. 2 in C Minor, Op. 18 — II. Adagio sostenuto
+
+- style: Impressionist
+  composers:
+    - name: Claude Debussy
+      count: 1
+      groups:
+        - category: Suite bergamasque, L. 75
+          pieces:
+            - Clair de Lune
+
+    - name: Maurice Ravel
+      count: 1
+      groups:
+        - category: Solo Piano
+          pieces:
+            - Sonatine, M. 40

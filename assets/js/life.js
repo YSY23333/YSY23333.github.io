@@ -262,37 +262,79 @@
     applyGalleryFilter(window.location.hash.substring(1) || "all", false);
   });
 
-  /* Native dialog lightbox with previous/next and keyboard navigation. */
+  /* Native dialog album lightbox with thumbnail strip, prev/next, and keyboard navigation. */
   var lightbox = document.querySelector(".lightbox");
   if (!lightbox || typeof lightbox.showModal !== "function") return;
-  var lightboxImage = lightbox.querySelector("img");
+  var lightboxImage = lightbox.querySelector(".lightbox__image-wrap img");
+  var lightboxThumbs = lightbox.querySelector("[data-lightbox-thumbs]");
   var lightboxTitle = lightbox.querySelector("h3");
   var lightboxPlace = lightbox.querySelector(".lightbox__place");
   var lightboxCaption = lightbox.querySelector(".lightbox__caption");
   var lightboxPosition = lightbox.querySelector(".lightbox__position");
-  var visibleCards = [];
+  var albumPhotos = [];
+  var currentPlace = "";
   var currentIndex = 0;
 
   function renderLightbox() {
-    var card = visibleCards[currentIndex];
-    if (!card) return;
-    lightboxImage.src = card.dataset.full;
-    lightboxImage.alt = card.dataset.title;
-    lightboxTitle.textContent = card.dataset.title;
-    lightboxPlace.textContent = card.dataset.place;
-    lightboxCaption.textContent = card.dataset.caption;
-    lightboxPosition.textContent = String(currentIndex + 1).padStart(2, "0") + " / " + String(visibleCards.length).padStart(2, "0");
+    var photo = albumPhotos[currentIndex];
+    if (!photo) return;
+    lightboxImage.src = photo.image;
+    lightboxImage.alt = photo.title || "";
+    lightboxTitle.textContent = photo.title || "";
+    lightboxPlace.textContent = currentPlace + (photo.date ? " · " + photo.date : "");
+    lightboxCaption.textContent = photo.caption || "";
+    lightboxPosition.textContent = String(currentIndex + 1).padStart(2, "0") + " / " + String(albumPhotos.length).padStart(2, "0");
+    if (lightboxThumbs) {
+      var thumbBtns = lightboxThumbs.querySelectorAll(".lightbox__thumb");
+      thumbBtns.forEach(function (btn, idx) {
+        var active = idx === currentIndex;
+        btn.classList.toggle("is-active", active);
+        if (active && btn.scrollIntoView) {
+          btn.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+        }
+      });
+    }
+  }
+
+  function buildThumbs() {
+    if (!lightboxThumbs) return;
+    lightboxThumbs.innerHTML = "";
+    lightboxThumbs.hidden = albumPhotos.length <= 1;
+    albumPhotos.forEach(function (photo, idx) {
+      var tbtn = document.createElement("button");
+      tbtn.type = "button";
+      tbtn.className = "lightbox__thumb" + (idx === currentIndex ? " is-active" : "");
+      tbtn.setAttribute("aria-label", photo.title || "Photo " + (idx + 1));
+      var img = document.createElement("img");
+      img.src = photo.image;
+      img.alt = photo.title || "";
+      tbtn.appendChild(img);
+      tbtn.addEventListener("click", function () {
+        currentIndex = idx;
+        renderLightbox();
+      });
+      lightboxThumbs.appendChild(tbtn);
+    });
   }
 
   function moveLightbox(direction) {
-    currentIndex = (currentIndex + direction + visibleCards.length) % visibleCards.length;
+    if (!albumPhotos.length) return;
+    currentIndex = (currentIndex + direction + albumPhotos.length) % albumPhotos.length;
     renderLightbox();
   }
 
   galleryCards.forEach(function (card) {
     card.addEventListener("click", function () {
-      visibleCards = galleryCards.filter(function (candidate) { return !candidate.hidden; });
-      currentIndex = visibleCards.indexOf(card);
+      var jsonScript = card.querySelector(".album-photos-json");
+      if (jsonScript) {
+        try { albumPhotos = JSON.parse(jsonScript.textContent); } catch (err) { albumPhotos = []; }
+      } else {
+        albumPhotos = [{ image: card.dataset.full, title: card.dataset.title, date: "", caption: card.dataset.caption }];
+      }
+      if (!albumPhotos.length) return;
+      currentPlace = card.dataset.place || "";
+      currentIndex = 0;
+      buildThumbs();
       renderLightbox();
       lightbox.showModal();
       document.body.classList.add("lightbox-open");
@@ -316,3 +358,4 @@
     }
   });
 })();
+

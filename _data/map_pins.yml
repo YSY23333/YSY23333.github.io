@@ -4,13 +4,11 @@
   country: United Kingdom
   x: 49.058
   y: 17.57
-  gallery_id: glasgow
 - id: geneva
   name: Geneva
   country: Switzerland
   x: 51.444
   y: 22.992
-  gallery_id: geneva
 - id: chengdu
   name: 成都
   subtitle: 四川省
@@ -19,7 +17,6 @@
   label_pos: top
   x: 76.118
   y: 32.104
-  gallery_id: chengdu
 - id: shenzhen
   name: 深圳
   subtitle: 广东省
@@ -28,7 +25,6 @@
   label_pos: left
   x: 79.242
   y: 36.821
-  gallery_id: shenzhen
 - id: shanwei
   name: 汕尾
   subtitle: 广东省
@@ -61,12 +57,14 @@
   china_x: 44.073
   china_y: 76.127
   label_pos: left
+  gallery_id: dali
 - id: lijiang
   name: 丽江
   subtitle: 云南省
   china_x: 44.083
   china_y: 72.908
   label_pos: top
+  gallery_id: lijiang
 - id: tengchong
   name: 腾冲
   subtitle: 云南省

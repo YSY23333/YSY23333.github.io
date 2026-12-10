@@ -1366,3 +1366,213 @@ body.lightbox-open {
     display: none;
   }
 }
+
+.repertoire-section {
+  margin-top: 3.2rem;
+  scroll-margin-top: 5rem;
+}
+
+.page__content .repertoire-section h2 {
+  color: var(--ink);
+  font-size: 1.9rem;
+}
+
+.repertoire-groups {
+  display: grid;
+  gap: 1.8rem;
+  margin-top: 1.35rem;
+}
+
+.page__content .repertoire-group__title {
+  margin: 0 0 0.55rem;
+  color: var(--accent-dark);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.repertoire-list {
+  margin-top: 0;
+  border-top: 1px solid var(--line);
+}
+
+.repertoire-accordion {
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s ease;
+
+  &[open] {
+    background: rgba(255, 255, 255, 0.52);
+
+    .repertoire-accordion__chevron {
+      transform: rotate(90deg);
+      color: var(--accent);
+    }
+  }
+}
+
+.repertoire-accordion__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 0.5rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: padding-left 0.2s ease, background 0.2s ease;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &:hover {
+    padding-left: 0.75rem;
+    background: rgba(255, 255, 255, 0.55);
+  }
+}
+
+.repertoire-accordion__composer {
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.repertoire-accordion__right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex: none;
+}
+
+.repertoire-accordion__count {
+  color: var(--warm);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
+
+.repertoire-accordion__chevron {
+  color: var(--muted);
+  font-size: 0.68rem;
+  transition: transform 0.22s ease, color 0.22s ease;
+}
+
+.repertoire-accordion__body {
+  padding: 0.25rem 0.65rem 1.05rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.repertoire-subgroup {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.35rem 1.15rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed rgba(229, 224, 214, 0.85);
+}
+
+.repertoire-subgroup__label {
+  color: var(--warm);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.repertoire-subgroup__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.32rem;
+
+  li {
+    margin: 0;
+    color: var(--ink);
+    font-size: 0.86rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 699px) {
+  .repertoire-subgroup {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
+
+.gallery-card__count {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 100px;
+  background: rgba(16, 41, 61, 0.72);
+  color: #f6f3ec;
+  font-size: 0.56rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.lightbox__stage {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-width: 0;
+  background: #030e17;
+}
+
+.lightbox__thumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-top: 1px solid rgba(200, 213, 221, 0.14);
+  background: rgba(7, 28, 45, 0.92);
+  overflow-x: auto;
+}
+
+.lightbox__thumb {
+  flex: none;
+  width: 64px;
+  height: 46px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: #0b2639;
+  opacity: 0.58;
+  cursor: pointer;
+  transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &:hover {
+    opacity: 0.9;
+  }
+
+  &.is-active {
+    border-color: var(--gold);
+    opacity: 1;
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 699px) {
+  .lightbox__thumb {
+    width: 54px;
+    height: 40px;
+  }
+}
