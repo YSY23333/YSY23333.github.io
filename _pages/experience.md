@@ -1,4 +1,5 @@
 ---
+layout: personal
 permalink: /experience/
 title: Experience
 excerpt: Education, honors, academic service, technical skills, and interests.
@@ -10,7 +11,17 @@ redirect_from:
 ---
 
 <section class="content-section" markdown="1">
-# Education {#education}
+# Experience
+
+<nav class="jump" aria-label="Experience sections">
+  <a href="#education">Education</a>
+  <a href="#internship">Internship</a>
+  <a href="#honors">Honors</a>
+  <a href="#service">Service</a>
+  <a href="#skills">Skills</a>
+</nav>
+
+## Education {#education}
 
 <div class="edu-grid">
   <article class="edu-card">
@@ -53,7 +64,7 @@ redirect_from:
 </section>
 
 <section class="content-section" markdown="1">
-# Industry Internship {#internship}
+## Industry Internship {#internship}
 
 <div class="edu-grid">
   <article class="edu-card">
@@ -76,7 +87,7 @@ redirect_from:
 </section>
 
 <section class="content-section" markdown="1">
-# Honors and Awards {#honors}
+## Honors and Awards {#honors}
 
 <div class="award-grid">
   <article class="award-card">
@@ -172,7 +183,7 @@ redirect_from:
 </section>
 
 <section class="content-section" markdown="1">
-# Service and Leadership {#service}
+## Service and Leadership {#service}
 
 ## Academic Service and Teaching
 
@@ -238,7 +249,7 @@ redirect_from:
 </section>
 
 <section class="content-section content-section--last" markdown="1">
-# Skills and Interests {#skills}
+## Skills and Interests {#skills}
 
 - **Signal Processing**
   Digital signal processing, time-series analysis, spectral and time-frequency analysis, filtering, and feature extraction.

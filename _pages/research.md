@@ -1,4 +1,5 @@
 ---
+layout: personal
 permalink: /research/
 title: Research & Publications
 excerpt: Topics I've worked on and papers across physiological sensing, wireless sensing, and nondestructive testing.
@@ -7,7 +8,11 @@ excerpt: Topics I've worked on and papers across physiological sensing, wireless
 <section class="content-section" markdown="1">
 # Research &amp; Publications {#research}
 
-Here are the main topics I've worked on over the past few years, along with the papers and drafts from each.
+<nav class="jump" aria-label="Research topics">
+  <a href="#physiological-sensing">Wearables</a>
+  <a href="#wireless-sensing">Wireless sensing</a>
+  <a href="#nondestructive-testing">Nondestructive testing</a>
+</nav>
 </section>
 
 <section class="content-section" markdown="1">

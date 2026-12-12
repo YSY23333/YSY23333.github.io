@@ -1,4 +1,5 @@
 ---
+layout: personal
 permalink: /blog/
 title: Blog
 excerpt: Notes on everyday life, photography, music, and the things worth remembering.
@@ -12,6 +13,7 @@ author_profile: false
   <span class="life-hero__index">JOURNAL · VOL. 01</span>
 </section>
 
+{% if site.posts.size > 0 %}
 <div class="blog-toolbar" aria-label="Filter blog posts">
   <div class="blog-filters">
     <button class="life-filter is-active" type="button" data-blog-filter="all" aria-pressed="true">All notes</button>
@@ -23,7 +25,6 @@ author_profile: false
   <span class="blog-count">{{ site.posts.size }} notes and counting</span>
 </div>
 
-{% if site.posts.size > 0 %}
 <div class="blog-grid">
   {% for post in site.posts %}
     {% assign primary_category = post.categories | first %}
@@ -45,10 +46,11 @@ author_profile: false
     </article>
   {% endfor %}
 </div>
-
-</div>
 {% else %}
-<p class="filter-empty">Notes and travelogues coming soon.</p>
+<div class="journal-empty">
+  <h2>Travel notes are coming soon.</h2>
+  <p>In the meantime, explore the places I’ve visited on the <a href="{{ '/gallery/' | relative_url }}">travel map →</a></p>
+</div>
 {% endif %}
 
 <p class="filter-empty" data-blog-empty hidden>No notes in this category yet.</p>

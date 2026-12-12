@@ -1,4 +1,5 @@
 ---
+layout: personal
 permalink: /projects/
 title: Projects
 excerpt: Open-source tools and research infrastructure for sensing systems.

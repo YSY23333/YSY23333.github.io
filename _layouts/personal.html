@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title != "" %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% unless page.url == '/' %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% endunless %}
+  <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
+</head>
+<body id="top" class="{% if page.url == '/' %}home{% else %}inside{% endif %}">
+  <header class="site-head">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/profile-square-v2.jpg' | relative_url }}" alt="" width="38" height="38">Siyu You</a>
+    <button id="theme" type="button" aria-label="Switch theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+        <g class="sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+        </g>
+      </svg>
+    </button>
+    <button id="menu" type="button" aria-label="Menu" aria-controls="links" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav id="links" aria-label="Main navigation">
+      <a class="mobile-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      {% for item in site.data.navigation.main %}
+        {% unless item.title == 'About' %}
+        <a href="{{ item.url | relative_url }}"{% if item.title == 'CV' %} download{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>
+          {% if item.title == 'CV' %}<span class="download">Download&nbsp;</span>{% endif %}{{ item.title }}
+        </a>
+        {% endunless %}
+      {% endfor %}
+    </nav>
+  </header>
+  <main class="page__content">{{ content }}</main>
+  <footer class="site-end">
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="{{ site.author.googlescholar }}">Scholar</a>
+    <a href="mailto:{{ site.author.email }}">Email</a>
+    <a href="#top">Top ↑</a>
+  </footer>
+  <script>
+    const menu = document.querySelector('#menu');
+    const links = document.querySelector('#links');
+    function showMenu(open) {
+      menu.setAttribute('aria-expanded', String(open));
+      links.classList.toggle('open', open);
+    }
+    menu.onclick = () => showMenu(!links.classList.contains('open'));
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target)) showMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && links.classList.contains('open')) {
+        showMenu(false);
+        menu.focus();
+      }
+    });
+
+    const header = menu.closest('header');
+    header.addEventListener('focusout', event => {
+      if (event.relatedTarget && !header.contains(event.relatedTarget)) showMenu(false);
+    });
+    matchMedia('(max-width: 800px)').addEventListener('change', () => showMenu(false));
+    window.addEventListener('pageshow', () => showMenu(false));
+
+    const theme = document.querySelector('#theme');
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    let preference;
+    try { preference = localStorage.getItem('homepage-theme'); } catch {}
+    function applyTheme() {
+      const dark = preference ? preference === 'dark' : system.matches;
+      document.documentElement.classList.toggle('dark', dark);
+      theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+    applyTheme();
+    system.onchange = applyTheme;
+    theme.onclick = () => {
+      preference = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme();
+      try { localStorage.setItem('homepage-theme', preference); } catch {}
+    };
+
+    const locationTime = document.querySelector('.welcome time');
+    if (locationTime) {
+      const clock = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit'
+      });
+      function tick() {
+        locationTime.textContent = clock.format(new Date());
+      }
+      tick();
+      setInterval(tick, 10000);
+    }
+  </script>
+  {% if page.url == '/gallery/' or page.url == '/blog/' %}
+  <script src="{{ '/assets/js/life.js' | relative_url }}"></script>
+  {% endif %}
+</body>
+</html>
