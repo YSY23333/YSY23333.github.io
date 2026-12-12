@@ -9,18 +9,23 @@ redirect_from:
   - /news/
 ---
 
-<section class="hero" id="about-me" markdown="1">
-<canvas class="hero__canvas" aria-hidden="true"></canvas>
-<p class="hero__eyebrow"><span class="status-dot" aria-hidden="true"></span> Chengdu, China</p>
-<h1 class="hero__title">Hello, I'm <span>Siyu.</span></h1>
-<p class="hero__intro">I'm from Chengdu, China, and I graduated with dual bachelor's degrees in Electronic Information Engineering from UESTC and Electronics and Electrical Engineering from the University of Glasgow.</p>
-
-This site is where I keep my work, open-source projects, and background, alongside moments from everyday life and hobbies.
-
-<div class="hero__actions">
-  <a class="button button--primary" href="{{ '/research/' | relative_url }}" target="_self">Research &amp; Publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-  <a class="button button--secondary" href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV <i class="fas fa-file-pdf" aria-hidden="true"></i></a>
-</div>
+<section class="welcome" id="about-me">
+  <div>
+    <p class="welcome__place">Chengdu, China</p>
+    <h1>Hello, I'm <em>Siyu.</em></h1>
+    <p>I build open-source tools and study how we sense the world around us. I also keep a <a href="{{ '/blog/' | relative_url }}">journal</a> and take photos along the way.</p>
+    <p class="welcome__bio">I studied electronic information engineering at UESTC and electronics and electrical engineering at the University of Glasgow, earning a bachelor's degree from each.</p>
+    <div class="welcome__links">
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      <a href="{{ '/research/' | relative_url }}">Research</a>
+      <a href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV ↗</a>
+    </div>
+  </div>
+  <a class="welcome__photo" href="{{ '/gallery/' | relative_url }}">
+    <img src="{{ '/images/gallery/dali-dusk.jpg' | relative_url }}" alt="Dali city lights along the shore of Erhai Lake at dusk">
+    <span>Blue hour over Erhai</span>
+    <strong>View gallery →</strong>
+  </a>
 </section>
 
 <section class="content-section" markdown="1">
