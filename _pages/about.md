@@ -18,7 +18,7 @@ redirect_from:
     <div class="welcome__links">
       <a href="{{ '/projects/' | relative_url }}">Projects</a>
       <a href="{{ '/research/' | relative_url }}">Research</a>
-      <a href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV ↗</a>
+      <a href="{{ '/files/cv.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a>
     </div>
   </div>
   <a class="welcome__photo" href="{{ '/gallery/' | relative_url }}">
