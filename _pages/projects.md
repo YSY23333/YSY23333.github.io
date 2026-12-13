@@ -9,9 +9,11 @@ excerpt: Open-source tools and research infrastructure for sensing systems.
 # Projects {#projects}
 
 <div class="project-card">
-  <p class="project-card__eyebrow">WiFi Sensing · Open-Source Infrastructure</p>
-  <h2>WiSenseHub</h2>
-  <p class="project-card__subtitle">A unified data hub for WiFi sensing</p>
+  <div class="project-cover">
+    <p class="project-card__eyebrow">WiFi Sensing · Open-Source Infrastructure</p>
+    <h2>WiSenseHub</h2>
+    <p class="project-card__subtitle">A unified data hub for WiFi sensing</p>
+  </div>
   <p>An open-source collaboration with Prof. Hanqing Guo at Indiana University Bloomington, unifying 25 public WiFi sensing datasets under standardized CSI representations, dataset-specific adapters, preprocessing pipelines, cross-domain evaluation protocols, automated conversion, quality checks, and interactive visualization.</p>
   <div class="project-card__meta">
     <span><strong>Coverage:</strong> 25 public datasets</span>

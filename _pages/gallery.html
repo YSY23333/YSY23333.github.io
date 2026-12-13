@@ -8,10 +8,16 @@ author_profile: false
 
 <section class="life-hero life-hero--gallery">
   <p class="life-hero__eyebrow">A visual field notebook</p>
-  <h1 class="life-hero__title">Places, through <em>my eyes.</em></h1>
-  <p class="life-hero__lead">Photographs of ordinary moments and the places attached to them. Select a point on the map, then open a frame to step into the memory.</p>
-  <span class="life-hero__index">PHOTO LOG · 2026 →</span>
+  <h1 class="life-hero__title">Journeys <em>&amp; music.</em></h1>
 </section>
+
+<p class="gallery-intro">A collection of travel photographs and the piano pieces I've practiced. Choose a place on the map or browse the music below.</p>
+
+<nav class="jump" aria-label="Gallery sections">
+  <a href="#travel-map">Map</a>
+  <a href="#photo-log">Albums</a>
+  <a href="#repertoire">Repertoire</a>
+</nav>
 
 <section class="travel-map" id="travel-map" aria-labelledby="travel-map-title">
   <div class="travel-map__header">
@@ -82,12 +88,17 @@ author_profile: false
     {% endfor %}
   </div>
 
+  <div class="view-switch">
+    <button type="button" aria-pressed="true" id="albums-view">Albums</button>
+    <button type="button" aria-pressed="false" id="photos-view">Photos</button>
+  </div>
+  <div class="photo-grid" hidden></div>
   <div class="gallery-wall">
     {% for location in site.data.gallery %}
       {% assign cover = location.photos.first %}
       <button class="gallery-card gallery-card--landscape" type="button" data-gallery-card data-location="{{ location.id }}" data-place="{{ location.name }}, {{ location.country }}">
         <span class="gallery-card__image">
-          <img src="{{ cover.image | relative_url }}" alt="{{ cover.alt | escape }}" loading="lazy">
+          <img src="{{ cover.preview | default: cover.image | relative_url }}" alt="{{ cover.alt | escape }}" loading="lazy">
           {% if cover.image contains ".svg" %}<span class="gallery-card__sample">Sample</span>{% endif %}
           <span class="gallery-card__count">{{ location.photos.size }} {% if location.photos.size == 1 %}frame{% else %}frames{% endif %}</span>
         </span>
@@ -98,6 +109,7 @@ author_profile: false
         <script type="application/json" class="album-photos-json">[
           {% for photo in location.photos %}
             {
+              "preview": {{ photo.preview | default: photo.image | relative_url | jsonify }},
               "image": {{ photo.image | relative_url | jsonify }},
               "title": {{ photo.title | jsonify }},
               "date": {{ photo.date | jsonify }},
@@ -129,13 +141,23 @@ author_profile: false
     <div class="photo-log__count"><strong>{{ total_pieces }}</strong><span>works</span></div>
   </div>
 
-  <label class="piece-search">Search repertoire
-    <input type="search" placeholder="Composer or piece" id="piece-query">
-  </label>
+  <div class="music-controls">
+    <label class="piece-search">Period
+      <select id="period">
+        <option value="">All periods</option>
+        {% for group in site.data.repertoire %}
+        <option value="{{ group.style }}">{{ group.style }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="piece-search">Search repertoire
+      <input type="search" placeholder="Composer, genre or piece" id="piece-query">
+    </label>
+  </div>
   <output id="piece-result" aria-live="polite"></output>
   <div class="repertoire-groups">
     {% for group in site.data.repertoire %}
-      <div class="repertoire-group">
+      <div class="repertoire-group" data-period="{{ group.style }}">
         <h3 class="repertoire-group__title">{{ group.style }}</h3>
         <div class="repertoire-list">
           {% for comp in group.composers %}

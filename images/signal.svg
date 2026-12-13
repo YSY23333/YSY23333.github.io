@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 400" preserveAspectRatio="none">
+  <defs>
+    <path id="wave" d="M-120 210 C80 260 116 64 231 197 S350 355 422 176 S555 66 730 260"/>
+    <g id="ribbon">
+      <use xlink:href="#wave"/>
+      <use xlink:href="#wave" transform="rotate(1 300 200)"/>
+      <use xlink:href="#wave" transform="rotate(2 300 200)"/>
+      <use xlink:href="#wave" transform="rotate(3 300 200)"/>
+      <use xlink:href="#wave" transform="rotate(4 300 200)"/>
+      <use xlink:href="#wave" transform="rotate(5 300 200)"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#5796ab" stroke-width="1">
+    <use xlink:href="#ribbon" transform="rotate(-12 300 200)"/>
+    <use xlink:href="#ribbon" transform="rotate(-6 300 200)"/>
+    <use xlink:href="#ribbon"/>
+    <use xlink:href="#ribbon" transform="rotate(6 300 200)"/>
+    <use xlink:href="#ribbon" transform="rotate(12 300 200)" stroke="#c2a064"/>
+    <use xlink:href="#wave" transform="rotate(21 300 200)" stroke="#c2a064" stroke-width="2"/>
+  </g>
+</svg>

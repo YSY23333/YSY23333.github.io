@@ -3,24 +3,46 @@ const topic = document.querySelector('#topic');
 const year = document.querySelector('#year');
 const viewer = document.querySelector('.paper-viewer');
 const image = viewer.querySelector('img');
-const citation = viewer.querySelector('textarea');
+const citation = viewer.querySelector('.citation');
 const copy = document.querySelector('#copy-citation');
 const papers = [...document.querySelectorAll('.paper-card')];
 const groups = [...document.querySelectorAll('.paper-list')].map(list => list.closest('section'));
 
+const criteria = {
+  published: paper => Boolean(paper.dataset.kind),
+  draft: paper => !paper.dataset.kind,
+  lead: paper => Boolean(paper.querySelector('.author-role'))
+};
+const summary = [...tools.querySelectorAll('[data-group]')];
+for (const button of summary) {
+  const group = button.dataset.group;
+  button.querySelector('strong').textContent = papers.filter(criteria[group]).length;
+  button.onclick = () => {
+    const active = button.getAttribute('aria-pressed') === 'true';
+    if (group !== 'lead') {
+      year.value = '';
+      summary.filter(other => other.dataset.group !== 'lead').forEach(other => other.setAttribute('aria-pressed', 'false'));
+    }
+    button.setAttribute('aria-pressed', String(!active));
+    filterPapers();
+  };
+}
+
 function filterPapers() {
+  const selected = summary.filter(button => button.getAttribute('aria-pressed') === 'true');
   let count = 0;
   for (const group of groups) {
     const heading = group.querySelector('h2');
     for (const paper of group.querySelectorAll('.paper-card')) {
       paper.hidden = Boolean((topic.value && topic.value !== heading.id) ||
-        (year.value && year.value !== paper.dataset.year));
+        (year.value && year.value !== paper.dataset.year) ||
+        selected.some(button => !criteria[button.dataset.group](paper)));
       if (!paper.hidden) count++;
     }
     group.hidden = !group.querySelector('.paper-card:not([hidden])');
   }
-  document.querySelector('#matches').textContent = count === 0 ? 'No matches' :
-    count + (count === 1 ? ' result' : ' results');
+  document.querySelector('#matches').textContent = count === 0 ? language.text('No matches') :
+    language.choose(count + (count === 1 ? ' result' : ' results'), count + ' 条结果');
 }
 
 function bibtex(paper, title) {
@@ -56,19 +78,32 @@ function openViewer(title, figure, text) {
     image.alt = figure.alt;
   }
   citation.hidden = copy.hidden = !text;
-  citation.value = text || '';
-  copy.textContent = 'Copy BibTeX';
+  citation.replaceChildren();
+  if (text) {
+    for (const line of text.split('\n')) {
+      if (citation.childNodes.length) citation.append('\n');
+      const key = line.match(/^(@\w+|  \w+)(?=\{| =)/);
+      if (key) {
+        const label = document.createElement('b');
+        label.textContent = key[0];
+        citation.append(label, line.slice(key[0].length));
+      } else {
+        citation.append(line);
+      }
+    }
+  }
+  copy.textContent = language.text('Copy BibTeX');
   viewer.showModal();
 }
 
 copy.onclick = async () => {
   try {
-    await navigator.clipboard.writeText(citation.value);
-    copy.textContent = 'Copied';
+    await navigator.clipboard.writeText(citation.textContent);
+    copy.textContent = language.text('Copied');
   } catch {
     citation.focus();
-    citation.select();
-    copy.textContent = 'Selected · copy manually';
+    window.getSelection().selectAllChildren(citation);
+    copy.textContent = language.text('Selected · copy manually');
   }
 };
 
@@ -98,8 +133,17 @@ for (const paper of papers) {
 topic.onchange = year.onchange = filterPapers;
 document.querySelector('#reset-papers').onclick = () => {
   topic.value = year.value = '';
+  summary.forEach(button => button.setAttribute('aria-pressed', 'false'));
   filterPapers();
 };
 tools.previousElementSibling.hidden = true;
 tools.hidden = false;
 filterPapers();
+document.addEventListener('languagechange', () => {
+  filterPapers();
+  papers.forEach(paper => {
+    const title = paper.querySelector('.paper-card__title').textContent;
+    paper.querySelector('.enlarge').setAttribute('aria-label',
+      language.choose('Enlarge figure for ', '放大配图：') + title);
+  });
+});

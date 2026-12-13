@@ -25,6 +25,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Siyu You"
+  name_zh          : "游思域"
   bio              : "UESTC & University of Glasgow"
   avatar           : "images/profile-square-v2.jpg"
   location         : "Chengdu, China"

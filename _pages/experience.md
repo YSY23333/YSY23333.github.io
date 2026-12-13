@@ -27,7 +27,7 @@ redirect_from:
   <article class="edu-card">
     <div class="edu-card__header">
       <div class="edu-card__school">
-        <img class="edu-card__logo" src="{{ '/images/logos/uestc-emblem.png' | relative_url }}" alt="UESTC emblem">
+        <img class="edu-card__logo edu-card__logo--round" src="{{ '/images/logos/uestc-emblem.png' | relative_url }}" alt="UESTC emblem">
         <div>
           <p class="edu-card__name">University of Electronic Science and Technology of China (UESTC)</p>
           <p class="edu-card__place">Chengdu, China</p>
@@ -46,7 +46,7 @@ redirect_from:
   <article class="edu-card">
     <div class="edu-card__header">
       <div class="edu-card__school">
-        <img class="edu-card__logo" src="{{ '/images/logos/uog-crest.svg' | relative_url }}" alt="University of Glasgow crest">
+        <img class="edu-card__logo edu-card__logo--crest" src="{{ '/images/logos/uog-crest.svg' | relative_url }}" alt="University of Glasgow crest">
         <div>
           <p class="edu-card__name">University of Glasgow</p>
           <p class="edu-card__place">Glasgow, United Kingdom</p>

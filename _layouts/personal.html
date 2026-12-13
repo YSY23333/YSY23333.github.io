@@ -3,6 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    let preference;
+    try { preference = localStorage.getItem('homepage-theme'); } catch {}
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    document.documentElement.classList.toggle('dark', preference ? preference === 'dark' : system.matches);
+  </script>
   <title>{% if page.title != "" %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | escape }}">
   <link rel="icon" href="{{ '/images/sy.svg' | relative_url }}" type="image/svg+xml">
@@ -13,8 +19,10 @@
   <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
 </head>
 <body id="top" class="{% if page.url == '/' %}home{% else %}inside{% endif %}">
+  <div id="page-start" aria-hidden="true"></div>
   <header class="site-head">
-    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/profile-square-v2.jpg' | relative_url }}" alt="" width="38" height="38">Siyu You</a>
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/sy.svg' | relative_url }}" alt="" width="38" height="38">Siyu You</a>
+    <button type="button" id="language" hidden>中文</button>
     <button id="theme" type="button" aria-label="Switch theme">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
@@ -37,14 +45,21 @@
         {% endunless %}
       {% endfor %}
     </nav>
+    <span class="nav-line" aria-hidden="true"></span>
   </header>
   <main class="page__content">{{ content }}</main>
   <footer class="site-end">
+    <div class="colophon">
+      <img src="{{ '/images/sy.svg' | relative_url }}" alt="" width="36" height="36">
+      <div><strong>Siyu You</strong><span>Engineering, travel and piano</span></div>
+      <small>© {{ site.time | date: "%Y" }} Siyu You</small>
+    </div>
     <a href="https://github.com/{{ site.author.github }}">GitHub</a>
     <a href="{{ site.author.googlescholar }}">Scholar</a>
     <a href="mailto:{{ site.author.email }}">Email</a>
     <a href="#top">Top ↑</a>
   </footer>
+  <script src="{{ '/assets/js/language.js' | relative_url }}"></script>
   <script>
     const menu = document.querySelector('#menu');
     const links = document.querySelector('#links');
@@ -70,17 +85,20 @@
     matchMedia('(max-width: 800px)').addEventListener('change', () => showMenu(false));
     window.addEventListener('pageshow', () => showMenu(false));
 
+    const headerObserver = new IntersectionObserver(([entry]) => {
+      header.classList.toggle('compact', !entry.isIntersecting);
+    });
+    headerObserver.observe(document.querySelector('#page-start'));
+
     const theme = document.querySelector('#theme');
-    const system = matchMedia('(prefers-color-scheme: dark)');
-    let preference;
-    try { preference = localStorage.getItem('homepage-theme'); } catch {}
     function applyTheme() {
       const dark = preference ? preference === 'dark' : system.matches;
       document.documentElement.classList.toggle('dark', dark);
-      theme.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      theme.setAttribute('aria-label', language.text(dark ? 'Switch to light mode' : 'Switch to dark mode'));
     }
     applyTheme();
     system.onchange = applyTheme;
+    document.addEventListener('languagechange', applyTheme);
     theme.onclick = () => {
       preference = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
       applyTheme();
@@ -117,5 +135,27 @@
   {% if page.url == '/gallery/' or page.url == '/blog/' %}
   <script src="{{ '/assets/js/life.js' | relative_url }}"></script>
   {% endif %}
+  <script>
+    language.init();
+    const line = header.querySelector('.nav-line');
+    const current = links.querySelector('[aria-current]:not(.mobile-home)') || header.querySelector('.brand');
+    function pointTo(link) {
+      if (matchMedia("(max-width: 800px)").matches) return;
+      const rect = link.getBoundingClientRect();
+      line.style.width = rect.width + 'px';
+      line.style.transform = 'translateX(' + (rect.left - header.getBoundingClientRect().left) + 'px)';
+    }
+    function restoreLine() { pointTo(header.querySelector('a:focus-visible') || current); }
+    header.querySelectorAll('a').forEach(link => {
+      link.addEventListener('pointerenter', () => pointTo(link));
+      link.addEventListener('focus', () => pointTo(link));
+    });
+    header.addEventListener('pointerleave', restoreLine);
+    header.addEventListener('focusout', () => requestAnimationFrame(restoreLine));
+    document.addEventListener('languagechange', restoreLine);
+    window.addEventListener('pageshow', restoreLine);
+    new ResizeObserver(restoreLine).observe(header);
+    restoreLine();
+  </script>
 </body>
 </html>

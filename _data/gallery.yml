@@ -7,30 +7,35 @@
   note: Clouds along Cangshan, blue hour over Erhai, and unhurried light by the water.
   photos:
     - image: /images/gallery/dali-dusk.jpg
+      preview: /images/gallery/thumb/dali-dusk.webp
       title: Blue hour over Erhai
       date: "2025.11"
       orientation: landscape
       alt: Dusk view over Erhai Lake and Dali city lights
       caption: Twilight settling over Erhai Lake as the city lights came on along the shore.
     - image: /images/gallery/dali-boathouse.jpg
+      preview: /images/gallery/thumb/dali-boathouse.webp
       title: Gulls on the boathouse roof
       date: "2025.11"
       orientation: portrait
       alt: Wooden boathouse on Erhai Lake with seagulls on the roof and Cangshan behind
       caption: A quiet wooden pavilion on the water, with gulls resting under the morning mist of Cangshan.
     - image: /images/gallery/dali-cangshan-clouds.jpg
+      preview: /images/gallery/thumb/dali-cangshan-clouds.webp
       title: Clouds hugging Cangshan
       date: "2025.11"
       orientation: landscape
       alt: Low white clouds along Cangshan Mountain reflected in Erhai Lake
       caption: A band of low clouds drifting across the ridge while the lake stayed glass-calm.
     - image: /images/gallery/dali-golden-willow.jpg
+      preview: /images/gallery/thumb/dali-golden-willow.webp
       title: Late light through the willows
       date: "2025.11"
       orientation: portrait
       alt: Golden afternoon sunlight on a willow tree standing in Erhai Lake
       caption: Warm late-afternoon sun catching the leaves and ripples along the lakeshore.
     - image: /images/gallery/dali-shoreline-reeds.jpg
+      preview: /images/gallery/thumb/dali-shoreline-reeds.webp
       title: Reeds by the water
       date: "2025.11"
       orientation: landscape
@@ -45,6 +50,7 @@
   note: High-altitude snow, clear sky, and cold mountain air.
   photos:
     - image: /images/gallery/lijiang-snow-mountain.jpg
+      preview: /images/gallery/thumb/lijiang-snow-mountain.webp
       title: Jade Dragon Snow Mountain
       date: "2025.11"
       orientation: landscape
@@ -61,54 +67,63 @@
   note: Sea cliffs, coastal trails, and bright Pacific light on the eastern peninsula.
   photos:
     - image: /images/gallery/shenzhen-coast-01.jpg
+      preview: /images/gallery/thumb/shenzhen-coast-01.webp
       title: Rocks and sea mist
       date: "2026.09"
       orientation: landscape
       alt: Coastal rocks and silhouette against distant headland in Shenzhen
       caption: Afternoon tide washing over dark coastal rocks along the eastern peninsula.
     - image: /images/gallery/shenzhen-cliff-02.jpg
+      preview: /images/gallery/thumb/shenzhen-cliff-02.webp
       title: Sea cliff and pavilion
       date: "2026.09"
       orientation: portrait
       alt: Steep rocky sea cliff dropping into clear blue water in Shenzhen
       caption: Sheer coastal rock rising above deep blue water along the cliffside trail.
     - image: /images/gallery/shenzhen-boardwalk-03.jpg
+      preview: /images/gallery/thumb/shenzhen-boardwalk-03.webp
       title: Along the cliff boardwalk
       date: "2026.09"
       orientation: portrait
       alt: Wooden coastal boardwalk overlooking blue sea and a boat wake in Shenzhen
       caption: A boat cutting a white wake across the bay below the coastal boardwalk.
     - image: /images/gallery/shenzhen-flag-04.jpg
+      preview: /images/gallery/thumb/shenzhen-flag-04.webp
       title: Red flag on the point
       date: "2026.09"
       orientation: landscape
       alt: Backlit sea waves with a red flag on the rocky headland in Shenzhen
       caption: Backlit waves sparkling around the rocky point.
     - image: /images/gallery/shenzhen-ridge-05.jpg
+      preview: /images/gallery/thumb/shenzhen-ridge-05.webp
       title: Down the green ridge
       date: "2026.09"
       orientation: landscape
       alt: Panoramic view down a green coastal ridge trail toward the sea in Shenzhen
       caption: Looking down the ridge trail toward the cove and open sea.
     - image: /images/gallery/shenzhen-sea-06.jpg
+      preview: /images/gallery/thumb/shenzhen-sea-06.webp
       title: Open water beyond the leaves
       date: "2026.09"
       orientation: portrait
       alt: Deep blue sea and single boat wake framed by coastal foliage in Shenzhen
       caption: A lone boat crossing the deep blue water framed by hillside greenery.
     - image: /images/gallery/shenzhen-sunset-07.jpg
+      preview: /images/gallery/thumb/shenzhen-sunset-07.webp
       title: Sun through the palms
       date: "2026.09"
       orientation: portrait
       alt: Sunlight filtering through palm fronds beside the waterfront pier in Shenzhen
       caption: Late sun breaking through the palms along the Shenzhen waterfront.
     - image: /images/gallery/shenzhen-pier-08.jpg
+      preview: /images/gallery/thumb/shenzhen-pier-08.webp
       title: Golden hour by the pier
       date: "2026.09"
       orientation: portrait
       alt: Silhouettes of people along the shoreline under a golden sunset in Shenzhen
       caption: People gathering by the water as the sun set behind the long pier.
     - image: /images/gallery/shenzhen-bluehour-09.jpg
+      preview: /images/gallery/thumb/shenzhen-bluehour-09.webp
       title: Blue hour over the bay
       date: "2026.09"
       orientation: landscape

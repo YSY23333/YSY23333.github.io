@@ -35,6 +35,10 @@
   var galleryButtons = Array.prototype.slice.call(document.querySelectorAll("[data-gallery-filter]"));
   if (!galleryCards.length || !galleryButtons.length) return;
 
+  const albumWall = document.querySelector('.gallery-wall');
+  const photoGrid = document.querySelector('.photo-grid');
+  const albumsView = document.querySelector('#albums-view');
+  const photosView = document.querySelector('#photos-view');
   var currentLocation = document.querySelector("[data-gallery-current]");
   var galleryNote = document.querySelector("[data-gallery-note]");
   var galleryCount = document.querySelector("[data-gallery-count]");
@@ -44,7 +48,6 @@
   function applyGalleryFilter(location, updateHash) {
     var marker = document.querySelector('.map-marker[data-gallery-filter="' + location + '"]');
     if (location !== "all" && !marker) location = "all";
-    var locationButton = document.querySelector('.gallery-filters [data-gallery-filter="' + location + '"]');
     var visible = 0;
     galleryCards.forEach(function (card) {
       var show = location === "all" || card.dataset.location === location;
@@ -56,20 +59,27 @@
       button.classList.toggle("is-active", active);
       button.setAttribute("aria-pressed", String(active));
     });
-    var locationName = "All moments";
-    var locationNote = defaultNote;
-    if (location !== "all") {
-      if (locationButton && locationButton.dataset.galleryName) locationName = locationButton.dataset.galleryName;
-      else if (marker) locationName = marker.dataset.name;
-      if (locationButton && locationButton.dataset.galleryNote) locationNote = locationButton.dataset.galleryNote;
+    for (const tile of photoGrid.children) {
+      tile.hidden = location !== 'all' && tile.dataset.location !== location;
     }
-    if (currentLocation) currentLocation.textContent = locationName;
-    if (galleryNote) galleryNote.textContent = locationNote;
+    updateGalleryLabels(location);
     if (galleryCount) galleryCount.textContent = String(visible).padStart(2, "0");
     if (location === "all") { setMapTransform(1, 0, 0); } else { focusMapOnMarker(marker); }
     if (updateHash && window.history && window.history.replaceState) {
       window.history.replaceState(null, "", location === "all" ? window.location.pathname : "#" + location);
     }
+  }
+
+  function updateGalleryLabels(location) {
+    var locationButton = document.querySelector('.gallery-filters [data-gallery-filter="' + location + '"]');
+    var locationName = "All moments";
+    var locationNote = defaultNote;
+    if (locationButton && location !== "all") {
+      locationName = locationButton.dataset.galleryName;
+      locationNote = locationButton.dataset.galleryNote;
+    }
+    if (currentLocation) currentLocation.textContent = language.text(locationName);
+    if (galleryNote) galleryNote.textContent = language.text(locationNote);
   }
 
   galleryButtons.forEach(function (button) {
@@ -268,7 +278,7 @@
       return;
     }
     mapDialog.append(mapSection);
-    expand.textContent = 'Close map';
+    expand.textContent = language.text('Close map');
     expand.setAttribute('aria-expanded', 'true');
     mapDialog.showModal();
     expand.focus();
@@ -276,7 +286,7 @@
   };
   mapDialog.onclose = () => {
     mapDialog.before(mapSection);
-    expand.textContent = 'Expand map';
+    expand.textContent = language.text('Expand map');
     expand.setAttribute('aria-expanded', 'false');
     expand.focus({preventScroll: true});
     focusRegion(mapSection.querySelector('.map-region-btn.is-active')?.dataset.mapRegion || 'world');
@@ -289,31 +299,49 @@
   });
 
   const query = document.querySelector('#piece-query');
+  const period = document.querySelector('#period');
   const composers = [...document.querySelectorAll('.repertoire-accordion')];
   const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  const searchTerms = new Map();
+  document.querySelectorAll('.repertoire-accordion__composer, .repertoire-subgroup__label, .repertoire-subgroup li').forEach(node => {
+    searchTerms.set(node, normalize(language.searchable(node.textContent)));
+  });
   let previouslyOpen = null;
-  query.oninput = () => {
+  query.oninput = period.onchange = () => {
     const term = normalize(query.value);
     if (term && !previouslyOpen) previouslyOpen = composers.filter(item => item.open);
     let matches = 0;
     for (const composer of composers) {
-      const byComposer = normalize(composer.querySelector('.repertoire-accordion__composer').textContent).includes(term);
+      const outsidePeriod = period.value && composer.closest('[data-period]').dataset.period !== period.value;
+      const byComposer = searchTerms.get(composer.querySelector('.repertoire-accordion__composer')).includes(term);
       for (const section of composer.querySelectorAll('.repertoire-subgroup')) {
+        const byGenre = searchTerms.get(section.querySelector('.repertoire-subgroup__label')).includes(term);
         for (const piece of section.querySelectorAll('li')) {
-          piece.hidden = !byComposer && !normalize(piece.textContent).includes(term);
+          piece.hidden = outsidePeriod || !(byComposer || byGenre || searchTerms.get(piece).includes(term));
           if (!piece.hidden) matches++;
         }
         section.hidden = !section.querySelector('li:not([hidden])');
       }
       composer.hidden = !composer.querySelector('li:not([hidden])');
-      composer.open = term ? !composer.hidden : Boolean(previouslyOpen?.includes(composer));
+      if (term) composer.open = !composer.hidden;
+      else if (previouslyOpen) composer.open = previouslyOpen.includes(composer);
     }
     for (const group of document.querySelectorAll('.repertoire-group')) {
       group.hidden = !group.querySelector('details:not([hidden])');
     }
-    document.querySelector('#piece-result').textContent = term ? matches + (matches === 1 ? ' piece' : ' pieces') : '';
+    document.querySelector('#piece-result').textContent = term || period.value ? language.choose(matches + (matches === 1 ? ' piece' : ' pieces'), matches + ' 首') : '';
     if (!term) previouslyOpen = null;
   };
+
+  document.addEventListener('languagechange', () => {
+    const selected = document.querySelector('.gallery-filters [aria-pressed="true"]');
+    updateGalleryLabels(selected?.dataset.galleryFilter || 'all');
+    expand.textContent = language.text(mapDialog.open ? 'Close map' : 'Expand map');
+    if (query.value.trim() || period.value) query.oninput();
+    for (const preview of photoGrid.querySelectorAll('img')) {
+      preview.alt = language.text(preview.dataset.title);
+    }
+  });
 
   var initialLocation = window.location.hash.substring(1);
   applyGalleryFilter(initialLocation || "all", false);
@@ -338,10 +366,10 @@
     var photo = albumPhotos[currentIndex];
     if (!photo) return;
     lightboxImage.src = photo.image;
-    lightboxImage.alt = photo.title || "";
-    lightboxTitle.textContent = photo.title || "";
+    lightboxImage.alt = language.text(photo.title || "");
+    lightboxTitle.textContent = language.text(photo.title || "");
     lightboxPlace.textContent = currentPlace + (photo.date ? " · " + photo.date : "");
-    lightboxCaption.textContent = photo.caption || "";
+    lightboxCaption.textContent = language.text(photo.caption || "");
     lightboxPosition.textContent = String(currentIndex + 1).padStart(2, "0") + " / " + String(albumPhotos.length).padStart(2, "0");
     if (lightboxThumbs) {
       var thumbBtns = lightboxThumbs.querySelectorAll(".lightbox__thumb");
@@ -363,10 +391,11 @@
       var tbtn = document.createElement("button");
       tbtn.type = "button";
       tbtn.className = "lightbox__thumb" + (idx === currentIndex ? " is-active" : "");
-      tbtn.setAttribute("aria-label", photo.title || "Photo " + (idx + 1));
+      tbtn.setAttribute("aria-label", language.text(photo.title || "Photo " + (idx + 1)));
       var img = document.createElement("img");
-      img.src = photo.image;
-      img.alt = photo.title || "";
+      img.loading = 'lazy';
+      img.src = photo.preview || photo.image;
+      img.alt = language.text(photo.title || "");
       tbtn.appendChild(img);
       tbtn.addEventListener("click", function () {
         currentIndex = idx;
@@ -382,23 +411,52 @@
     renderLightbox();
   }
 
-  galleryCards.forEach(function (card) {
-    card.addEventListener("click", function () {
-      var jsonScript = card.querySelector(".album-photos-json");
-      if (jsonScript) {
-        try { albumPhotos = JSON.parse(jsonScript.textContent); } catch (err) { albumPhotos = []; }
-      } else {
-        albumPhotos = [{ image: card.dataset.full, title: card.dataset.title, date: "", caption: card.dataset.caption }];
-      }
-      if (!albumPhotos.length) return;
-      currentPlace = card.dataset.place || "";
-      currentIndex = 0;
-      buildThumbs();
-      renderLightbox();
-      lightbox.showModal();
-      document.body.classList.add("lightbox-open");
+  function openAlbum(card, photos, index) {
+    albumPhotos = photos;
+    currentPlace = language.text(card.dataset.place || '');
+    currentIndex = index;
+    buildThumbs();
+    renderLightbox();
+    lightbox.showModal();
+    document.body.classList.add('lightbox-open');
+  }
+
+  for (const card of galleryCards) {
+    const json = card.querySelector('.album-photos-json');
+    const photos = json ? JSON.parse(json.textContent) :
+      [{ image: card.dataset.full, title: card.dataset.title, caption: card.dataset.caption }];
+    if (!photos.length) continue;
+    card.onclick = () => openAlbum(card, photos, 0);
+    photos.forEach((photo, index) => {
+      const tile = document.createElement('button');
+      tile.type = 'button';
+      tile.dataset.location = card.dataset.location;
+      tile.hidden = card.hidden;
+      const preview = new Image();
+      preview.loading = 'lazy';
+      preview.dataset.title = photo.title;
+      preview.alt = language.text(photo.title);
+      preview.dataset.src = photo.preview || photo.image;
+      tile.append(preview);
+      tile.onclick = () => openAlbum(card, photos, index);
+      photoGrid.append(tile);
     });
-  });
+  }
+
+  function showPhotos(enabled) {
+    if (enabled) {
+      for (const preview of photoGrid.querySelectorAll('img[data-src]')) {
+        preview.src = preview.dataset.src;
+        delete preview.dataset.src;
+      }
+    }
+    albumWall.hidden = enabled;
+    photoGrid.hidden = !enabled;
+    albumsView.setAttribute('aria-pressed', String(!enabled));
+    photosView.setAttribute('aria-pressed', String(enabled));
+  }
+  albumsView.onclick = () => showPhotos(false);
+  photosView.onclick = () => showPhotos(true);
 
   lightbox.querySelector(".lightbox__close").addEventListener("click", function () { lightbox.close(); });
   lightbox.querySelector(".lightbox__nav--previous").addEventListener("click", function () { moveLightbox(-1); });
