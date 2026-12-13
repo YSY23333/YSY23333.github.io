@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title != "" %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | escape }}">
+  <link rel="icon" href="{{ '/images/sy.svg' | relative_url }}" type="image/svg+xml">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% unless page.url == '/' %}
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
@@ -94,10 +95,25 @@
       function tick() {
         locationTime.textContent = clock.format(new Date());
       }
+      const intro = document.querySelector('.welcome');
+      const follow = matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)');
+      intro.addEventListener('pointermove', event => {
+        if (!follow.matches) return;
+        const bounds = intro.getBoundingClientRect();
+        intro.style.setProperty('--wave-x', ((event.clientX - bounds.left) / bounds.width - 0.5) * 32 + 'px');
+        intro.style.setProperty('--wave-y', ((event.clientY - bounds.top) / bounds.height - 0.5) * 24 + 'px');
+      });
+      intro.addEventListener('pointerleave', () => {
+        intro.style.removeProperty('--wave-x');
+        intro.style.removeProperty('--wave-y');
+      });
       tick();
       setInterval(tick, 10000);
     }
   </script>
+  {% if page.url == '/research/' %}
+  <script src="{{ '/assets/js/research.js' | relative_url }}"></script>
+  {% endif %}
   {% if page.url == '/gallery/' or page.url == '/blog/' %}
   <script src="{{ '/assets/js/life.js' | relative_url }}"></script>
   {% endif %}

@@ -21,6 +21,7 @@ author_profile: false
     </div>
     <p><span class="map-live-dot" aria-hidden="true"></span> Select a marker to filter the photo log</p>
   </div>
+  <button class="map-expand" type="button" aria-expanded="false">Expand map</button>
   <div class="world-map__stage" data-map-viewport>
     <div class="map-region-tabs" role="group" aria-label="Map region presets">
       <button class="map-region-btn is-active" type="button" data-map-region="world">World</button>
@@ -128,6 +129,10 @@ author_profile: false
     <div class="photo-log__count"><strong>{{ total_pieces }}</strong><span>works</span></div>
   </div>
 
+  <label class="piece-search">Search repertoire
+    <input type="search" placeholder="Composer or piece" id="piece-query">
+  </label>
+  <output id="piece-result" aria-live="polite"></output>
   <div class="repertoire-groups">
     {% for group in site.data.repertoire %}
       <div class="repertoire-group">

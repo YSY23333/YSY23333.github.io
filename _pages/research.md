@@ -13,6 +13,13 @@ excerpt: Topics I've worked on and papers across physiological sensing, wireless
   <a href="#wireless-sensing">Wireless sensing</a>
   <a href="#nondestructive-testing">Nondestructive testing</a>
 </nav>
+
+<div class="paper-tools" hidden>
+  <label>Topic<select id="topic"><option value="">All topics</option></select></label>
+  <label>Year / status<select id="year"><option value="">All years</option></select></label>
+  <output id="matches" aria-live="polite"></output>
+  <button type="button" id="reset-papers">Reset</button>
+</div>
 </section>
 
 <section class="content-section" markdown="1">
@@ -21,7 +28,7 @@ excerpt: Topics I've worked on and papers across physiological sensing, wireless
 Using ECG and wearable sensors for physiological monitoring, user attribution, and activity recognition—trying to make measurements hold up across different people and noisy real-world conditions.
 
 <div class="paper-list">
-  <article class="paper-card">
+  <article class="paper-card" data-year="2026" data-kind="inproceedings">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/physdox.png' | relative_url }}" alt="PhysDox illustration" loading="lazy">
     </div>
@@ -35,7 +42,7 @@ Using ECG and wearable sensors for physiological monitoring, user attribution, a
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="2026" data-kind="article">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/dt4ecg.jpg' | relative_url }}" alt="DT4ECG illustration" loading="lazy">
     </div>
@@ -58,7 +65,7 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
 
 <div class="paper-list">
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="2025" data-kind="inproceedings">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/mmwave-vmd.jpg' | relative_url }}" alt="mmWave VMD heartbeat estimation illustration" loading="lazy">
     </div>
@@ -71,7 +78,7 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
       </div>
     </div>
   </article>
-  <article class="paper-card">
+  <article class="paper-card" data-year="Manuscripts">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/prvr-grounding.png' | relative_url }}" alt="Evidence grounding illustration" loading="lazy">
     </div>
@@ -93,7 +100,7 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
 Combining magnetic flux leakage (MFL) signals with deep learning and physical priors to spot local flaws and anomalies in steel wire ropes reliably.
 
 <div class="paper-list">
-  <article class="paper-card">
+  <article class="paper-card" data-year="2025" data-kind="article">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/as-tfo.png' | relative_url }}" alt="AS-TFO pyramid image fusion illustration" loading="lazy">
     </div>
@@ -108,7 +115,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="2025" data-kind="article">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/uca-ilf.jpg' | relative_url }}" alt="Uniform circular array ILF illustration" loading="lazy">
     </div>
@@ -122,7 +129,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="2025" data-kind="inproceedings">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/signal-matrix-padding.svg' | relative_url }}" alt="Signal matrix with padding rows and boundary arrows" loading="lazy">
     </div>
@@ -136,7 +143,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="2025" data-kind="inproceedings">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/phase-spectrum.jpg' | relative_url }}" alt="Multiscale phase spectrum reconstruction illustration" loading="lazy">
     </div>
@@ -150,7 +157,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="Manuscripts">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/mflformer.svg' | relative_url }}" alt="MFLFormer illustration" loading="lazy">
     </div>
@@ -161,7 +168,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="Manuscripts">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/cfo-mfl.png' | relative_url }}" alt="CFO-MFL tri-axis signals illustration" loading="lazy">
     </div>
@@ -176,7 +183,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
   </article>
 
-  <article class="paper-card">
+  <article class="paper-card" data-year="Manuscripts">
     <div class="paper-card__thumb">
       <img src="{{ '/images/papers/swr-ad.png' | relative_url }}" alt="SWR-AD illustration" loading="lazy">
     </div>
@@ -188,3 +195,11 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
   </article>
 </div>
 </section>
+
+<dialog class="paper-viewer" aria-labelledby="viewer-title">
+  <form method="dialog"><button>Close</button></form>
+  <h2 id="viewer-title"></h2>
+  <img alt="" hidden>
+  <textarea readonly rows="10" aria-label="BibTeX" hidden></textarea>
+  <button type="button" id="copy-citation">Copy BibTeX</button>
+</dialog>

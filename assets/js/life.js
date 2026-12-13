@@ -256,6 +256,65 @@
     });
   });
 
+  const expand = document.querySelector('.map-expand');
+  const mapSection = document.querySelector('.travel-map');
+  const mapDialog = document.createElement('dialog');
+  mapDialog.className = 'map-dialog';
+  mapDialog.setAttribute('aria-label', 'Travel map');
+  mapSection.after(mapDialog);
+  expand.onclick = () => {
+    if (mapDialog.open) {
+      mapDialog.close();
+      return;
+    }
+    mapDialog.append(mapSection);
+    expand.textContent = 'Close map';
+    expand.setAttribute('aria-expanded', 'true');
+    mapDialog.showModal();
+    expand.focus();
+    focusRegion(mapSection.querySelector('.map-region-btn.is-active')?.dataset.mapRegion || 'world');
+  };
+  mapDialog.onclose = () => {
+    mapDialog.before(mapSection);
+    expand.textContent = 'Expand map';
+    expand.setAttribute('aria-expanded', 'false');
+    expand.focus({preventScroll: true});
+    focusRegion(mapSection.querySelector('.map-region-btn.is-active')?.dataset.mapRegion || 'world');
+  };
+  mapSection.addEventListener('click', event => {
+    if (mapDialog.open && event.target.closest('[data-gallery-filter]')) {
+      mapDialog.close();
+      photoLog.scrollIntoView();
+    }
+  });
+
+  const query = document.querySelector('#piece-query');
+  const composers = [...document.querySelectorAll('.repertoire-accordion')];
+  const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  let previouslyOpen = null;
+  query.oninput = () => {
+    const term = normalize(query.value);
+    if (term && !previouslyOpen) previouslyOpen = composers.filter(item => item.open);
+    let matches = 0;
+    for (const composer of composers) {
+      const byComposer = normalize(composer.querySelector('.repertoire-accordion__composer').textContent).includes(term);
+      for (const section of composer.querySelectorAll('.repertoire-subgroup')) {
+        for (const piece of section.querySelectorAll('li')) {
+          piece.hidden = !byComposer && !normalize(piece.textContent).includes(term);
+          if (!piece.hidden) matches++;
+        }
+        section.hidden = !section.querySelector('li:not([hidden])');
+      }
+      composer.hidden = !composer.querySelector('li:not([hidden])');
+      composer.open = term ? !composer.hidden : Boolean(previouslyOpen?.includes(composer));
+    }
+    for (const group of document.querySelectorAll('.repertoire-group')) {
+      group.hidden = !group.querySelector('details:not([hidden])');
+    }
+    document.querySelector('#piece-result').textContent = term ? matches + (matches === 1 ? ' piece' : ' pieces') : '';
+    if (!term) previouslyOpen = null;
+  };
+
   var initialLocation = window.location.hash.substring(1);
   applyGalleryFilter(initialLocation || "all", false);
   window.addEventListener("hashchange", function () {
@@ -348,6 +407,21 @@
   lightbox.addEventListener("click", function (event) {
     if (event.target === lightbox) lightbox.close();
   });
+  let swipeStart;
+  const frame = lightbox.querySelector('.lightbox__image-wrap');
+  frame.addEventListener('touchstart', event => {
+    swipeStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, {passive: true});
+  frame.addEventListener('touchend', event => {
+    if (!swipeStart || event.touches.length) return;
+    const dx = event.changedTouches[0].clientX - swipeStart.clientX;
+    const dy = event.changedTouches[0].clientY - swipeStart.clientY;
+    swipeStart = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      moveLightbox(dx < 0 ? 1 : -1);
+    }
+  }, {passive: true});
+
   lightbox.addEventListener("keydown", function (event) {
     if (event.key === "ArrowLeft") {
       event.preventDefault();
