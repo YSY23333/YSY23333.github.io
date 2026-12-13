@@ -237,7 +237,7 @@ html {
 .inside .journal-empty p { margin: 0; }
 .inside .journal-empty a { text-decoration: underline; }
 .inside :is(.paper-card__authors,.paper-card__venue,.edu-card__degree,.lead-card__points,.profile-meta-list,.project-card p,.service-card__detail,.award-card__org,.blog-card p) { color: var(--body); }
-.inside :is(.award-card__badge,.skill-logo-chip,.project-card__meta span,.paper-card__links a,.project-card__links a,.life-filter,.repertoire-accordion__body) {
+.inside :is(.award-card__badge,.skill-logo-chip,.project-card__meta span,.project-card__links a,.life-filter,.repertoire-accordion__body) {
   color: var(--accent);
   background: var(--wash);
   border-color: var(--line);
@@ -261,7 +261,7 @@ html {
 .dark .inside .world-map__stage { --ink: #10293d; --accent: #22647a; --accent-dark: #123e55; --muted: #475569; --gold: #876632; }
 .dark .inside .map-control-btn { color: #123e55; }
 .dark .inside .skills-grid > li { background: var(--wash); }
-.inside .project-card__links a, .inside .paper-card__links a { min-height: 40px; }
+.inside .project-card__links a { min-height: 40px; }
 
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: no-preference) {
@@ -275,6 +275,29 @@ html {
 }
 
 /* Publication library */
+.inside .paper-card__links :is(a, button) {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  margin: 0;
+  padding: 0 .9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--wash);
+  color: var(--accent);
+  font: 600 .8125rem/1.2 system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.inside .paper-card__links :is(a, button):is(:hover, :focus-visible) {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+@media (pointer: coarse) {
+  .inside .paper-card__links :is(a, button) { min-height: 44px; }
+}
 .paper-tools {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(150px, 1fr) auto auto;
@@ -302,7 +325,7 @@ html {
   text-overflow: ellipsis;
 }
 .paper-tools output, #piece-result { font-size: .88rem; line-height: 44px; }
-.paper-tools button, .paper-card__links button, .paper-viewer button, .map-expand {
+.paper-tools button, .paper-viewer button, .map-expand {
   background: var(--wash);
   color: var(--accent);
   border: 1px solid var(--line);
