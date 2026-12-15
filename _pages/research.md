@@ -8,6 +8,33 @@ excerpt: Topics I've worked on and papers across physiological sensing, wireless
 <section class="content-section" markdown="1">
 # Research &amp; Publications {#research}
 
+<div class="research-overview">
+  <p class="research-overview__lead">My research centers on making physical-world sensing reliable, label-efficient, and interpretable. Across healthcare wearables, wireless environments, and industrial inspection, I combine signal physics, representation learning, and foundation models so systems hold up under real-world noise and domain shift.</p>
+  <div class="research-pillars">
+    <a class="research-pillar" href="#physiological-sensing">
+      <div class="research-pillar__top">
+        <span class="research-pillar__num">01 · Wearables &amp; Health</span>
+        <span class="research-pillar__count">2 papers</span>
+      </div>
+      <p>ECG monitoring, user attribution, and LLM physical feasibility auditing.</p>
+    </a>
+    <a class="research-pillar" href="#wireless-sensing">
+      <div class="research-pillar__top">
+        <span class="research-pillar__num">02 · Wireless &amp; Multimodal</span>
+        <span class="research-pillar__count">4 papers</span>
+      </div>
+      <p>WiFi CSI, 60 GHz mmWave, LLM alignment, and diffusion/video representation.</p>
+    </a>
+    <a class="research-pillar" href="#nondestructive-testing">
+      <div class="research-pillar__top">
+        <span class="research-pillar__num">03 · Industrial NDT</span>
+        <span class="research-pillar__count">7 papers</span>
+      </div>
+      <p>Steel wire rope MFL inspection with physics-guided deep learning.</p>
+    </a>
+  </div>
+</div>
+
 <nav class="jump" aria-label="Research topics">
   <a href="#physiological-sensing">Wearables</a>
   <a href="#wireless-sensing">Wireless sensing</a>

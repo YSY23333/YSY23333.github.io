@@ -28,15 +28,15 @@ excerpt: Open-source tools and research infrastructure for sensing systems.
 
 <div class="project-card">
   <div class="project-cover project-cover--piano">
-    <p class="project-card__eyebrow">Music &amp; OMR · Local-First App</p>
+    <p class="project-card__eyebrow">Music · Interactive Practice Studio</p>
     <h2>PianoLens</h2>
-    <p class="project-card__subtitle">Local-first piano sheet music reader and dual-engine OMR verifier</p>
+    <p class="project-card__subtitle">Turn any piano sheet music into an interactive practice companion</p>
   </div>
-  <p>Combines Verovio vector engraving, Audiveris OMR, and a native Apple Silicon CoreML notehead detector for interactive scan viewing, dual-engine error verification, cross-staff repair, hand-separated looping, inline proofreading, and expressive playback.</p>
+  <p>Import printed PDFs, scanned scores, or MusicXML to listen to any passage, practice left and right hands separately, loop and slow down tricky measures, read built-in musical marking tips, and automatically spot scan mistakes—all offline on your own machine.</p>
   <div class="project-card__meta">
-    <span><strong>Platform:</strong> macOS (Apple Silicon) &amp; Web</span>
-    <span><strong>Stack:</strong> JavaScript, Python, Swift (CoreML)</span>
-    <span><strong>Engines:</strong> Verovio, Audiveris, Oemer</span>
+    <span><strong>Platform:</strong> macOS &amp; Web</span>
+    <span><strong>Highlights:</strong> Hand separation, looping, tempo &amp; offline coaching</span>
+    <span><strong>Privacy:</strong> 100% local &amp; open-source</span>
   </div>
   <div class="project-card__links">
     <a href="https://github.com/YSY23333/PianoLens" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
