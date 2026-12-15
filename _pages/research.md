@@ -77,8 +77,8 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
     <div class="paper-card__body">
       <span class="author-role">First author</span>
       <p class="paper-card__title">WiFi-LLM: Aligning Self-Supervised WiFi CSI Representations with Large Language Models for Human Activity Recognition</p>
-      <p class="paper-card__authors"><strong>Siyu You</strong>, Boyuan Gu, He Yang, Shengbo Xu, Huayi Gou</p>
-      <p class="paper-card__venue"><em>Undergraduate Thesis</em>, University of Electronic Science and Technology of China, 2026 · <strong class="paper-award">Outstanding Thesis (Top 10%)</strong></p>
+      <p class="paper-card__authors"><strong>Siyu You</strong></p>
+      <p class="paper-card__venue"><em>Undergraduate Thesis</em>, University of Electronic Science and Technology of China &amp; University of Glasgow, 2026 · <strong class="paper-award">Outstanding Thesis (Top 10%)</strong></p>
     </div>
   </article>
 
@@ -97,12 +97,25 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
   </article>
   <article class="paper-card" data-year="Manuscripts">
     <div class="paper-card__thumb">
+      <img src="{{ '/images/papers/tamedflow.jpg' | relative_url }}" alt="TamedFlow trajectory-aware distillation illustration" loading="lazy">
+    </div>
+    <div class="paper-card__body">
+      <p class="paper-card__title"><a href="https://arxiv.org/abs/2610.26025" target="_blank" rel="noopener">TamedFlow: Trajectory-Aware Distillation for Teacher-Assisted Diffusion Sampling</a></p>
+      <p class="paper-card__authors">Shuaiqi Cheng, Jiahao Zhang, Boyuan Gu, <strong>Siyu You</strong>, Yuxi Chen, Haiying Xu, Zexin Lu, Huiyu Zhou, Xuming Hu</p>
+      <p class="paper-card__venue"><em>arXiv preprint</em> arXiv:2610.26025, 2026</p>
+      <div class="paper-card__links">
+        <a href="https://arxiv.org/abs/2610.26025" target="_blank" rel="noopener">arXiv</a>
+      </div>
+    </div>
+  </article>
+  <article class="paper-card" data-year="Manuscripts">
+    <div class="paper-card__thumb">
       <img src="{{ '/images/papers/prvr-grounding.png' | relative_url }}" alt="Evidence grounding illustration" loading="lazy">
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://arxiv.org/abs/2609.08999" target="_blank" rel="noopener">Concentrate After Imagination: Text-Conditioned Evidence Grounding for Partially Relevant Video Retrieval</a></p>
       <p class="paper-card__authors">Shuaiqi Cheng, <strong>Siyu You</strong>, Y. Wu, Y. Chen, Jiahao Zhang, Xuming Hu</p>
-      <p class="paper-card__venue">Submitted to <em>IEEE/CVF CVPR 2027</em></p>
+      <p class="paper-card__venue"><em>arXiv preprint</em> arXiv:2609.08999, 2026</p>
       <div class="paper-card__links">
         <a href="https://arxiv.org/abs/2609.08999" target="_blank" rel="noopener">arXiv</a>
       </div>

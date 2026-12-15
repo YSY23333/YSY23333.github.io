@@ -39,7 +39,7 @@ redirect_from:
 <div class="editorial-index">
   <a class="editorial-index__row" href="{{ '/research/' | relative_url }}" target="_self">
     <span class="editorial-index__label">Research</span>
-    <span class="editorial-index__desc">12 papers spanning physiological sensing, wireless perception, and nondestructive testing.</span>
+    <span class="editorial-index__desc">13 papers spanning physiological sensing, wireless perception, and nondestructive testing.</span>
     <span aria-hidden="true">→</span>
   </a>
   <a class="editorial-index__row" href="{{ '/projects/' | relative_url }}" target="_self">
