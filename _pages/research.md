@@ -225,7 +225,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
       <span class="author-role">First author</span>
       <p class="paper-card__title">MFLFormer: A Circular-Topology-Aware and Physics-Guided Unsupervised Framework for Local Flaw Detection in Steel Wire Ropes</p>
       <p class="paper-card__authors"><strong>Siyu You</strong>, Leilei Yang, Shengbo Xu, Yibo Zhang, W. Wen, B. Du, F. Xie, Zhiliang Liu*</p>
-      <p class="paper-card__venue">In revision for resubmission to <em>IEEE Transactions on Industrial Informatics</em></p>
+      <p class="paper-card__venue">In revision at <em>IEEE Transactions on Industrial Informatics</em></p>
     </div>
   </article>
 

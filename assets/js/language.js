@@ -210,7 +210,7 @@ const chineseText = {
   "Code": "代码",
   "Oral Presentation": "口头报告",
   "et al.": "等",
-  "In revision for resubmission to": "修订后拟重新投稿至",
+  "In revision at": "修订中 ·",
   "Under review at": "审稿中 ·",
   "· † Equal contribution": "· † 共同贡献",
   "Close": "关闭",
