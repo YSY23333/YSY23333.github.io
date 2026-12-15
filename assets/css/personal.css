@@ -598,6 +598,7 @@ html:lang(zh-CN) .editorial-index__desc { text-wrap: pretty; }
   background: var(--paper);
   border-top-width: 1px;
 }
+.inside .content-section > .project-card + .project-card { margin-top: 1.8rem; }
 .project-cover {
   position: relative;
   margin: 0 calc(-1 * var(--inset)) 1.4rem;

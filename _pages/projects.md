@@ -26,21 +26,26 @@ excerpt: Open-source tools and research infrastructure for sensing systems.
   </div>
 </div>
 
-<div class="projects-grid">
-  <div class="project-card">
-    <p class="project-card__eyebrow">Music &amp; OMR · macOS &amp; Web</p>
+<div class="project-card">
+  <div class="project-cover">
+    <p class="project-card__eyebrow">Music &amp; OMR · Local-First App</p>
     <h2>PianoLens</h2>
     <p class="project-card__subtitle">Local-first piano sheet music reader and dual-engine OMR verifier</p>
-    <div class="project-card__thumb">
-      <img src="{{ '/images/projects/pianolens.svg' | relative_url }}" alt="PianoLens interactive score and CoreML verification illustration" loading="lazy">
-    </div>
-    <p>Combines Verovio vector engraving, Audiveris OMR, and a native Apple Silicon CoreML notehead detector for interactive scan viewing, dual-engine error verification, hand-separated looping, and expressive playback.</p>
-    <div class="project-card__links">
-      <a href="https://github.com/YSY23333/PianoLens" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-      <a href="https://ysy23333.github.io/PianoLens/" target="_blank" rel="noopener">Project website <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-    </div>
   </div>
+  <p>Combines Verovio vector engraving, Audiveris OMR, and a native Apple Silicon CoreML notehead detector for interactive scan viewing, dual-engine error verification, cross-staff repair, hand-separated looping, inline proofreading, and expressive playback.</p>
+  <div class="project-card__meta">
+    <span><strong>Platform:</strong> macOS (Apple Silicon) &amp; Web</span>
+    <span><strong>Stack:</strong> JavaScript, Python, Swift (CoreML)</span>
+    <span><strong>Engines:</strong> Verovio, Audiveris, Oemer</span>
+  </div>
+  <div class="project-card__links">
+    <a href="https://github.com/YSY23333/PianoLens" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+    <a href="https://ysy23333.github.io/PianoLens/" target="_blank" rel="noopener">Project website <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+    <a href="https://ysy23333.github.io/PianoLens/demo/" target="_blank" rel="noopener">Live demo <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+  </div>
+</div>
 
+<div class="projects-grid">
   <div class="project-card">
     <p class="project-card__eyebrow">Nondestructive Testing · IEEE ICASSP 2027</p>
     <h2>CFO-MFL-Demo</h2>
