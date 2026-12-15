@@ -67,7 +67,7 @@ Using ECG and wearable sensors for physiological monitoring, user attribution, a
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://aclanthology.org/2026.findings-emnlp.264/" target="_blank" rel="noopener">PhysDox: Benchmarking LLMs on Physical Feasibility Auditing of Physiological Sensing Protocols</a></p>
-      <p class="paper-card__authors">He Liu, Boyuan Gu, Shuaiqi Cheng, Haiyang Sun, <strong>Siyu You</strong>, Xuming Hu</p>
+      <p class="paper-card__authors">He Liu, Boyuan Gu, Shuaiqi Cheng, Haiyang Sun, <strong>Siyu You</strong>, Xuming Hu*</p>
       <p class="paper-card__venue"><em>Findings of the Association for Computational Linguistics: EMNLP 2026</em></p>
       <div class="paper-card__links">
         <a href="https://aclanthology.org/2026.findings-emnlp.264/" target="_blank" rel="noopener">Paper</a>
@@ -129,7 +129,7 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://arxiv.org/abs/2610.26025" target="_blank" rel="noopener">TamedFlow: Trajectory-Aware Distillation for Teacher-Assisted Diffusion Sampling</a></p>
-      <p class="paper-card__authors">Shuaiqi Cheng, Jiahao Zhang, Boyuan Gu, <strong>Siyu You</strong>, Yuxi Chen, Haiying Xu, Zexin Lu, Huiyu Zhou, Xuming Hu</p>
+      <p class="paper-card__authors">Shuaiqi Cheng, Jiahao Zhang, Boyuan Gu, <strong>Siyu You</strong>, Yuxi Chen, Haiying Xu, Zexin Lu, Huiyu Zhou, Xuming Hu*</p>
       <p class="paper-card__venue"><em>arXiv preprint</em> arXiv:2610.26025, 2026</p>
       <div class="paper-card__links">
         <a href="https://arxiv.org/abs/2610.26025" target="_blank" rel="noopener">arXiv</a>
@@ -142,7 +142,7 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://arxiv.org/abs/2609.08999" target="_blank" rel="noopener">Concentrate After Imagination: Text-Conditioned Evidence Grounding for Partially Relevant Video Retrieval</a></p>
-      <p class="paper-card__authors">Shuaiqi Cheng, <strong>Siyu You</strong>, Y. Wu, Y. Chen, Jiahao Zhang, Xuming Hu</p>
+      <p class="paper-card__authors">Shuaiqi Cheng, <strong>Siyu You</strong>, Y. Wu, Y. Chen, Jiahao Zhang, Xuming Hu*</p>
       <p class="paper-card__venue"><em>arXiv preprint</em> arXiv:2609.08999, 2026</p>
       <div class="paper-card__links">
         <a href="https://arxiv.org/abs/2609.08999" target="_blank" rel="noopener">arXiv</a>
@@ -236,7 +236,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     <div class="paper-card__body">
       <span class="author-role">Co-first author</span>
       <p class="paper-card__title"><a href="https://arxiv.org/abs/2609.15440" target="_blank" rel="noopener">From Time to Channels: Robust and Efficient Local Flaw Detection in Steel Wire Ropes Using Tri-Axis MFL Signals</a></p>
-      <p class="paper-card__authors"><strong>Siyu You</strong>†, Yibo Zhang†, W. Wen, B. Du, F. Xie, Zhiliang Liu</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>†, Yibo Zhang†, W. Wen, B. Du, F. Xie, Zhiliang Liu*</p>
       <p class="paper-card__venue">Under review at <em>IEEE ICASSP 2027</em> · † Equal contribution</p>
       <div class="paper-card__links">
         <a href="https://arxiv.org/abs/2609.15440" target="_blank" rel="noopener">arXiv</a>
