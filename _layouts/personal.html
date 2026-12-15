@@ -39,8 +39,8 @@
       <a class="mobile-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
       {% for item in site.data.navigation.main %}
         {% unless item.title == 'About' %}
-        <a href="{{ item.url | relative_url }}"{% if item.title == 'CV' %} download{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>
-          {% if item.title == 'CV' %}<span class="download">Download&nbsp;</span>{% endif %}{{ item.title }}
+        <a href="{{ item.url | relative_url }}"{% if item.title == 'CV' %} target="_blank" rel="noopener"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>
+          {{ item.title }}
         </a>
         {% endunless %}
       {% endfor %}

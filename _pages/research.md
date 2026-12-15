@@ -70,6 +70,17 @@ Using ECG and wearable sensors for physiological monitoring, user attribution, a
 Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside multimodal representation learning. My undergraduate thesis (**WiFi-LLM**) received **Outstanding Thesis (Top 10%)**, and **WiSenseHub** pulls together 25 public WiFi sensing datasets in one place.
 
 <div class="paper-list">
+  <article class="paper-card" data-year="2026">
+    <div class="paper-card__thumb">
+      <img src="{{ '/images/papers/wibridge.jpg' | relative_url }}" alt="WiBridge framework illustration" loading="lazy">
+    </div>
+    <div class="paper-card__body">
+      <span class="author-role">First author</span>
+      <p class="paper-card__title">WiFi-LLM: Aligning Self-Supervised WiFi CSI Representations with Large Language Models for Human Activity Recognition</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>, Boyuan Gu, He Yang, Shengbo Xu, Huayi Gou</p>
+      <p class="paper-card__venue"><em>Undergraduate Thesis</em>, University of Electronic Science and Technology of China, 2026 · <strong class="paper-award">Outstanding Thesis (Top 10%)</strong></p>
+    </div>
+  </article>
 
   <article class="paper-card" data-year="2025" data-kind="inproceedings">
     <div class="paper-card__thumb">
