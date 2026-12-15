@@ -612,6 +612,12 @@ html:lang(zh-CN) .editorial-index__desc { text-wrap: pretty; }
   background: url("../../images/signal.svg") center / 100% 100%;
   mask-image: linear-gradient(90deg, transparent, black 58%);
 }
+.project-cover--piano {
+  background: linear-gradient(110deg, #16132b, #2e245c);
+}
+.project-cover--piano::before {
+  background: url("../../images/piano-cover.svg") center / 100% 100%;
+}
 .inside .project-cover h2 { color: #fffcf5; font: 400 clamp(2.35rem,6vw,4rem)/1.1 Georgia,serif; letter-spacing: -.04em; }
 .inside .project-cover .project-card__eyebrow { color: #e6c589; }
 .inside .project-cover .project-card__subtitle { color: #e5f1f3; font-size: 1.08rem; margin-bottom: 0; }

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" preserveAspectRatio="none">
+  <g fill="none" stroke="#8c7ae0" stroke-width="1.1" opacity="0.55">
+    <path d="M-40 110 C120 75 260 148 410 104 S560 72 650 116"/>
+    <path d="M-40 132 C120 97 260 170 410 126 S560 94 650 138"/>
+    <path d="M-40 154 C120 119 260 192 410 148 S560 116 650 160"/>
+    <path d="M-40 176 C120 141 260 214 410 170 S560 138 650 182"/>
+    <path d="M-40 198 C120 163 260 236 410 192 S560 160 650 204"/>
+  </g>
+  <g fill="none" stroke="#c2a064" stroke-width="1.2" opacity="0.65">
+    <path d="M-40 248 C130 220 270 286 430 242 S570 212 650 254"/>
+    <path d="M-40 270 C130 242 270 308 430 264 S570 234 650 276"/>
+    <path d="M-40 292 C130 264 270 330 430 286 S570 256 650 298"/>
+  </g>
+  <g fill="#e6c589" stroke="#e6c589" stroke-width="1.5" opacity="0.72">
+    <ellipse cx="268" cy="148" rx="9" ry="6.2" transform="rotate(-18 268 148)" stroke="none"/>
+    <line x1="276" y1="146" x2="276" y2="86"/>
+    <ellipse cx="352" cy="134" rx="9" ry="6.2" transform="rotate(-18 352 134)" stroke="none"/>
+    <line x1="360" y1="132" x2="360" y2="74"/>
+    <path d="M276 86 L360 74" stroke-width="3.2"/>
+    <ellipse cx="458" cy="156" rx="9" ry="6.2" transform="rotate(-18 458 156)" stroke="none"/>
+    <line x1="466" y1="154" x2="466" y2="96"/>
+    <ellipse cx="526" cy="244" rx="9" ry="6.2" transform="rotate(-18 526 244)" stroke="none"/>
+    <line x1="534" y1="242" x2="534" y2="184"/>
+  </g>
+  <g fill="none" stroke="#c2a064" stroke-width="1.5" opacity="0.45">
+    <circle cx="352" cy="134" r="20"/>
+    <circle cx="458" cy="156" r="20" stroke-dasharray="4 4"/>
+  </g>
+  <g fill="#a697f0" opacity="0.16">
+    <rect x="240" y="340" width="12" height="60" rx="2"/>
+    <rect x="268" y="340" width="12" height="60" rx="2"/>
+    <rect x="314" y="340" width="12" height="60" rx="2"/>
+    <rect x="342" y="340" width="12" height="60" rx="2"/>
+    <rect x="370" y="340" width="12" height="60" rx="2"/>
+    <rect x="416" y="340" width="12" height="60" rx="2"/>
+    <rect x="444" y="340" width="12" height="60" rx="2"/>
+    <rect x="490" y="340" width="12" height="60" rx="2"/>
+    <rect x="518" y="340" width="12" height="60" rx="2"/>
+    <rect x="546" y="340" width="12" height="60" rx="2"/>
+  </g>
+</svg>

@@ -27,7 +27,7 @@ excerpt: Open-source tools and research infrastructure for sensing systems.
 </div>
 
 <div class="project-card">
-  <div class="project-cover">
+  <div class="project-cover project-cover--piano">
     <p class="project-card__eyebrow">Music &amp; OMR · Local-First App</p>
     <h2>PianoLens</h2>
     <p class="project-card__subtitle">Local-first piano sheet music reader and dual-engine OMR verifier</p>
