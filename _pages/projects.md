@@ -78,10 +78,16 @@ excerpt: Open-source tools and research infrastructure for sensing systems.
     <p class="project-card__eyebrow">Undergraduate Thesis · Outstanding Thesis (Top 10%)</p>
     <h2>WiFi-LLM</h2>
     <p class="project-card__subtitle">Bridging WiFi CSI and large language models</p>
+    <div class="project-card__thumb">
+      <img src="{{ '/images/papers/wibridge.jpg' | relative_url }}" alt="WiFi-LLM framework illustration" loading="lazy">
+    </div>
     <p>Senior undergraduate thesis project exploring how large language models can align with and reason over WiFi Channel State Information (CSI) for contactless human sensing and activity understanding.</p>
     <div class="project-card__meta">
       <span><strong>Award:</strong> Outstanding Thesis (Top 10%)</span>
       <span><strong>Domain:</strong> WiFi CSI, Multimodal LLM</span>
+    </div>
+    <div class="project-card__links">
+      <a href="{{ '/research/#wireless-sensing' | relative_url }}">Research details →</a>
     </div>
   </div>
 </div>

@@ -80,6 +80,7 @@ const chineseText = {
   "Outstanding Thesis (Top 10%)": "优秀毕业论文（前 10%）",
   "Domain:": "方向",
   "WiFi CSI, Multimodal LLM": "WiFi CSI、多模态大语言模型",
+  "Research details →": "查看研究详情 →",
   "Experience · Siyu You": "经历 · Siyu You",
   "Education": "教育背景",
   "Internship": "实习",
