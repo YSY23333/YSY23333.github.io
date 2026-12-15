@@ -253,7 +253,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
       <span class="author-role">Co-first author</span>
       <p class="paper-card__title">SWR-AD: Simulation-Supervised Waveform-Aware Anomaly Detection for Steel Wire Rope Inspection</p>
       <p class="paper-card__authors"><strong>Siyu You</strong>†, Yuanke Li†, Jingying Liu, X. Dong, Zhiliang Liu*</p>
-      <p class="paper-card__venue">Submitted to <em>IEEE Transactions on Instrumentation and Measurement</em> · † Equal contribution</p>
+      <p class="paper-card__venue">Under review at <em>IEEE Transactions on Instrumentation and Measurement</em> · † Equal contribution</p>
     </div>
   </article>
 </div>
