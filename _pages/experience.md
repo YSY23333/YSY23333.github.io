@@ -70,7 +70,7 @@ redirect_from:
   <article class="edu-card">
     <div class="edu-card__header">
       <div class="edu-card__school">
-        <img class="edu-card__logo edu-card__logo--wide" src="{{ '/images/logos/shokz-logo.png' | relative_url }}" alt="Shokz Technology logo">
+        <img class="edu-card__logo edu-card__logo--wide" src="{{ '/images/logos/shokz-logo.svg' | relative_url }}" alt="Shokz Technology logo">
         <div>
           <p class="edu-card__name">Shokz Technology</p>
           <p class="edu-card__place">Digital Health Research Team · Shenzhen, China</p>

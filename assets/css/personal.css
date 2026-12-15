@@ -353,9 +353,6 @@ html {
   object-position: 54% 50%;
   clip-path: circle(49% at 50% 49.8%);
 }
-html:not(.dark) .edu-card__logo--crest {
-  filter: drop-shadow(0 0 .8px #00365f) drop-shadow(0 0 .6px #00365f);
-}
 .inside .edu-card__pill strong { flex-shrink: 0; }
 .inside .edu-card__logo--wide {
   width: calc(1.8 * var(--mark));
