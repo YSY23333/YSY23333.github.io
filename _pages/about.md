@@ -63,6 +63,7 @@ redirect_from:
 <section markdown="1">
 ## Recent updates {#news}
 
+- *2026.12* Released **[PianoLens](https://siyuyou.cv/PianoLens/)**, an interactive piano sheet music reader and practice companion — with ongoing updates ahead.
 - *2026.10* Wrapped up my research internship with the Digital Health team at Shokz, working on multimodal sleep sensing and personalized sleep agents.
 - *2026.08* Our paper **PhysDox: Benchmarking LLMs on Physical Feasibility Auditing of Physiological Sensing Protocols** was accepted to Findings of EMNLP 2026.
 - *2026.06* Graduated with First Class Honours from the UESTC–University of Glasgow dual-degree programme; my thesis **WiFi-LLM** was named Outstanding Thesis (Top 10%).

@@ -31,6 +31,8 @@ const chineseText = {
   "WiSenseHub, PianoLens, and open-source tools.": "WiSenseHub、PianoLens 与开源工具。",
   "Travelogues, field notes, and reflections beyond engineering.": "工程之外的旅途见闻、随想与生活碎片。",
   "Recent updates": "近况",
+  "Released": "开源发布了",
+  ", an interactive piano sheet music reader and practice companion — with ongoing updates ahead.": "，一款交互式智能钢琴识谱与练琴助手，后续将持续更新。",
   "Our paper": "我们的论文",
   "Wrapped up my research internship with the Digital Health team at Shokz, working on multimodal sleep sensing and personalized sleep agents.": "结束在韶音科技数字健康团队的研究实习，期间聚焦多模态睡眠感知与个性化睡眠智能体。",
   "was accepted to Findings of EMNLP 2026.": "获 EMNLP 2026 Findings 接收。",
