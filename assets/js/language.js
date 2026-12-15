@@ -192,6 +192,7 @@ const chineseText = {
   "Year / status": "年份或状态",
   "All years": "全部年份",
   "Reset": "重置",
+  "† Equal contribution (co-first authors) · * Corresponding author": "† 共同第一作者 · * 通讯作者",
   "01 · Wearable and Physiological Sensing": "01 · 可穿戴与生理感知",
   "Using ECG and wearable sensors for physiological monitoring, user attribution, and activity recognition—trying to make measurements hold up across different people and noisy real-world conditions.": "围绕心电与可穿戴传感展开，涵盖生理监测、用户身份归属与活动识别，致力于让模型在跨个体差异和真实环境噪声下依然保持稳健。",
   ", vol. 12, no. 6, Art. no. 065017, 2026 · † Equal contribution": ", vol. 12, no. 6, Art. no. 065017, 2026 · † 共同贡献",

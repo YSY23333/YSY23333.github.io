@@ -52,6 +52,7 @@ excerpt: Topics I've worked on and papers across physiological sensing, wireless
   <output id="matches" aria-live="polite"></output>
   <button type="button" id="reset-papers">Reset</button>
 </div>
+<p class="paper-legend">† Equal contribution (co-first authors) · * Corresponding author</p>
 </section>
 
 <section class="content-section" markdown="1">
@@ -81,7 +82,7 @@ Using ECG and wearable sensors for physiological monitoring, user attribution, a
     <div class="paper-card__body">
       <span class="author-role">Co-first author</span>
       <p class="paper-card__title"><a href="https://doi.org/10.1088/2057-1976/aebbc3" target="_blank" rel="noopener">DT4ECG: A Subject-Aware ECG Monitoring Framework for Joint User Attribution and Human Activity Recognition</a></p>
-      <p class="paper-card__authors"><strong>Siyu You</strong>†, Boyuan Gu†, Yanhui Yang, Shuaiqi Cheng, Sheng Yu, Shisheng Guo</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>†, Boyuan Gu†, Yanhui Yang, Shuaiqi Cheng, Sheng Yu, Shisheng Guo*</p>
       <p class="paper-card__venue"><em>Biomedical Physics &amp; Engineering Express</em>, vol. 12, no. 6, Art. no. 065017, 2026 · † Equal contribution</p>
       <div class="paper-card__links">
         <a href="https://doi.org/10.1088/2057-1976/aebbc3" target="_blank" rel="noopener">Paper</a>
@@ -115,7 +116,7 @@ Working with WiFi CSI and 60 GHz mmWave radar for contactless sensing, alongside
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://doi.org/10.1109/SMC58881.2025.11342664" target="_blank" rel="noopener">Improved VMD Based Remote Heartbeat Estimation Utilizing 60GHz mmWave Radar</a></p>
-      <p class="paper-card__authors">Boyuan Gu, Yanhui Yang, <strong>Siyu You</strong>, Haiyang Sun, Shisheng Guo</p>
+      <p class="paper-card__authors">Boyuan Gu, Yanhui Yang, <strong>Siyu You</strong>, Haiyang Sun, Shisheng Guo*</p>
       <p class="paper-card__venue"><em>IEEE International Conference on Systems, Man, and Cybernetics (SMC)</em>, 2025</p>
       <div class="paper-card__links">
         <a href="https://doi.org/10.1109/SMC58881.2025.11342664" target="_blank" rel="noopener">Paper</a>
@@ -164,7 +165,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     <div class="paper-card__body">
       <span class="author-role">First author</span>
       <p class="paper-card__title"><a href="https://doi.org/10.1109/JSEN.2025.3564297" target="_blank" rel="noopener">Local Flaw Detection with Adaptive Pyramid Image Fusion Across Spatial Sampling Resolution for SWRs</a></p>
-      <p class="paper-card__authors"><strong>Siyu You</strong>, Huayi Gou, Leilei Yang, Zhiliang Liu, Mingjian Zuo</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>, Huayi Gou, Leilei Yang, Zhiliang Liu*, Mingjian Zuo</p>
       <p class="paper-card__venue"><em>IEEE Sensors Journal</em>, vol. 25, no. 12, pp. 22138–22150, 2025</p>
       <div class="paper-card__links">
         <a href="https://doi.org/10.1109/JSEN.2025.3564297" target="_blank" rel="noopener">Paper</a>
@@ -179,7 +180,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://doi.org/10.1016/j.ndteint.2025.103403" target="_blank" rel="noopener">ILF Diagnosis for Steel Wire Ropes Based on Physical Information under Uniform Circular Array</a></p>
-      <p class="paper-card__authors">Leilei Yang, Zhiliang Liu, <strong>Siyu You</strong>, Mingjian Zuo</p>
+      <p class="paper-card__authors">Leilei Yang, Zhiliang Liu*, <strong>Siyu You</strong>, Mingjian Zuo</p>
       <p class="paper-card__venue"><em>NDT &amp; E International</em>, vol. 155, Art. no. 103403, 2025</p>
       <div class="paper-card__links">
         <a href="https://doi.org/10.1016/j.ndteint.2025.103403" target="_blank" rel="noopener">Paper</a>
@@ -194,7 +195,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     <div class="paper-card__body">
       <span class="author-role">First author</span>
       <p class="paper-card__title"><a href="https://ieeexplore.ieee.org/document/11120707/" target="_blank" rel="noopener">A Signal Matrix-Based Local Flaw Detection Framework for Steel Wire Ropes Using Convolutional Neural Networks</a></p>
-      <p class="paper-card__authors"><strong>Siyu You</strong>, Leilei Yang, Zixu Kuang, Huayi Gou, Longlong Zhang, Zhiliang Liu</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>, Leilei Yang, Zixu Kuang, Huayi Gou, Longlong Zhang, Zhiliang Liu*</p>
       <p class="paper-card__venue"><em>IEEE International Conference on Mechatronics and Automation (ICMA)</em>, 2025 · <strong>Oral Presentation</strong></p>
       <div class="paper-card__links">
         <a href="https://ieeexplore.ieee.org/document/11120707/" target="_blank" rel="noopener">Paper</a>
@@ -208,7 +209,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     </div>
     <div class="paper-card__body">
       <p class="paper-card__title"><a href="https://doi.org/10.1109/PHM-Xian66756.2025.11427823" target="_blank" rel="noopener">Weak Local Flaw Signal Detection Based on Multiscale Phase Spectrum Reconstruction for Steel Wire Ropes</a></p>
-      <p class="paper-card__authors">Leilei Yang, <strong>Siyu You</strong>, Hailin Zhou, C. Zhou, H. Liu, C. Wang, Zhiliang Liu</p>
+      <p class="paper-card__authors">Leilei Yang, <strong>Siyu You</strong>, Hailin Zhou, C. Zhou, H. Liu, C. Wang, Zhiliang Liu*</p>
       <p class="paper-card__venue"><em>IEEE PHM-Xi'an</em>, 2025 · <strong class="paper-award">Best Paper Award</strong></p>
       <div class="paper-card__links">
         <a href="https://doi.org/10.1109/PHM-Xian66756.2025.11427823" target="_blank" rel="noopener">Paper</a>
@@ -223,7 +224,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     <div class="paper-card__body">
       <span class="author-role">First author</span>
       <p class="paper-card__title">MFLFormer: A Circular-Topology-Aware and Physics-Guided Unsupervised Framework for Local Flaw Detection in Steel Wire Ropes</p>
-      <p class="paper-card__authors"><strong>Siyu You</strong> et al.</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>, Leilei Yang, Shengbo Xu, Yibo Zhang, W. Wen, B. Du, F. Xie, Zhiliang Liu*</p>
       <p class="paper-card__venue">In revision for resubmission to <em>IEEE Transactions on Industrial Informatics</em></p>
     </div>
   </article>
@@ -251,7 +252,7 @@ Combining magnetic flux leakage (MFL) signals with deep learning and physical pr
     <div class="paper-card__body">
       <span class="author-role">Co-first author</span>
       <p class="paper-card__title">SWR-AD: Simulation-Supervised Waveform-Aware Anomaly Detection for Steel Wire Rope Inspection</p>
-      <p class="paper-card__authors"><strong>Siyu You</strong>†, Yuanke Li†, Jingying Liu, X. Dong, Zhiliang Liu</p>
+      <p class="paper-card__authors"><strong>Siyu You</strong>†, Yuanke Li†, Jingying Liu, X. Dong, Zhiliang Liu*</p>
       <p class="paper-card__venue">Submitted to <em>IEEE Transactions on Instrumentation and Measurement</em> · † Equal contribution</p>
     </div>
   </article>

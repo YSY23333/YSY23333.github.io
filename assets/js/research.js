@@ -46,7 +46,7 @@ function filterPapers() {
 }
 
 function bibtex(paper, title) {
-  const authors = paper.querySelector('.paper-card__authors').textContent.replaceAll('†', '').split(', ');
+  const authors = paper.querySelector('.paper-card__authors').textContent.replaceAll('†', '').replaceAll('*', '').split(', ');
   const venue = paper.querySelector('.paper-card__venue');
   const link = paper.querySelector('.paper-card__title a');
   const key = authors[0].split(' ').pop() + paper.dataset.year + title.match(/\w+/)[0];

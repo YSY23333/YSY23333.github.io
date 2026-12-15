@@ -695,6 +695,12 @@ html:lang(zh-CN) .editorial-index__desc { text-wrap: pretty; }
   .research-pillars { grid-template-columns: 1fr; }
 }
 
+.paper-legend {
+  margin: 0.75rem 0 0;
+  font-size: 0.82rem;
+  color: var(--muted, var(--body));
+}
+
 /* Project covers */
 .inside .content-section > .project-card {
   --inset: clamp(18px,4vw,34px);
