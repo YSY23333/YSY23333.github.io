@@ -44,7 +44,7 @@ redirect_from:
   </a>
   <a class="editorial-index__row" href="{{ '/projects/' | relative_url }}" target="_self">
     <span class="editorial-index__label">Projects</span>
-    <span class="editorial-index__desc">WiSenseHub, sensing datasets, and open-source research tools.</span>
+    <span class="editorial-index__desc">WiSenseHub, PianoLens, and open-source tools.</span>
     <span aria-hidden="true">→</span>
   </a>
   <a class="editorial-index__row editorial-index__row--warm" href="{{ '/blog/' | relative_url }}" target="_self">
