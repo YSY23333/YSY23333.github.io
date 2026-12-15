@@ -39,22 +39,22 @@ redirect_from:
 <div class="editorial-index">
   <a class="editorial-index__row" href="{{ '/research/' | relative_url }}" target="_self">
     <span class="editorial-index__label">Research</span>
-    <span class="editorial-index__desc">13 papers spanning physiological sensing, wireless perception, and nondestructive testing.</span>
+    <span class="editorial-index__desc">Papers and questions I've been working on.</span>
     <span aria-hidden="true">→</span>
   </a>
   <a class="editorial-index__row" href="{{ '/projects/' | relative_url }}" target="_self">
     <span class="editorial-index__label">Projects</span>
-    <span class="editorial-index__desc">WiSenseHub, PianoLens, and open-source tools.</span>
+    <span class="editorial-index__desc">Open-source tools and things I've built.</span>
     <span aria-hidden="true">→</span>
   </a>
   <a class="editorial-index__row editorial-index__row--warm" href="{{ '/blog/' | relative_url }}" target="_self">
     <span class="editorial-index__label">Journal</span>
-    <span class="editorial-index__desc">Travelogues, field notes, and reflections beyond engineering.</span>
+    <span class="editorial-index__desc">Short notes and essays along the way.</span>
     <span aria-hidden="true">→</span>
   </a>
   <a class="editorial-index__row editorial-index__row--warm" href="{{ '/gallery/' | relative_url }}" target="_self">
     <span class="editorial-index__label">Gallery</span>
-    <span class="editorial-index__desc">Travel photography, a map of 25 cities, and my piano repertoire.</span>
+    <span class="editorial-index__desc">Places I've been, photos, and piano pieces.</span>
     <span aria-hidden="true">→</span>
   </a>
 </div>

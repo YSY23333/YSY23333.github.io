@@ -21,7 +21,7 @@
 <body id="top" class="{% if page.url == '/' %}home{% else %}inside{% endif %}">
   <div id="page-start" aria-hidden="true"></div>
   <header class="site-head">
-    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/sy.svg' | relative_url }}" alt="" width="38" height="38">Siyu You</a>
+    <a class="brand" href="{{ '/' | relative_url }}">Siyu You</a>
     <button type="button" id="language" hidden>中文</button>
     <button id="theme" type="button" aria-label="Switch theme">
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -50,7 +50,6 @@
   <main class="page__content">{{ content }}</main>
   <footer class="site-end">
     <div class="colophon">
-      <img src="{{ '/images/sy.svg' | relative_url }}" alt="" width="36" height="36">
       <div><strong>Siyu You</strong><span>Chengdu, China</span></div>
       <small>© {{ site.time | date: "%Y" }} Siyu You</small>
     </div>

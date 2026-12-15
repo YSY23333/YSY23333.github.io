@@ -27,9 +27,9 @@ const chineseText = {
   "Feel free to look around or reach out anytime.": "随便逛逛，有事随时联系。",
   "Journal": "随笔",
   "Explore": "探索",
-  "13 papers spanning physiological sensing, wireless perception, and nondestructive testing.": "生理感知、无线感知与无损检测方向，共 13 篇论文。",
-  "WiSenseHub, PianoLens, and open-source tools.": "WiSenseHub、PianoLens 与开源工具。",
-  "Travelogues, field notes, and reflections beyond engineering.": "工程之外的旅途见闻、随想与生活碎片。",
+  "Papers and questions I've been working on.": "发表的论文，以及一直在琢磨的问题。",
+  "Open-source tools and things I've built.": "写过的小工具，和一些开源项目。",
+  "Short notes and essays along the way.": "路上随手记下的随笔与片段。",
   "Recent updates": "近况",
   "Released": "开源发布了",
   ", an interactive piano sheet music reader and practice companion — with ongoing updates ahead.": "，一款交互式智能钢琴识谱与练琴助手，后续将持续更新。",
@@ -393,7 +393,7 @@ const chineseText = {
   "Albums": "相册",
   "Repertoire": "钢琴曲目",
   "Gallery sections": "光影与音乐导航",
-  "Travel photography, a map of 25 cities, and my piano repertoire.": "沿途光影、走过的 25 座城市地图，以及我的钢琴曲目单。",
+  "Places I've been, photos, and piano pieces.": "去过的地方、沿途照片和练过的琴曲。",
   "A collection of travel photographs and the piano pieces I've practiced. Choose a place on the map or browse the music below.": "地图上是我走过的地方，相册里是沿途留下的瞬间。再往下，还有我这些年练过的钢琴曲。"
 };
 
