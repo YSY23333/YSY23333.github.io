@@ -9,28 +9,28 @@ excerpt: Topics I've worked on and papers across physiological sensing, wireless
 # Research &amp; Publications {#research}
 
 <div class="research-overview">
-  <p class="research-overview__lead">My research centers on making physical-world sensing reliable, label-efficient, and interpretable. Across healthcare wearables, wireless environments, and industrial inspection, I combine signal physics, representation learning, and foundation models so systems hold up under real-world noise and domain shift.</p>
+  <p class="research-overview__lead">My research focuses on efficient and reliable signal processing and on-device AI for physical-world sensing. Across wearables, wireless environments, and industrial systems, I combine signal physics, compact representation learning, and model distillation so sensing systems hold up under tight compute, noise, and domain shift.</p>
   <div class="research-pillars">
     <a class="research-pillar" href="#physiological-sensing">
       <div class="research-pillar__top">
         <span class="research-pillar__num">01 · Wearables &amp; Health</span>
         <span class="research-pillar__count">2 papers</span>
       </div>
-      <p>ECG monitoring, user attribution, and LLM physical feasibility auditing.</p>
+      <p>On-device ECG monitoring, user attribution, and LLM protocol auditing.</p>
     </a>
     <a class="research-pillar" href="#wireless-sensing">
       <div class="research-pillar__top">
-        <span class="research-pillar__num">02 · Wireless &amp; Multimodal</span>
+        <span class="research-pillar__num">02 · Wireless &amp; Efficient AI</span>
         <span class="research-pillar__count">4 papers</span>
       </div>
-      <p>WiFi CSI, 60 GHz mmWave, LLM alignment, and diffusion/video representation.</p>
+      <p>WiFi CSI–SLM alignment, 60 GHz mmWave, and fast diffusion distillation.</p>
     </a>
     <a class="research-pillar" href="#nondestructive-testing">
       <div class="research-pillar__top">
         <span class="research-pillar__num">03 · Industrial NDT</span>
         <span class="research-pillar__count">7 papers</span>
       </div>
-      <p>Steel wire rope MFL inspection with physics-guided deep learning.</p>
+      <p>Real-time steel wire rope MFL inspection with physics-guided deep learning.</p>
     </a>
   </div>
 </div>
